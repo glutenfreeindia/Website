@@ -1,0 +1,1018 @@
+{
+  "categories": [
+    {
+      "name": "Our Bakery Delights",
+      "slug": "our-bakery",
+      "image": "images/Cupcakes.webp",
+      "products": [
+        {
+          "name": "Chocolate Chip Muffins",
+          "slug": "chocolate-chip-cupcakes",
+          "image": "images/Cupcakes.webp"
+        },
+        {
+          "name": "Fruit and Nut Muffins",
+          "slug": "fruit-muffins",
+          "image": "images/fanMuffins.png"
+        },
+        {
+          "name": "Jar Cake",
+          "slug": "jar-cake",
+          "image": "images/JarCakes.png"
+        },
+        {
+          "name": "Choco Dipped Muffins",
+          "slug": "choco-dip-muffins",
+          "image": "images/chocodipped.png"
+        },
+        {
+          "name": "Chocolate or Fruit and Nuts Slice Cake",
+          "slug": "slice-cake-chocolate",
+          "image": "images/fruitSliceCake.png"
+        },
+        {
+          "name": "Chocolate or Fruit and Nuts Round Cake",
+          "slug": "round-cake-chocolate",
+          "image": "images/fruitRoundCake.png"
+        },
+        {
+          "name": "Pineapple Pastry",
+          "slug": "pineapple-Pastry",
+          "image": "images/pineapplepastry.png"
+        },
+        {
+          "name": "Black Forest Pastry",
+          "slug": "black-forest-Pastry",
+          "image": "images/blackForestPastry.png"
+        },
+        {
+          "name": "Truffle Pastry",
+          "slug": "truffle-Pastry",
+          "image": "images/trufflePastry.png"
+        },
+        {
+          "name": "Custom cakes",
+          "slug": "custom-cakes",
+          "image": "images/customCake.png"
+        }
+      ]
+    },
+    {
+      "name": "Flours",
+      "slug": "flours",
+      "image": "images/gluten-free-multigrain-flour-5kg.webp",
+      "products": [
+        {
+          "name": "Gluten Free Multigrain Flour (5Kg)",
+          "slug": "gluten-free-multigrain-flour-5kg",
+          "image": "images/gluten-free-multigrain-flour-5kg.webp"
+        },
+        {
+          "name": "Gluten Free Besan (1Kg)",
+          "slug": "gluten-free-besan-1kg",
+          "image": "images/gluten-free-besan-1kg.webp"
+        },
+        {
+          "name": "Gluten Free Missi Roti Flour (1Kg)",
+          "slug": "gluten-free-missi-roti-flour-1kg",
+          "image": "images/gluten-free-missi-roti-flour-1kg.webp"
+        },
+        {
+          "name": "Gluten Free Corn Flour (200g)",
+          "slug": "gluten-free-corn-flour-200g",
+          "image": "images/gluten-free-corn-flour-200g.webp"
+        },
+        {
+          "name": "Gluten Free Jowar Atta (1kg)",
+          "slug": "gluten-free-jowar-atta-1kg",
+          "image": "images/gluten-free-jowar-atta-1kg.webp"
+        },
+        {
+          "name": "Gluten Free Maize Flour (Makki Atta) - 1Kg",
+          "slug": "gluten-free-maize-flour-makki-atta-1kg",
+          "image": "images/gluten-free-maize-flour-makki-atta-1kg.webp"
+        },
+        {
+          "name": "Gluten Free Kuttu Atta (Buckwheat Flour) - 500g",
+          "slug": "gluten-free-kuttu-atta-buckwheat-flour-500g",
+          "image": "images/gluten-free-kuttu-atta-buckwheat-flour-500g.webp"
+        },
+        {
+          "name": "Gluten Free Singhara Atta (Water Chestnut Flour) - 500g",
+          "slug": "gluten-free-singhara-atta-water-chestnut-flour-500g",
+          "image": "images/gluten-free-singhara-atta-water-chestnut-flour-500g.webp"
+        },
+        {
+          "name": "Everhealth High Protein Low Carb Atta - 1Kg",
+          "slug": "everhealth-high-protein-low-carb-atta-1kg",
+          "image": "images/everhealth-high-protein-low-carb-atta-1kg.webp"
+        },
+        {
+          "name": "Gluten Free Multigrain Flour - Pack of 2 - 5kg Each (Free Ragi Millet Soup)",
+          "slug": "gluten-free-multigrain-pack-of-2-5kg-each",
+          "image": "images/gluten-free-multigrain-pack-of-2-5kg-each.webp"
+        },
+        {
+          "name": "Gluten Free Multigrain Flour (5kg) + Free Maida Replacer (250g)",
+          "slug": "gluten-free-multigrain-flour-5kg-free-maida-replacer-250g",
+          "image": "images/gluten-free-multigrain-flour-5kg-free-maida-replacer-250g.webp"
+        },
+        {
+          "name": "Gluten Free Multigrain Flour (1kg x 2) + Free Besan (250g)",
+          "slug": "gluten-free-multigrain-flour-1kg-x-2-free-besan-250g",
+          "image": "images/gluten-free-multigrain-flour-1kg-x-2-free-besan-250g.webp"
+        },
+        {
+          "name": "Sai Healthy Aata",
+          "slug": "sai-healthy-aata",
+          "image": "images/sai-healthy-aata.webp"
+        },
+        {
+          "name": "Sai Multigrain aata",
+          "slug": "sai-multigrain-aata",
+          "image": "images/sai-multigrain-aata.webp"
+        },
+        {
+          "name": "Magical grain",
+          "slug": "magical-grain",
+          "image": "images/magical-grain.webp"
+        },
+        {
+          "name": "Navahar",
+          "slug": "navahar",
+          "image": "images/navahar.webp"
+        },
+        {
+          "name": "Anmolpreet",
+          "slug": "anmolpreet",
+          "image": "images/anmolpreet.webp"
+        },
+        {
+          "name": "Fidalgo",
+          "slug": "fidalgo",
+          "image": "images/fidalgo.webp"
+        },
+        {
+          "name": "Zerog Lite",
+          "slug": "zerog-lite",
+          "image": "images/zerog-lite.webp"
+        },
+        {
+          "name": "Bewell ragi flour",
+          "slug": "bewell-ragi-flour",
+          "image": "images/bewell-ragi-flour.jpg"
+        },
+        {
+          "name": "Bewell rice flour",
+          "slug": "bewell-rice-flour",
+          "image": "images/bewell-rice-flour.jpg"
+        },
+        {
+          "name": "Bewell bajra flour",
+          "slug": "bewell-bajra-flour",
+          "image": "images/bewell-bajra-flour.jpg"
+        },
+        {
+          "name": "Zerog maida replacer",
+          "slug": "zerog-maida-replacer",
+          "image": "images/zerog-maida-replacer.webp"
+        }
+      ]
+    },
+    {
+      "name": "Cookies & Biscuits",
+      "slug": "cookies-biscuits",
+      "image": "images/gluten-free-choco-d-lite-biscuits-100g.webp",
+      "products": [
+        {
+          "name": "Gluten Free Elaichi Cookies",
+          "slug": "gluten-free-elaichi-cookies",
+          "image": "images/gluten-free-elaichi-cookies.webp"
+        },
+        {
+          "name": "Gluten Free Jeera Cookies",
+          "slug": "gluten-free-jeera-cookies",
+          "image": "images/gluten-free-jeera-cookies.webp"
+        },
+        {
+          "name": "Gluten Free Chocochip Cookies",
+          "slug": "gluten-free-chocochip-cookies",
+          "image": "images/gluten-free-chocochip-cookies.webp"
+        },
+        {
+          "name": "Gluten Free Choco D’Lite Biscuits - 100g",
+          "slug": "gluten-free-choco-d-lite-biscuits-100g",
+          "image": "images/gluten-free-choco-d-lite-biscuits-100g.webp"
+        },
+        {
+          "name": "Gluten Free Jam Biscuits",
+          "slug": "gluten-free-jam-biscuits",
+          "image": "images/gluten-free-jam-biscuits.webp"
+        },
+        {
+          "name": "Gluten Free Coconut Cookies - 200g",
+          "slug": "gluten-free-coconut-cookies-200g",
+          "image": "images/gluten-free-coconut-cookies-200g.webp"
+        },
+        {
+          "name": "Gluten Free Double Chocochip Cookies - 200g",
+          "slug": "gluten-free-double-chocochip-cookies-200g",
+          "image": "images/gluten-free-double-chocochip-cookies-200g.webp"
+        },
+        {
+          "name": "Gluten Free Pista Coconut Cookies - 200g",
+          "slug": "gluten-free-pista-coconut-cookies-200g",
+          "image": "images/gluten-free-pista-coconut-cookies-200g.webp"
+        },
+        {
+          "name": "Gluten Free Ajwain Cookies - 200g",
+          "slug": "gluten-free-ajwain-cookies-200g",
+          "image": "images/gluten-free-ajwain-cookies-200g.webp"
+        },
+        {
+          "name": "Gluten Free Khatai Cookies",
+          "slug": "gluten-free-khatai-cookies",
+          "image": "images/gluten-free-khatai-cookies.webp"
+        },
+        {
+          "name": "Gluten Free Kaju Butter Cookies - 200g",
+          "slug": "gluten-free-kaju-butter-cookies-200g",
+          "image": "images/gluten-free-kaju-butter-cookies-200g.webp"
+        },
+        {
+          "name": "Gluten Free Choco Cookies",
+          "slug": "gluten-free-choco-cookies",
+          "image": "images/gluten-free-choco-cookies.webp"
+        },
+        {
+          "name": "Gluten Free Butter Masala Biscuits - 120g",
+          "slug": "gluten-free-butter-masala-biscuits-120g",
+          "image": "images/gluten-free-butter-masala-biscuits-120g.webp"
+        },
+        {
+          "name": "Gluten Free Coco Vanilla Biscuits - 200g",
+          "slug": "gluten-free-coco-vanilla-biscuits-200g",
+          "image": "images/gluten-free-coco-vanilla-biscuits-200g.webp"
+        },
+        {
+          "name": "Gluten Free Almond Cookies - 200g",
+          "slug": "gluten-free-almond-cookies-200g",
+          "image": "images/gluten-free-almond-cookies-200g.webp"
+        },
+        {
+          "name": "Gluten Free Butter Namkeen Cookies - 200g",
+          "slug": "gluten-free-butter-namkeen-cookies-200g",
+          "image": "images/gluten-free-butter-namkeen-cookies-200g.webp"
+        },
+        {
+          "name": "Gluten Free Hi Fibre Digestive Cookies - 200g",
+          "slug": "gluten-free-hi-fibre-digestive-cookies-200g",
+          "image": "images/gluten-free-hi-fibre-digestive-cookies-200g.webp"
+        },
+        {
+          "name": "Gluten Free Strawberry Cream Biscuits - 200g",
+          "slug": "gluten-free-strawberry-cream-biscuits-200g",
+          "image": "images/gluten-free-strawberry-cream-biscuits-200g.webp"
+        },
+        {
+          "name": "Fidalgo chocochip",
+          "slug": "fidalgo-chocochip",
+          "image": "images/fidalgo-chocochip.webp"
+        },
+        {
+          "name": "Fidalgo Ajwain",
+          "slug": "fidalgo-ajwain",
+          "image": "images/fidalgo-ajwain.webp"
+        },
+        {
+          "name": "Fidalgo Besan khatai",
+          "slug": "fidalgo-besan-khatai",
+          "image": "images/fidalgo-besan-khatai.webp"
+        },
+        {
+          "name": "Fidalgo jeera",
+          "slug": "fidalgo-jeera",
+          "image": "images/fidalgo-jeera.webp"
+        },
+        {
+          "name": "Fidalgo elaichi",
+          "slug": "fidalgo-elaichi",
+          "image": "images/fidalgo-elaichi.webp"
+        },
+        {
+          "name": "Fidalgo butter",
+          "slug": "fidalgo-butter",
+          "image": "images/fidalgo-butter.webp"
+        },
+        {
+          "name": "Fidalgo Desi ghee aata",
+          "slug": "fidalgo-desi-ghee-aata",
+          "image": "images/fidalgo-desi-ghee-aata.webp"
+        },
+        {
+          "name": "Fidalgo coconut",
+          "slug": "fidalgo-coconut",
+          "image": "images/fidalgo-coconut.webp"
+        }
+      ]
+    },
+    {
+      "name": "Ready To Eat",
+      "slug": "ready-to-eat",
+      "image": "https://www.wheafree.com/cdn/shop/files/01_2595dcb7-0d64-423a-8a70-9ae5bf985da8.webp?v=1764999319",
+      "products": [
+        {
+          "name": "Gluten Free Ready to Eat Masala Parantha (4Pc)",
+          "slug": "gluten-free-ready-to-eat-masala-parantha-4pc",
+          "image": "images/gluten-free-ready-to-eat-masala-parantha-4pc.webp"
+        },
+        {
+          "name": "Gluten Free Ready to Eat Masala Missi Roti (4pcs)",
+          "slug": "gluten-free-ready-to-eat-masala-missi-roti-4pcs",
+          "image": "images/gluten-free-ready-to-eat-masala-missi-roti-4pcs.webp"
+        },
+        {
+          "name": "Gluten Free Chesse Stuffed Garlic Bread – Eggless - 1Pc",
+          "slug": "gluten-free-chesse-stuffed-garlic-bread-eggless-1pc",
+          "image": "images/gluten-free-chesse-stuffed-garlic-bread-eggless-1pc.webp"
+        },
+        {
+          "name": "Gluten Free Ready to Eat Farm House Pizza (Eggless)- 1Pc",
+          "slug": "gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc",
+          "image": "images/gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc.webp"
+        },
+        {
+          "name": "Gluten Free Ready to Eat Veggie Delight  Pizza (Eggless)- 1Pc",
+          "slug": "gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc",
+          "image": "images/gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc.webp"
+        },
+        {
+          "name": "Veggie Grilled Cheese Sandwich",
+          "slug": "veggie-grilled-cheese-sandwich",
+          "image": "images/veggie-grilled-cheese-sandwich.webp"
+        },
+        {
+          "name": "Gluten Free Ready to Eat Grilled Sandwich- 1Pc",
+          "slug": "gluten-free-ready-to-eat-grilled-sandwich-1pc",
+          "image": "images/gluten-free-ready-to-eat-grilled-sandwich-1pc.webp"
+        },
+        {
+          "name": "Gluten Free Ready to Eat Pizza (Eggless)- 1Pc",
+          "slug": "gluten-free-ready-to-eat-pizza-eggless-1pc",
+          "image": "images/gluten-free-ready-to-eat-pizza-eggless-1pc.webp"
+        },
+        {
+          "name": "Gluten Free Ready to Eat Aloo Samosa (4pcs)",
+          "slug": "gluten-free-ready-to-eat-aloo-samosa-4pcs",
+          "image": "images/gluten-free-ready-to-eat-aloo-samosa-4pcs.webp"
+        },
+        {
+          "name": "Gluten Free Ready to Eat Chapati (4pcs)",
+          "slug": "gluten-free-ready-to-eat-chapati-4pcs",
+          "image": "images/gluten-free-ready-to-eat-chapati-4pcs.webp"
+        }
+      ]
+    },
+    {
+      "name": "Indian Sweet Dishes",
+      "slug": "indian-sweets",
+      "image": "images/jalebi.webp",
+      "products": [
+        {
+          "name": "Gluten Free Jalebi (250g)",
+          "slug": "gluten-free-jalebi-250g",
+          "image": "images/gluten-free-jalebi-250g.webp"
+        },
+        {
+          "name": "Gluten Free Gulab Jamun (300g)",
+          "slug": "gluten-free-gulab-jamun-300g",
+          "image": "images/gluten-free-gulab-jamun-300g.webp"
+        },
+        {
+          "name": "Gluten Free Shakarpaara- 250g",
+          "slug": "gluten-free-shakarpaara-250g",
+          "image": "images/gluten-free-shakarpaara-250g.webp"
+        },
+        {
+          "name": "Gluten Free Kaju Barfi- 400g",
+          "slug": "gluten-free-kaju-barfi-400g",
+          "image": "images/gluten-free-kaju-barfi-400g.webp"
+        },
+        {
+          "name": "Gluten Free Besan Ladoo- 250g",
+          "slug": "gluten-free-besan-ladoo-250g",
+          "image": "images/gluten-free-besan-ladoo-250g.webp"
+        },
+        {
+          "name": "Gluten Free Gajak- 250g",
+          "slug": "gluten-free-gajak-250g",
+          "image": "images/gluten-free-gajak-250g.webp"
+        },
+        {
+          "name": "Gluten Free Gujia- 4Pcs",
+          "slug": "gluten-free-gujia-4pcs",
+          "image": "images/gluten-free-gujia-4pcs.webp"
+        },
+        {
+          "name": "Gluten Free Desi Ghee Pinni- 200g",
+          "slug": "gluten-free-desi-ghee-pinni-200g",
+          "image": "images/gluten-free-desi-ghee-pinni-200g.webp"
+        },
+        {
+          "name": "Gluten Free Ghevar- 200g",
+          "slug": "gluten-free-ghevar-200g",
+          "image": "images/gluten-free-ghevar-200g.webp"
+        },
+        {
+          "name": "Gluten Free Desi Ghee Kesar Ladoo (300g)",
+          "slug": "gluten-free-desi-ghee-kesar-ladoo-300g",
+          "image": "images/gluten-free-desi-ghee-kesar-ladoo-300g.webp"
+        }
+      ]
+    },
+    {
+      "name": "Breads",
+      "slug": "breads",
+      "image": "images/gluten-free-sandwich-bread-eggless-500g.webp",
+      "products": [
+        {
+          "name": "Gluten Free Bread (Eggless) (500g)",
+          "slug": "gluten-free-bread-eggless-500g",
+          "image": "images/gluten-free-bread-eggless-500g.webp"
+        },
+        {
+          "name": "Gluten Free Sandwich Bread (Eggless) (500g)",
+          "slug": "gluten-free-sandwich-bread-eggless-500g",
+          "image": "images/gluten-free-sandwich-bread-eggless-500g.webp"
+        },
+        {
+          "name": "Gluten Free Bread (500g)",
+          "slug": "gluten-free-bread-500g",
+          "image": "images/gluten-free-bread-500g.webp"
+        },
+        {
+          "name": "Gluten Free Pav – Eggless (6Pc)",
+          "slug": "gluten-free-pav-eggless-6pc",
+          "image": "images/gluten-free-pav-eggless-6pc.webp"
+        },
+        {
+          "name": "Gluten Free Pizza Base Eggless (2pcs)",
+          "slug": "gluten-free-pizza-base-eggless-2pcs",
+          "image": "images/gluten-free-pizza-base-eggless-2pcs.webp"
+        },
+        {
+          "name": "Gluten Free Garlic Loaf – Eggless (350g)",
+          "slug": "gluten-free-garlic-loaf-eggless-350g",
+          "image": "images/gluten-free-garlic-loaf-eggless-350g.webp"
+        },
+        {
+          "name": "Gluten Free Sandwich Bread (500g)",
+          "slug": "gluten-free-sandwich-bread-500g",
+          "image": "images/gluten-free-sandwich-bread-500g.webp"
+        },
+        {
+          "name": "Gluten Free Kulcha (2Pc)",
+          "slug": "gluten-free-kulcha-2pc",
+          "image": "images/gluten-free-kulcha-2pc.webp"
+        },
+        {
+          "name": "Gluten Free Burgers (Eggless) (4 Pcs)",
+          "slug": "gluten-free-burgers-eggless-4-pcs",
+          "image": "images/gluten-free-burgers-eggless-4-pcs.webp"
+        },
+        {
+          "name": "Gluten Free Sweet Bun (4 pcs)",
+          "slug": "gluten-free-sweet-bun-4-pcs",
+          "image": "images/gluten-free-sweet-bun-4-pcs.webp"
+        },
+        {
+          "name": "Gluten Free Pav (6Pcs)",
+          "slug": "gluten-free-pav-6pcs",
+          "image": "images/gluten-free-pav-6pcs.webp"
+        },
+        {
+          "name": "Gluten Free Pizza Base (2Pcs)",
+          "slug": "gluten-free-pizza-base-2pcs",
+          "image": "images/gluten-free-pizza-base-2pcs.webp"
+        },
+        {
+          "name": "Gluten Free Kulcha – Eggless (2Pc)",
+          "slug": "gluten-free-kulcha-eggless-2pc",
+          "image": "images/gluten-free-kulcha-eggless-2pc.webp"
+        },
+        {
+          "name": "Gluten Free Hotdog (4Pc)",
+          "slug": "gluten-free-hotdog-4pc",
+          "image": "images/gluten-free-hotdog-4pc.webp"
+        },
+        {
+          "name": "Gluten Free Sweet Bun (Eggless) 4Pcs",
+          "slug": "gluten-free-sweet-bun-eggless-4pcs",
+          "image": "images/gluten-free-sweet-bun-eggless-4pcs.webp"
+        },
+        {
+          "name": "Gluten Free Donuts (Eggless 3pcs)",
+          "slug": "gluten-free-donuts-eggless-3pcs",
+          "image": "images/gluten-free-donuts-eggless-3pcs.webp"
+        },
+        {
+          "name": "Gluten Free Burgers (4Pcs)",
+          "slug": "gluten-free-burgers-4pcs",
+          "image": "images/gluten-free-burgers-4pcs.webp"
+        },
+        {
+          "name": "Gluten Free Hotdog – Eggless (4Pc)",
+          "slug": "gluten-free-hotdog-eggless-4pc",
+          "image": "images/gluten-free-hotdog-eggless-4pc.webp"
+        },
+        {
+          "name": "Spring bread",
+          "slug": "spring-bread",
+          "image": "images/spring-bread.webp"
+        },
+        {
+          "name": "Spring Kulcha",
+          "slug": "spring-kulcha",
+          "image": "images/spring-kulcha.webp"
+        },
+        {
+          "name": "Spring burger bun",
+          "slug": "spring-burger-bun",
+          "image": "images/spring-burger-bun.webp"
+        },
+        {
+          "name": "Spring pav",
+          "slug": "spring-pav",
+          "image": "images/spring-pav.webp"
+        },
+        {
+          "name": "Spring pizza base",
+          "slug": "spring-pizza-base",
+          "image": "images/spring-pizza-base.webp"
+        },
+        {
+          "name": "Fidalgo bread",
+          "slug": "fidalgo-bread",
+          "image": "images/fidalgo-bread.jpg"
+        },
+        {
+          "name": "Fidalgo burger bun",
+          "slug": "fidalgo-burger-bun",
+          "image": "images/fidalgo-burger-bun.webp"
+        },
+        {
+          "name": "Fidalgo pizza base",
+          "slug": "fidalgo-pizza-base",
+          "image": "images/fidalgo-pizza-base.webp"
+        },
+        {
+          "name": "Fidalgo kulcha",
+          "slug": "fidalgo-kulcha",
+          "image": "images/fidalgo-kulcha.webp"
+        },
+        {
+          "name": "Fidalgo pav",
+          "slug": "fidalgo-pav",
+          "image": "images/fidalgo-pav.jpg"
+        },
+        {
+          "name": "Pure foods bread",
+          "slug": "pure-foods-bread",
+          "image": "images/pure-foods-bread.webp"
+        },
+        {
+          "name": "Purefoods pizza base",
+          "slug": "purefoods-pizza-base",
+          "image": "images/purefoods-pizza-base.webp"
+        }
+      ]
+    },
+    {
+      "name": "Pastas",
+      "slug": "pastas",
+      "image": "images/gluten-free-rice-noodles-200g.webp",
+      "products": [
+        {
+          "name": "Gluten Free Rice Noodles - (200g)",
+          "slug": "gluten-free-rice-noodles-200g",
+          "image": "images/gluten-free-rice-noodles-200g.webp"
+        },
+        {
+          "name": "Gluten Free Rice Maize Penne Pasta (250g)",
+          "slug": "gluten-free-rice-maize-penne-pasta-250g",
+          "image": "images/gluten-free-rice-maize-penne-pasta-250g.webp"
+        },
+        {
+          "name": "Gluten Free Cup Noodles (100g)",
+          "slug": "gluten-free-cup-noodles-100g",
+          "image": "images/gluten-free-cup-noodles-100g.webp"
+        },
+        {
+          "name": "Gluten Free Multigrain Fusilli (250g)",
+          "slug": "gluten-free-multigrain-fusilli-250g",
+          "image": "images/gluten-free-multigrain-fusilli-250g.webp"
+        },
+        {
+          "name": "Gluten Free Multigrain Flat Spaghetti - 200g",
+          "slug": "gluten-free-multigrain-flat-spaghetti-200g",
+          "image": "images/gluten-free-multigrain-flat-spaghetti-200g.webp"
+        },
+        {
+          "name": "Gluten Free Macaroni - 300g",
+          "slug": "gluten-free-macaroni-300g",
+          "image": "images/gluten-free-macaroni-300g.webp"
+        },
+        {
+          "name": "Gluten Free Rice Vermicelli – Sevian  (500g)",
+          "slug": "gluten-free-rice-vermicelli-sevian-500g",
+          "image": "images/gluten-free-rice-vermicelli-sevian-500g.webp"
+        },
+        {
+          "name": "Combo Pack - Wheafree Gluten Free Macaroni (300g) & Rice Maize Penne Pasta (250g)",
+          "slug": "combo-pack-macaroni-penne",
+          "image": "images/combo-pack-macaroni-penne.webp"
+        },
+        {
+          "name": "Combo Pack - Wheafree Gluten Free Multigrain Fusilli (250g) and Macaroni (300g)",
+          "slug": "combo-pack-fusilli-macaroni",
+          "image": "images/combo-pack-fusilli-macaroni.webp"
+        },
+        {
+          "name": "Mamy fuseli",
+          "slug": "mamy-fuseli",
+          "image": "images/mamy-fuseli.webp"
+        },
+        {
+          "name": "Mamy penne",
+          "slug": "mamy-penne",
+          "image": "images/mamy-penne.webp"
+        },
+        {
+          "name": "Mama vegetable noodles",
+          "slug": "mama-vegetable-noodles",
+          "image": "images/mama-vegetable-noodles.webp"
+        },
+        {
+          "name": "Mama clear soup noodles",
+          "slug": "mama-clear-soup-noodles",
+          "image": "images/mama-clear-soup-noodles.webp"
+        },
+        {
+          "name": "Mama chicken noodles",
+          "slug": "mama-chicken-noodles",
+          "image": "images/mama-chicken-noodles.webp"
+        },
+        {
+          "name": "Mama vermicelli",
+          "slug": "mama-vermicelli",
+          "image": "images/mama-vermicelli.webp"
+        },
+        {
+          "name": "Starlion vermicelli",
+          "slug": "starlion-vermicelli",
+          "image": "images/starlion-vermicelli.jpg"
+        },
+        {
+          "name": "Jvapa korean cheese ramen",
+          "slug": "jvapa-korean-cheese-ramen",
+          "image": "images/jvapa-korean-cheese-ramen.webp"
+        },
+        {
+          "name": "Jvapa korean kimchi ramen",
+          "slug": "jvapa-korean-kimchi-ramen",
+          "image": "images/jvapa-korean-kimchi-ramen.webp"
+        },
+        {
+          "name": "Jvapa rice paper",
+          "slug": "jvapa-rice-paper",
+          "image": "images/jvapa-rice-paper.webp"
+        },
+        {
+          "name": "Grannaro pasta",
+          "slug": "grannaro-pasta",
+          "image": "images/grannaro-pasta.webp"
+        },
+        {
+          "name": "Granbaro lasagna sheets",
+          "slug": "granbaro-lasagna-sheets",
+          "image": "images/granbaro-lasagna-sheets.webp"
+        },
+        {
+          "name": "Grannaro sphagetti",
+          "slug": "grannaro-sphagetti",
+          "image": "images/grannaro-sphagetti.jpg"
+        },
+        {
+          "name": "Orgran macaroni",
+          "slug": "orgran-macaroni",
+          "image": "images/orgran-macaroni.webp"
+        },
+        {
+          "name": "Anmolpreet pasta",
+          "slug": "anmolpreet-pasta",
+          "image": "images/anmolpreet-pasta.webp"
+        },
+        {
+          "name": "Anmolpreet macaroni",
+          "slug": "anmolpreet-macaroni",
+          "image": "images/anmolpreet-macaroni.webp"
+        }
+      ]
+    },
+    {
+      "name": "Premixes",
+      "slug": "premixes",
+      "image": "images/gluten-free-dosa-idli-mix-500g.webp",
+      "products": [
+        {
+          "name": "Gluten Free Maida Replacer (500g)",
+          "slug": "gluten-free-maida-replacer-500g",
+          "image": "images/gluten-free-maida-replacer-500g.webp"
+        },
+        {
+          "name": "Gluten Free Pancake Mix - 500g",
+          "slug": "gluten-free-pancake-mix-500g",
+          "image": "images/gluten-free-pancake-mix-500g.webp"
+        },
+        {
+          "name": "Gluten Free Cake Mix (500g)",
+          "slug": "gluten-free-cake-mix-500g",
+          "image": "images/gluten-free-cake-mix-500g.webp"
+        },
+        {
+          "name": "Gluten Free Dosa/Idli Mix (500g)",
+          "slug": "gluten-free-dosa-idli-mix-500g",
+          "image": "images/gluten-free-dosa-idli-mix-500g.webp"
+        },
+        {
+          "name": "Gluten Free Bread Mix (1kg)",
+          "slug": "gluten-free-bread-mix-1kg",
+          "image": "images/gluten-free-bread-mix-1kg.webp"
+        },
+        {
+          "name": "Gluten Free Choco Cake Mix - 500g",
+          "slug": "gluten-free-choco-cake-mix-500g",
+          "image": "images/gluten-free-choco-cake-mix-500g.webp"
+        },
+        {
+          "name": "Gluten Free Bread Crumbs - 250g",
+          "slug": "gluten-free-bread-crumbs-250g",
+          "image": "images/gluten-free-bread-crumbs-250g.webp"
+        },
+        {
+          "name": "Gluten Free Ragi Millet Soup Mix - 150g (6 sachet)",
+          "slug": "gluten-free-ragi-millet-soup-mix-150g-6-sachet",
+          "image": "images/gluten-free-ragi-millet-soup-mix-150g-6-sachet.webp"
+        }
+      ]
+    },
+    {
+      "name": "Rusks",
+      "slug": "rusks",
+      "image": "images/gluten-free-milk-rusk-eggless-300g.webp",
+      "products": [
+        {
+          "name": "Wholefoods rusk",
+          "slug": "wholefoods-rusk",
+          "image": "images/wholefoods-rusk.webp"
+        },
+        {
+          "name": "Gluten Free Milk Rusk - Eggless (300g)",
+          "slug": "gluten-free-milk-rusk-eggless-300g",
+          "image": "images/gluten-free-milk-rusk-eggless-300g.webp"
+        },
+        {
+          "name": "Gluten Free Cake Rusk - Contains Egg - (300g)",
+          "slug": "gluten-free-cake-rusk-contains-egg-300g",
+          "image": "images/gluten-free-cake-rusk-contains-egg-300g.webp"
+        },
+        {
+          "name": "Gluten Free Milk Rusk - Non-Veg (300g)",
+          "slug": "gluten-free-milk-rusk-non-veg-300g",
+          "image": "images/gluten-free-milk-rusk-non-veg-300g.webp"
+        },
+        {
+          "name": "Gluten Free Cake Rusk Eggless - (300g)",
+          "slug": "gluten-free-cake-rusk-eggless-300g",
+          "image": "images/gluten-free-cake-rusk-eggless-300g.webp"
+        }
+      ]
+    },
+    {
+      "name": "Savouries",
+      "slug": "savouries",
+      "image": "images/gluten-free-achari-bites-250g.webp",
+      "products": [
+        {
+          "name": "Gluten Free Papri - 200g",
+          "slug": "gluten-free-papri-200g",
+          "image": "images/gluten-free-papri-200g.webp"
+        },
+        {
+          "name": "Gluten Free Chakli (400g)",
+          "slug": "gluten-free-chakli-400g",
+          "image": "images/gluten-free-chakli-400g.webp"
+        },
+        {
+          "name": "Gluten Free Namakpara (400g)",
+          "slug": "gluten-free-namakpara-400g",
+          "image": "images/gluten-free-namakpara-400g.webp"
+        },
+        {
+          "name": "Gluten Free Namkeen Mixture (400g)",
+          "slug": "gluten-free-namkeen-mixture-400g",
+          "image": "images/gluten-free-namkeen-mixture-400g.webp"
+        },
+        {
+          "name": "Gluten Free Bikaneri Bhujia (400g)",
+          "slug": "gluten-free-bikaneri-bhujia-400g",
+          "image": "images/gluten-free-bikaneri-bhujia-400g.webp"
+        },
+        {
+          "name": "Gluten Free Mathi - 400g",
+          "slug": "gluten-free-mathi-400g",
+          "image": "images/gluten-free-mathi-400g.webp"
+        },
+        {
+          "name": "Gluten Free Boondi - 300g",
+          "slug": "gluten-free-boondi-300g",
+          "image": "images/gluten-free-boondi-300g.webp"
+        },
+        {
+          "name": "Gluten Free Fried Twisters - 150g",
+          "slug": "gluten-free-fried-twisters-150g",
+          "image": "images/gluten-free-fried-twisters-150g.webp"
+        },
+        {
+          "name": "Gluten Free Masala Puffs (180g)",
+          "slug": "gluten-free-masala-puffs-180g",
+          "image": "images/gluten-free-masala-puffs-180g.webp"
+        },
+        {
+          "name": "Gluten Free Masala Chana Dal - 400g",
+          "slug": "gluten-free-masala-chana-dal-400g",
+          "image": "images/gluten-free-masala-chana-dal-400g.webp"
+        },
+        {
+          "name": "Gluten Free Makhana - Cheese Flavour (50g)",
+          "slug": "gluten-free-makhana-cheese-flavour-50g",
+          "image": "images/gluten-free-makhana-cheese-flavour-50g.webp"
+        },
+        {
+          "name": "Gluten Free Crunchy 5 Grains Mix (250g)",
+          "slug": "gluten-free-crunchy-5-grains-mix-250g",
+          "image": "images/gluten-free-crunchy-5-grains-mix-250g.webp"
+        },
+        {
+          "name": "Gluten Free Achari Bites - 250g",
+          "slug": "gluten-free-achari-bites-250g",
+          "image": "images/gluten-free-achari-bites-250g.webp"
+        },
+        {
+          "name": "Gluten Free Makhana - Mint Flavour (50g)",
+          "slug": "gluten-free-makhana-mint-flavour-50g",
+          "image": "images/gluten-free-makhana-mint-flavour-50g.webp"
+        },
+        {
+          "name": "Gluten Free Bajra & Ragi Mini Crackers – Baked Not Fried (200g)",
+          "slug": "gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g",
+          "image": "images/gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g.webp"
+        },
+        {
+          "name": "Gluten Free Savouries Gift Pack",
+          "slug": "gluten-free-savouries-gift-pack",
+          "image": "images/gluten-free-savouries-gift-pack.webp"
+        },
+        {
+          "name": "Gluten Free Golgappa - 100g",
+          "slug": "gluten-free-golgappa-100g",
+          "image": "images/gluten-free-golgappa-100g.webp"
+        },
+        {
+          "name": "Bewell matar snax",
+          "slug": "bewell-matar-snax",
+          "image": "images/bewell-matar-snax.jpg"
+        },
+        {
+          "name": "Bewell namkeen mixture",
+          "slug": "bewell-namkeen-mixture",
+          "image": "images/bewell-namkeen-mixture.jpg"
+        },
+        {
+          "name": "Bewell cornflakes mixture",
+          "slug": "bewell-cornflakes-mixture",
+          "image": "images/bewell-cornflakes-mixture.jpg"
+        },
+        {
+          "name": "Bewell chiwra mix",
+          "slug": "bewell-chiwra-mix",
+          "image": "images/bewell-chiwra-mix.webp"
+        },
+        {
+          "name": "Anmolpreet aloo bhujia",
+          "slug": "anmolpreet-aloo-bhujia",
+          "image": "images/anmolpreet-aloo-bhujia.webp"
+        },
+        {
+          "name": "Anmolpreet halka fulka bhujia",
+          "slug": "anmolpreet-halka-fulka-bhujia",
+          "image": "images/anmolpreet-halka-fulka-bhujia.jpg"
+        },
+        {
+          "name": "Anmolpreet khatta meetha",
+          "slug": "anmolpreet-khatta-meetha",
+          "image": "images/anmolpreet-khatta-meetha.jpg"
+        },
+        {
+          "name": "Anmolpreet honey puff",
+          "slug": "anmolpreet-honey-puff",
+          "image": "images/anmolpreet-honey-puff.jpg"
+        },
+        {
+          "name": "Anmolpreet fruit puff",
+          "slug": "anmolpreet-fruit-puff",
+          "image": "images/anmolpreet-fruit-puff.jpg"
+        },
+        {
+          "name": "Anmolpreet corn puffs",
+          "slug": "anmolpreet-corn-puffs",
+          "image": "images/anmolpreet-corn-puffs.webp"
+        },
+        {
+          "name": "Purefoods banana chips",
+          "slug": "purefoods-banana-chips",
+          "image": "images/purefoods-banana-chips.webp"
+        }
+      ]
+    },
+    {
+      "name": "Extras",
+      "slug": "miscellaneous",
+      "image": "https://www.wheafree.com/cdn/shop/files/Ice-cream-cones_01.webp?v=1764998713",
+      "products": [
+        {
+          "name": "Gluten Free Baking Powder (200g)",
+          "slug": "gluten-free-baking-powder-200g",
+          "image": "images/gluten-free-baking-powder-200g.webp"
+        },
+        {
+          "name": "Ice Cream Cones 4pcs",
+          "slug": "ice-cream-cones-4pcs",
+          "image": "images/ice-cream-cones-4pcs.webp"
+        },
+        {
+          "name": "Anmolpreet tomatoes ketchup",
+          "slug": "anmolpreet-tomatoes-ketchup",
+          "image": "images/anmolpreet-tomatoes-ketchup.jpg"
+        },
+        {
+          "name": "Anmolpreet pizza pasta sauce",
+          "slug": "anmolpreet-pizza-pasta-sauce",
+          "image": "images/anmolpreet-tomatoes-ketchup.jpg"
+        },
+        {
+          "name": "Anmolpreet mayonnaise",
+          "slug": "anmolpreet-mayonnaise",
+          "image": "images/anmolpreet-mayonnaise.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast",
+      "slug": "breakfast",
+      "image": "images/nutriorg-oats.webp",
+      "products": [
+        {
+          "name": "Bewell cornflakes",
+          "slug": "bewell-cornflakes",
+          "image": "images/bewell-cornflakes.webp"
+        },
+        {
+          "name": "Bewell chocoflakes",
+          "slug": "bewell-chocoflakes",
+          "image": "images/bewell-chocoflakes.jpg"
+        },
+        {
+          "name": "Bewell chocofills",
+          "slug": "bewell-chocofills",
+          "image": "images/bewell-chocofills.webp"
+        },
+        {
+          "name": "Nutriorg Oats",
+          "slug": "nutriorg-oats",
+          "image": "images/nutriorg-oats.webp"
+        },
+        {
+          "name": "Zerog Sooji",
+          "slug": "zerog-sooji",
+          "image": "images/zerog-sooji.webp"
+        },
+        {
+          "name": "Zerog Dalia",
+          "slug": "zerog-dalia",
+          "image": "images/zerog-dalia.webp"
+        }
+      ]
+    }
+  ]
+}
