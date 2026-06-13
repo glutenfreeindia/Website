@@ -23,62 +23,380 @@ document.addEventListener("DOMContentLoaded", () => {
   // Handle URL routing
   handleURLRouting()
 
-  // Initialize product image lightbox
-  initializeProductImageLightbox()
+  // Initialize product detail modal
+  initializeProductDetailModal()
 })
 
-function initializeProductImageLightbox() {
-  const lightbox = document.getElementById("productImageLightbox")
-  const lightboxImg = document.getElementById("productImageLightboxImg")
-  const closeBtn = document.getElementById("productImageLightboxClose")
+function initializeProductDetailModal() {
+  const modal = document.getElementById("productDetailModal")
+  const closeBtn = document.getElementById("productDetailClose")
+  const backdrop = modal?.querySelector(".product-detail-modal-backdrop")
   const productsGrid = document.getElementById("productsGrid")
+  let currentImageIndex = 0
+  let currentProduct = null
 
-  if (!lightbox || !lightboxImg || !productsGrid) return
+  if (!modal || !productsGrid) return
 
-  function openLightbox(src, alt) {
-    lightboxImg.classList.remove("image-loading")
-    lightboxImg.src = src
-    lightboxImg.alt = alt || ""
-    lightbox.classList.add("active")
-    lightbox.setAttribute("aria-hidden", "false")
+  // Expose to window for URL routing
+  window.openProductModal = function(product, options = {}) {
+    openModal(product, options);
+  };
+  window.closeProductModal = function(options = {}) {
+    closeModal(options);
+  };
+
+  function openModal(product, options = {}) {
+    const { updateUrl = true } = options;
+    currentProduct = product
+    currentImageIndex = 0
+
+    // Get images array — prefer new `images` array, fallback to legacy fields
+    const images = []
+    if (product.images && product.images.length > 0) {
+      product.images.forEach((src, i) => {
+        if (src && src.trim() !== "") {
+          images.push({ src, alt: i === 0 ? product.name : `${product.name} - Image ${i + 1}` })
+        }
+      })
+    } else {
+      if (product.image && product.image.trim() !== "") {
+        images.push({ src: product.image, alt: product.name })
+      }
+      if (product.ingredientsImage && product.ingredientsImage.trim() !== "") {
+        images.push({ src: product.ingredientsImage, alt: `${product.name} - Ingredients` })
+      }
+      if (product.secondaryImages && product.secondaryImages.length > 0) {
+        product.secondaryImages.forEach((src, i) => {
+          if (src && src.trim() !== "") {
+            images.push({ src, alt: `${product.name} - Additional Image ${i + 1}` })
+          }
+        })
+      }
+    }
+
+    // Update modal content - hide elements if empty
+    document.getElementById("productDetailName").textContent = product.shortName || product.name || "Product"
+    
+    // Update tags next to weight
+    const existingWeightEl = document.getElementById("productDetailWeight");
+    
+    // Render tags
+    let tagsHtml = '';
+    if (product.brand) {
+      tagsHtml += `<span class="product-tag brand-tag">${product.brand}</span>`;
+    }
+    if (product.tags && product.tags.length > 0) {
+      product.tags.forEach(t => {
+        if (t.toLowerCase() !== 'gluten free') {
+          tagsHtml += `<span class="product-tag">${t}</span>`;
+        }
+      });
+    }
+    
+    const tagsContainer = document.getElementById("productDetailTags");
+    if (tagsContainer) {
+      tagsContainer.innerHTML = tagsHtml;
+    }
+    
+    // Price - hide if empty
+    const priceEl = document.getElementById("productDetailPrice")
+    if (product.price && product.price.trim() !== "") {
+      priceEl.textContent = product.price
+      priceEl.style.display = "block"
+    } else {
+      priceEl.style.display = "none"
+    }
+
+    // Weight - hide if empty
+    const weightEl = document.getElementById("productDetailWeight")
+    if (product.weight && product.weight.trim() !== "") {
+      weightEl.textContent = product.weight
+      weightEl.style.display = "block"
+    } else {
+      weightEl.style.display = "none"
+    }
+    
+    // Bullet point logic
+    const bulletEl = document.getElementById("productDetailBullet")
+    if (product.price && product.price.trim() !== "" && product.weight && product.weight.trim() !== "") {
+      if (bulletEl) bulletEl.style.display = "block";
+    } else {
+      if (bulletEl) bulletEl.style.display = "none";
+    }
+
+    // Description - hide if empty
+    const descEl = document.getElementById("productDetailDescription")
+    const hasDesc = product.description && product.description.trim() !== "";
+    if (hasDesc) {
+      descEl.textContent = product.description
+      descEl.style.display = "block"
+    } else {
+      descEl.style.display = "none"
+    }
+
+    // Ingredients - hide if empty
+    const ingrEl = document.getElementById("productDetailIngredients")
+    const hasIngr = product.ingredients && product.ingredients.trim() !== "";
+    if (hasIngr) {
+      ingrEl.innerHTML = `<strong>Ingredients:</strong> ${product.ingredients}`
+      ingrEl.style.display = "block"
+    } else {
+      ingrEl.style.display = "none"
+    }
+
+    // Text Wrapper - hide if both empty
+    const textWrapEl = document.querySelector(".product-detail-text-wrap")
+    if (textWrapEl) {
+      if (hasDesc || hasIngr) {
+        textWrapEl.style.display = "flex"
+      } else {
+        textWrapEl.style.display = "none"
+      }
+    }
+
+    // Modal Share Button
+    const modalShareBtn = document.getElementById("modalShareBtn")
+    if (modalShareBtn) {
+      modalShareBtn.onclick = (e) => shareProduct(product.slug, e);
+    }
+    
+    // Handle info section and separator line (for mobile)
+    const infoSection = document.getElementById("productDetailInfo")
+    const contentDiv = document.querySelector(".product-detail-content")
+    const hasPrice = product.price && product.price.trim() !== ""
+    const hasWeight = product.weight && product.weight.trim() !== ""
+    const hasInfo = hasPrice || hasWeight
+    
+    if (contentDiv) {
+      if (hasInfo) {
+        contentDiv.classList.remove("has-empty-info")
+        if (infoSection) infoSection.classList.remove("empty-info")
+      } else {
+        contentDiv.classList.add("has-empty-info")
+        if (infoSection) infoSection.classList.add("empty-info")
+      }
+    }
+
+    // Update WhatsApp order link
+    const orderBtn = document.getElementById("productDetailOrderBtn")
+    if (orderBtn) {
+      orderBtn.href = `https://api.whatsapp.com/send?phone=919871124465&text=I%20would%20like%20to%20order%20${encodeURIComponent(product.slug || product.name)}`
+    }
+
+    // Update carousel - only show if we have images and more than one image
+    updateCarousel(images)
+
+    // Show modal
+    modal.classList.add("active")
+    modal.setAttribute("aria-hidden", "false")
     document.body.style.overflow = "hidden"
+    
+    if (updateUrl) {
+      const newUrl = new URL(window.location)
+      newUrl.searchParams.set("product", product.slug)
+      window.history.pushState({ modalOpen: true }, "", newUrl)
+    }
   }
 
-  function closeLightbox() {
-    lightbox.classList.remove("active")
-    lightbox.setAttribute("aria-hidden", "true")
-    lightboxImg.classList.remove("image-loading")
-    lightboxImg.removeAttribute("src")
+  function closeModal(options = {}) {
+    const { updateUrl = true } = options;
+    modal.classList.remove("active")
+    modal.setAttribute("aria-hidden", "true")
     document.body.style.overflow = "auto"
+    currentProduct = null
+    currentImageIndex = 0
+    
+    if (updateUrl) {
+      const newUrl = new URL(window.location)
+      newUrl.searchParams.delete("product")
+      window.history.pushState({}, "", newUrl)
+    }
   }
 
+  function updateCarousel(images) {
+    const carouselContainer = document.querySelector(".product-detail-image-carousel")
+    const carouselImages = document.getElementById("carouselImages")
+    const carouselIndicators = document.getElementById("carouselIndicators")
+    const carouselThumbnails = document.getElementById("carouselThumbnails")
+
+    if (!carouselImages || !carouselIndicators || !carouselContainer) return
+
+    // Clear existing content
+    carouselImages.innerHTML = ""
+    carouselIndicators.innerHTML = ""
+    if (carouselThumbnails) carouselThumbnails.innerHTML = ""
+
+    const card = modal.querySelector(".product-detail-card")
+    
+    if (images.length === 0) {
+      carouselContainer.style.display = "none"
+      if (card) card.classList.add("no-image")
+      if (carouselThumbnails) carouselThumbnails.classList.remove("visible")
+      return
+    }
+
+    carouselContainer.style.display = "flex"
+    if (card) card.classList.remove("no-image")
+
+    // Create image elements
+    images.forEach((img, index) => {
+      const imgElement = document.createElement("img")
+      imgElement.src = img.src
+      imgElement.alt = img.alt
+      imgElement.classList.add("carousel-image")
+      if (index === 0) imgElement.classList.add("active")
+      carouselImages.appendChild(imgElement)
+
+      // Create indicator only if more than one image
+      if (images.length > 1) {
+        const indicator = document.createElement("button")
+        indicator.classList.add("carousel-indicator")
+        if (index === 0) indicator.classList.add("active")
+        indicator.setAttribute("aria-label", `Go to image ${index + 1}`)
+        indicator.addEventListener("click", () => goToImage(index))
+        carouselIndicators.appendChild(indicator)
+      }
+    })
+
+    // Create thumbnail strip if more than one image
+    if (carouselThumbnails) {
+      if (images.length > 1) {
+        images.forEach((img, index) => {
+          const thumb = document.createElement("button")
+          thumb.classList.add("carousel-thumbnail")
+          if (index === 0) thumb.classList.add("active")
+          thumb.setAttribute("aria-label", `View image ${index + 1}`)
+
+          const thumbImg = document.createElement("img")
+          thumbImg.src = img.src
+          thumbImg.alt = img.alt
+          thumb.appendChild(thumbImg)
+
+          thumb.addEventListener("click", (e) => {
+            e.stopPropagation()
+            goToImage(index)
+          })
+          carouselThumbnails.appendChild(thumb)
+        })
+        carouselThumbnails.classList.add("visible")
+      } else {
+        carouselThumbnails.classList.remove("visible")
+      }
+    }
+
+    // Show/hide arrows and indicators based on number of images
+    const prevBtn = document.getElementById("carouselPrev")
+    const nextBtn = document.getElementById("carouselNext")
+    if (prevBtn) prevBtn.style.display = images.length > 1 ? "flex" : "none"
+    if (nextBtn) nextBtn.style.display = images.length > 1 ? "flex" : "none"
+    if (carouselIndicators) carouselIndicators.style.display = images.length > 1 ? "flex" : "none"
+
+    currentImageIndex = 0
+  }
+
+  function goToImage(index) {
+    const images = document.querySelectorAll(".carousel-image")
+    const indicators = document.querySelectorAll(".carousel-indicator")
+    const thumbnails = document.querySelectorAll(".carousel-thumbnail")
+
+    if (images.length === 0) return
+
+    // Update active image
+    images.forEach((img, i) => {
+      img.classList.toggle("active", i === index)
+    })
+
+    // Update active indicator
+    indicators.forEach((ind, i) => {
+      ind.classList.toggle("active", i === index)
+    })
+
+    // Update active thumbnail
+    thumbnails.forEach((thumb, i) => {
+      thumb.classList.toggle("active", i === index)
+    })
+
+    currentImageIndex = index
+  }
+
+  function nextImage() {
+    const images = document.querySelectorAll(".carousel-image")
+    if (images.length === 0) return
+    const nextIndex = (currentImageIndex + 1) % images.length
+    goToImage(nextIndex)
+  }
+
+  function prevImage() {
+    const images = document.querySelectorAll(".carousel-image")
+    if (images.length === 0) return
+    const prevIndex = (currentImageIndex - 1 + images.length) % images.length
+    goToImage(prevIndex)
+  }
+
+  // Event listeners
   productsGrid.addEventListener("click", (e) => {
-    const img = e.target.closest(".product-image img")
-    if (!img) return
+    const productCard = e.target.closest(".product-card")
+    if (!productCard) return
+
+    const productSlug = productCard.getAttribute("data-product-slug")
+    if (!productSlug) return
+
+    const product = allProducts.find((p) => p.slug === productSlug)
+    if (!product) return
+
+    // Don't open modal if clicking on share button or WhatsApp button
+    if (e.target.closest(".share-btn") || e.target.closest(".whatsapp-btn")) {
+      return
+    }
 
     e.preventDefault()
     e.stopPropagation()
 
-    openLightbox(img.getAttribute("src") || img.currentSrc || img.src, img.alt)
+    openModal(product)
   })
 
   if (closeBtn) {
     closeBtn.addEventListener("click", (e) => {
       e.preventDefault()
       e.stopPropagation()
-      closeLightbox()
+      closeModal()
     })
   }
 
-  lightbox.addEventListener("click", (e) => {
-    if (e.target === lightbox) {
-      closeLightbox()
-    }
-  })
+  if (backdrop) {
+    backdrop.addEventListener("click", () => {
+      closeModal()
+    })
+  }
 
+  // Carousel navigation
+  const prevBtn = document.getElementById("carouselPrev")
+  const nextBtn = document.getElementById("carouselNext")
+
+  if (prevBtn) {
+    prevBtn.addEventListener("click", (e) => {
+      e.stopPropagation()
+      prevImage()
+    })
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener("click", (e) => {
+      e.stopPropagation()
+      nextImage()
+    })
+  }
+
+  // Keyboard navigation
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && lightbox.classList.contains("active")) {
-      closeLightbox()
+    if (!modal.classList.contains("active")) return
+
+    if (e.key === "Escape") {
+      closeModal()
+    } else if (e.key === "ArrowLeft") {
+      prevImage()
+    } else if (e.key === "ArrowRight") {
+      nextImage()
     }
   })
 }
@@ -118,6 +436,9 @@ function initializeProductsPage() {
   if (categoryParam) {
     selectCategory(categoryParam, { updateUrl: false })
   }
+  
+  // Re-run routing strictly after allProducts is hydrated
+  handleURLRouting()
 }
 
 function initializeMobileDropdown() {
@@ -242,17 +563,34 @@ function loadProducts() {
 
   productsGrid.innerHTML = filteredProducts
     .map(
-      (product) => `
+      (product) => {
+        const shortName = product.shortName || product.name;
+        let tagsHtml = '';
+        if (product.brand || (product.tags && product.tags.length)) {
+           tagsHtml = `<div class="product-card-tags">`;
+           if (product.brand) tagsHtml += `<span class="product-tag brand-tag">${product.brand}</span>`;
+           if (product.tags) {
+             product.tags.forEach(t => {
+               if (t.toLowerCase() !== 'gluten free') {
+                 tagsHtml += `<span class="product-tag">${t}</span>`;
+               }
+             });
+           }
+           tagsHtml += `</div>`;
+        }
+
+        return `
       <div class="product-card" data-product-slug="${product.slug}">
             <button class="share-btn" onclick="shareProduct('${product.slug}', event)" title="Share Product">
-              <i class="fas fa-share-nodes"></i>
+              <i class="fas fa-share"></i>
             </button>
         <div class="product-image">
           <img src="${product.image}" alt="${product.name}" loading="lazy" onerror="handleImageError(this);">
         </div>
         <div class="product-info">
-          <h3 class="product-name">${product.name}</h3>
-          <a href="https://api.whatsapp.com/send?phone=919871124465&text=I%20would%20like%20to%20order%20${encodeURIComponent(product.name)}" 
+          ${tagsHtml}
+          <h3 class="product-name">${shortName}</h3>
+          <a href="https://api.whatsapp.com/send?phone=919871124465&text=I%20would%20like%20to%20order%20${encodeURIComponent(product.slug || product.name)}" 
              target="_blank" 
              class="whatsapp-btn"
              onclick="event.stopPropagation()">
@@ -261,13 +599,13 @@ function loadProducts() {
           </a>
         </div>
       </div>
-    `,
+    `;}
     )
     .join("")
 
-  // Reinitialize lightbox after loading products
+  // Reinitialize modal after loading products
   setTimeout(() => {
-    initializeProductImageLightbox()
+    initializeProductDetailModal()
   }, 100)
 }
 
@@ -404,11 +742,22 @@ function closeShareMenu() {
 function handleURLRouting() {
   const urlParams = new URLSearchParams(window.location.search)
   const categoryParam = urlParams.get("category")
+  const productParam = urlParams.get("product")
 
   // Handle category first
   const targetCategory = categoryParam || "all"
   if (targetCategory !== currentCategory) {
     selectCategory(targetCategory, { updateUrl: false })
+  }
+  
+  // Handle product modal
+  if (productParam && allProducts && allProducts.length > 0) {
+    const product = allProducts.find((p) => p.slug === productParam)
+    if (product && window.openProductModal) {
+      window.openProductModal(product, { updateUrl: false })
+    }
+  } else if (window.closeProductModal) {
+    window.closeProductModal({ updateUrl: false })
   }
 }
 

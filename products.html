@@ -3,7 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Products - Gluten Free India</title>
+    <title>Products - Gluten Free India | 240+ Gluten Free Products</title>
+    <meta name="description" content="Browse 240+ premium gluten free products at Gluten Free India. Bakery items, flours, cookies, biscuits, breads, snacks, ready-to-eat meals & more. Order via WhatsApp.">
+    <link rel="canonical" href="https://www.glutenfreeindia.com/products.html">
+    <meta property="og:title" content="Products - Gluten Free India">
+    <meta property="og:description" content="Browse 240+ premium gluten free products. Bakery, flours, cookies, breads, snacks & more.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.glutenfreeindia.com/products.html">
+    <meta property="og:image" content="https://www.glutenfreeindia.com/logo.png">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="styles/main.css">
     <link rel="stylesheet" href="styles/products.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -60,9 +68,55 @@
     <!-- Footer -->
     <div id="footer-placeholder"></div>
 
-    <div class="product-image-lightbox" id="productImageLightbox" aria-hidden="true">
-        <button class="product-image-lightbox-close" id="productImageLightboxClose" type="button" aria-label="Close image preview">&times;</button>
-        <img class="product-image-lightbox-img" id="productImageLightboxImg" alt="">
+    <!-- Product Detail Modal -->
+    <div class="product-detail-modal" id="productDetailModal" aria-hidden="true">
+        <div class="product-detail-modal-backdrop"></div>
+        <div class="product-detail-card">
+            <div class="product-detail-actions">
+                <button class="product-detail-share" id="modalShareBtn" aria-label="Share product"><i class="fas fa-share"></i></button>
+                <button class="product-detail-close" id="productDetailClose" type="button" aria-label="Close product details">&times;</button>
+            </div>
+            
+            <!-- Image Carousel -->
+            <div class="product-detail-image-carousel">
+                <button class="carousel-arrow carousel-arrow-prev" id="carouselPrev" aria-label="Previous image">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-images" id="carouselImages">
+                    <!-- Images will be inserted here -->
+                </div>
+                <button class="carousel-arrow carousel-arrow-next" id="carouselNext" aria-label="Next image">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="carousel-indicators" id="carouselIndicators">
+                    <!-- Indicators will be inserted here -->
+                </div>
+                <div class="carousel-thumbnails" id="carouselThumbnails">
+                    <!-- Thumbnail images will be inserted here -->
+                </div>
+            </div>
+            
+            <!-- Product Details -->
+            <div class="product-detail-content">
+                <div id="productDetailTags" class="product-detail-tags"></div>
+                <h2 class="product-detail-name" id="productDetailName"></h2>
+                <div class="product-detail-separator product-detail-separator-top"></div>
+                <div class="product-detail-info" id="productDetailInfo">
+                    <div class="product-detail-price" id="productDetailPrice"></div>
+                    <div class="product-detail-bullet" id="productDetailBullet">&bull;</div>
+                    <div class="product-detail-weight" id="productDetailWeight"></div>
+                </div>
+                <div class="product-detail-text-wrap">
+                    <div class="product-detail-description" id="productDetailDescription"></div>
+                    <div class="product-detail-ingredients" id="productDetailIngredients"></div>
+                </div>
+                <div class="product-detail-separator product-detail-separator-bottom"></div>
+                <a href="#" class="whatsapp-btn product-detail-order-btn" id="productDetailOrderBtn" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    Order on WhatsApp
+                </a>
+            </div>
+        </div>
     </div>
 
     <script src="scripts/main.js"></script>

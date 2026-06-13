@@ -1,59 +1,228 @@
 {
   "categories": [
     {
-      "name": "Our Bakery Delights",
+      "name": "Our Bakery",
       "slug": "our-bakery",
       "image": "images/Cupcakes.webp",
       "products": [
         {
           "name": "Chocolate Chip Muffins",
-          "slug": "chocolate-chip-cupcakes",
-          "image": "images/Cupcakes.webp"
+          "slug": "gluten-free-india-chocolate-chip-muffins-300g",
+          "image": "images/Cupcakes.webp",
+          "images": [
+            "images/Cupcakes.webp",
+            "images/gluten-free-india-chocolate-chip-muffins-300g-2.webp",
+            "images/gluten-free-india-chocolate-chip-muffins-300g-3.webp"
+          ],
+          "price": "₹350",
+          "weight": "6 Pieces",
+          "description": "Freshly baked, delightfully fluffy gluten-free muffins. Loaded with premium inclusions, these are the perfect guilt-free morning treat or afternoon snack.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
         },
         {
           "name": "Fruit and Nut Muffins",
-          "slug": "fruit-muffins",
-          "image": "images/fanMuffins.png"
+          "slug": "gluten-free-india-fruit-and-nut-muffins-300g",
+          "image": "images/fanMuffins.webp",
+          "images": [
+            "images/fanMuffins.webp",
+            "images/gluten-free-india-fruit-and-nut-muffins-300g-2.webp",
+            "images/gluten-free-india-fruit-and-nut-muffins-300g-3.webp"
+          ],
+          "price": "₹350",
+          "weight": "6 Pieces",
+          "description": "Freshly baked, delightfully fluffy gluten-free muffins. Loaded with premium inclusions, these are the perfect guilt-free morning treat or afternoon snack.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
         },
         {
           "name": "Jar Cake",
-          "slug": "jar-cake",
-          "image": "images/JarCakes.png"
+          "slug": "gluten-free-india-jar-cake-250g",
+          "image": "images/gluten-free-india-jar-cake-250g.webp",
+          "images": [
+            "images/gluten-free-india-jar-cake-250g.webp",
+            "images/gluten-free-india-jar-cake-250g-2.webp",
+            "images/gluten-free-india-jar-cake-250g-3.webp"
+          ],
+          "price": "₹350",
+          "weight": "250g",
+          "description": "Indulge in layers of our rich, gluten-free cake perfectly portioned in a convenient, aesthetically pleasing jar. A delightful treat on the go!",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
         },
         {
           "name": "Choco Dipped Muffins",
-          "slug": "choco-dip-muffins",
-          "image": "images/chocodipped.png"
+          "slug": "gluten-free-india-choco-dipped-muffins-300g",
+          "image": "images/gluten-free-india-choco-dipped-muffins-300g.webp",
+          "images": [
+            "images/gluten-free-india-choco-dipped-muffins-300g.webp",
+            "images/gluten-free-india-choco-dipped-muffins-300g-2.webp",
+            "images/gluten-free-india-choco-dipped-muffins-300g-3.webp"
+          ],
+          "price": "₹350",
+          "weight": "6 Pieces",
+          "description": "Freshly baked, delightfully fluffy gluten-free muffins. Loaded with premium inclusions, these are the perfect guilt-free morning treat or afternoon snack.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
         },
         {
-          "name": "Chocolate or Fruit and Nuts Slice Cake",
-          "slug": "slice-cake-chocolate",
-          "image": "images/fruitSliceCake.png"
+          "name": "Fruit and Nuts Slice Cake",
+          "slug": "gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g",
+          "image": "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g.webp",
+          "images": [
+            "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g.webp",
+            "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g-2.webp"
+          ],
+          "price": "₹350",
+          "weight": "300g",
+          "description": "A decadent, perfectly moist gluten-free slice cake bursting with rich flavors. Ideal for sharing with family or enjoying with a hot cup of coffee.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
         },
         {
-          "name": "Chocolate or Fruit and Nuts Round Cake",
-          "slug": "round-cake-chocolate",
-          "image": "images/fruitRoundCake.png"
+          "name": "Fruit and Nuts Round Cake",
+          "slug": "gluten-free-india-fruit-and-nuts-round-cake-500g",
+          "image": "images/gluten-free-india-fruit-and-nuts-round-cake-500g.webp",
+          "images": [
+            "images/gluten-free-india-fruit-and-nuts-round-cake-500g.webp",
+            "images/gluten-free-india-fruit-and-nuts-round-cake-500g-2.webp"
+          ],
+          "price": "₹550, ₹850",
+          "weight": "500g, 800g",
+          "description": "A beautiful, celebration ready gluten free fruit and nuts round cake. Baked fresh with wholesome ingredients to ensure every bite is soft, moist, and unforgettable.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
         },
         {
           "name": "Pineapple Pastry",
-          "slug": "pineapple-Pastry",
-          "image": "images/pineapplepastry.png"
+          "slug": "gluten-free-india-pineapple-pastry-250g",
+          "image": "images/pineapplepastry.webp",
+          "price": "₹350",
+          "weight": "2 Pieces",
+          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
+          "ingredientsImage": "",
+          "shortName": "Pineapple Pastry",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "images": [
+            "images/pineapplepastry.webp"
+          ]
         },
         {
           "name": "Black Forest Pastry",
-          "slug": "black-forest-Pastry",
-          "image": "images/blackForestPastry.png"
+          "slug": "gluten-free-india-black-forest-pastry-250g",
+          "image": "images/blackForestPastry.webp",
+          "price": "₹350",
+          "weight": "2 Pieces",
+          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
+          "ingredientsImage": "",
+          "shortName": "Black Forest Pastry",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "images": [
+            "images/blackForestPastry.webp"
+          ]
         },
         {
           "name": "Truffle Pastry",
-          "slug": "truffle-Pastry",
-          "image": "images/trufflePastry.png"
+          "slug": "gluten-free-india-truffle-pastry-250g",
+          "image": "images/trufflePastry.webp",
+          "price": "₹350",
+          "weight": "2 Pieces",
+          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
+          "ingredientsImage": "",
+          "shortName": "Truffle Pastry",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "images": [
+            "images/trufflePastry.webp"
+          ]
         },
         {
-          "name": "Custom cakes",
-          "slug": "custom-cakes",
-          "image": "images/customCake.png"
+          "name": "Cream Cakes (Customizable)",
+          "slug": "gluten-free-india-custom-cakes-500g",
+          "image": "images/customCake.webp",
+          "price": "₹1200",
+          "weight": "500g",
+          "description": "Work with our master bakers to create a completely customized, 100% gluten-free cake for your special occasion. Made with premium ingredients and unparalleled care.\n\nOur Popular Cream Cake Styles:\n- Black Forest\n- Pineapple Cake\n- Fruit Cake\n- Coconut Cake\n- Silk Cake\n- Lambeth Cake",
+          "ingredientsImage": "",
+          "shortName": "Custom cakes",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "images": [
+            "images/customCake.webp",
+            "images/gluten-free-india-custom-cakes-500g-2.webp",
+            "images/gluten-free-india-custom-cakes-500g-3.webp",
+            "images/gluten-free-india-custom-cakes-500g-4.webp",
+            "images/gluten-free-india-custom-cakes-500g-5.webp",
+            "images/gluten-free-india-custom-cakes-500g-6.webp",
+            "images/gluten-free-india-custom-cakes-500g-7.webp",
+            "images/gluten-free-india-custom-cakes-500g-8.webp"
+          ]
+        },
+        {
+          "name": "Truffle Cake",
+          "slug": "truffle-cake",
+          "image": "images/truffle-cake.webp",
+          "images": [
+            "images/truffle-cake.webp",
+            "images/truffle-cake-2.webp"
+          ],
+          "price": "₹1200",
+          "weight": "500g",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "description": "Work with our master bakers to create a completely customized, 100% gluten-free cake for your special occasion. Made with premium ingredients and unparalleled care.",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "ingredientsImage": ""
+        },
+        {
+          "name": "Chocolate Round Cake",
+          "slug": "chocolate-round-cake",
+          "image": "images/chocolate-round-cake.webp",
+          "images": [
+            "images/chocolate-round-cake.webp",
+            "images/chocolate-round-cake-2.webp"
+          ],
+          "price": "₹550, ₹850",
+          "weight": "₹550, ₹850",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "description": "A beautiful, celebration ready gluten free chocolate round cake. Baked fresh with wholesome ingredients to ensure every bite is soft, moist, and unforgettable.",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "ingredientsImage": ""
+        },
+        {
+          "name": "Chocolate Slice Cake",
+          "slug": "chocolate-slice-cake",
+          "image": "images/chocolate-slice-cake.webp",
+          "images": [
+            "images/chocolate-slice-cake.webp",
+            "images/chocolate-slice-cake-2.webp"
+          ],
+          "price": "₹350",
+          "weight": "300g",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "description": "A decadent, perfectly moist gluten-free slice cake bursting with rich flavors. Ideal for sharing with family or enjoying with a hot cup of coffee.",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "ingredientsImage": ""
         }
       ]
     },
@@ -63,256 +232,679 @@
       "image": "images/gluten-free-multigrain-flour-5kg.webp",
       "products": [
         {
-          "name": "Gluten Free Multigrain Flour (5Kg)",
-          "slug": "gluten-free-multigrain-flour-5kg",
-          "image": "images/gluten-free-multigrain-flour-5kg.webp"
+          "name": "Multigrain Flour",
+          "slug": "wheafree-gluten-free-multigrain-flour-5kg",
+          "image": "images/gluten-free-multigrain-flour-5kg.webp",
+          "price": "",
+          "weight": "1Kg, 5Kg",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Multigrain Flour",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-multigrain-flour-5kg.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Gluten Free Besan (1Kg)",
-          "slug": "gluten-free-besan-1kg",
-          "image": "images/gluten-free-besan-1kg.webp"
+          "name": "Besan",
+          "slug": "wheafree-gluten-free-besan-1kg",
+          "image": "images/gluten-free-besan-1kg.webp",
+          "price": "",
+          "weight": "1Kg",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Besan",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-besan-1kg.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Gluten Free Missi Roti Flour (1Kg)",
-          "slug": "gluten-free-missi-roti-flour-1kg",
-          "image": "images/gluten-free-missi-roti-flour-1kg.webp"
+          "name": "Missi Roti Flour",
+          "slug": "wheafree-gluten-free-missi-roti-flour-1kg",
+          "image": "images/gluten-free-missi-roti-flour-1kg.webp",
+          "price": "",
+          "weight": "1Kg",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Missi Roti Flour",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-missi-roti-flour-1kg.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Gluten Free Corn Flour (200g)",
-          "slug": "gluten-free-corn-flour-200g",
-          "image": "images/gluten-free-corn-flour-200g.webp"
+          "name": "Corn Flour",
+          "slug": "wheafree-gluten-free-corn-flour-200g",
+          "image": "images/gluten-free-corn-flour-200g.webp",
+          "price": "",
+          "weight": "200g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Corn Flour",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-corn-flour-200g.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Gluten Free Jowar Atta (1kg)",
-          "slug": "gluten-free-jowar-atta-1kg",
-          "image": "images/gluten-free-jowar-atta-1kg.webp"
+          "name": "Jowar Atta",
+          "slug": "wheafree-gluten-free-jowar-atta-1kg",
+          "image": "images/gluten-free-jowar-atta-1kg.webp",
+          "price": "",
+          "weight": "1kg",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Jowar Atta",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-jowar-atta-1kg.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Gluten Free Maize Flour (Makki Atta) - 1Kg",
-          "slug": "gluten-free-maize-flour-makki-atta-1kg",
-          "image": "images/gluten-free-maize-flour-makki-atta-1kg.webp"
+          "name": "Maize Flour (Makki Atta)",
+          "slug": "wheafree-gluten-free-maize-flour-makki-atta-1kg",
+          "image": "images/gluten-free-maize-flour-makki-atta-1kg.webp",
+          "price": "",
+          "weight": "1kg",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Maize Flour (Makki Atta)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-maize-flour-makki-atta-1kg.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Gluten Free Kuttu Atta (Buckwheat Flour) - 500g",
-          "slug": "gluten-free-kuttu-atta-buckwheat-flour-500g",
-          "image": "images/gluten-free-kuttu-atta-buckwheat-flour-500g.webp"
+          "name": "Kuttu Atta (Buckwheat Flour)",
+          "slug": "wheafree-gluten-free-kuttu-atta-buckwheat-flour-500g",
+          "image": "images/gluten-free-kuttu-atta-buckwheat-flour-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Kuttu Atta (Buckwheat Flour)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-kuttu-atta-buckwheat-flour-500g.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Gluten Free Singhara Atta (Water Chestnut Flour) - 500g",
-          "slug": "gluten-free-singhara-atta-water-chestnut-flour-500g",
-          "image": "images/gluten-free-singhara-atta-water-chestnut-flour-500g.webp"
+          "name": "Singhara Atta",
+          "slug": "wheafree-gluten-free-singhara-atta-water-chestnut-flour-500g",
+          "image": "images/gluten-free-singhara-atta-water-chestnut-flour-500g.webp",
+          "price": "",
+          "weight": "500t",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Singhara Atta (Water Chestnut Flour)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-singhara-atta-water-chestnut-flour-500g.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Everhealth High Protein Low Carb Atta - 1Kg",
-          "slug": "everhealth-high-protein-low-carb-atta-1kg",
-          "image": "images/everhealth-high-protein-low-carb-atta-1kg.webp"
-        },
-        {
-          "name": "Gluten Free Multigrain Flour - Pack of 2 - 5kg Each (Free Ragi Millet Soup)",
-          "slug": "gluten-free-multigrain-pack-of-2-5kg-each",
-          "image": "images/gluten-free-multigrain-pack-of-2-5kg-each.webp"
-        },
-        {
-          "name": "Gluten Free Multigrain Flour (5kg) + Free Maida Replacer (250g)",
-          "slug": "gluten-free-multigrain-flour-5kg-free-maida-replacer-250g",
-          "image": "images/gluten-free-multigrain-flour-5kg-free-maida-replacer-250g.webp"
-        },
-        {
-          "name": "Gluten Free Multigrain Flour (1kg x 2) + Free Besan (250g)",
-          "slug": "gluten-free-multigrain-flour-1kg-x-2-free-besan-250g",
-          "image": "images/gluten-free-multigrain-flour-1kg-x-2-free-besan-250g.webp"
-        },
-        {
-          "name": "Sai Healthy Aata",
+          "name": "Healthy Aata",
           "slug": "sai-healthy-aata",
-          "image": "images/sai-healthy-aata.webp"
+          "image": "images/sai-healthy-aata.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Healthy Aata",
+          "brand": "Sai",
+          "tags": [],
+          "images": [
+            "images/sai-healthy-aata.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Sai Multigrain aata",
+          "name": "Multigrain Aata",
           "slug": "sai-multigrain-aata",
-          "image": "images/sai-multigrain-aata.webp"
+          "image": "images/sai-multigrain-aata.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Multigrain aata",
+          "brand": "Sai",
+          "tags": [],
+          "images": [
+            "images/sai-multigrain-aata.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Magical grain",
+          "name": "Atta Mix",
           "slug": "magical-grain",
-          "image": "images/magical-grain.webp"
+          "image": "images/magical-grain.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Grain",
+          "brand": "Magical",
+          "tags": [],
+          "images": [
+            "images/magical-grain.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Navahar",
+          "name": "Multigrain Atta",
           "slug": "navahar",
-          "image": "images/navahar.webp"
+          "image": "images/navahar.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Navahar",
+          "brand": "Navahar",
+          "tags": [],
+          "images": [
+            "images/navahar.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet",
+          "name": "White Flour",
           "slug": "anmolpreet",
-          "image": "images/anmolpreet.webp"
+          "image": "images/anmolpreet.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Anmolpreet",
+          "brand": "Anmolpreet",
+          "tags": [],
+          "images": [
+            "images/anmolpreet.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo",
+          "name": "Chapati Atta",
           "slug": "fidalgo",
-          "image": "images/fidalgo.webp"
+          "image": "images/fidalgo.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Fidalgo",
+          "brand": "Fidalgo",
+          "tags": [],
+          "images": [
+            "images/fidalgo.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Zerog Lite",
+          "name": "Lite Flour",
           "slug": "zerog-lite",
-          "image": "images/zerog-lite.webp"
+          "image": "images/zerog-lite.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Lite",
+          "brand": "Zerog",
+          "tags": [],
+          "images": [
+            "images/zerog-lite.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Bewell ragi flour",
+          "name": "Ragi Flour",
           "slug": "bewell-ragi-flour",
-          "image": "images/bewell-ragi-flour.jpg"
+          "image": "images/bewell-ragi-flour.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ragi flour",
+          "brand": "Bewell",
+          "tags": [],
+          "images": [
+            "images/bewell-ragi-flour.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Bewell rice flour",
+          "name": "Rice Flour",
           "slug": "bewell-rice-flour",
-          "image": "images/bewell-rice-flour.jpg"
+          "image": "images/bewell-rice-flour.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Rice flour",
+          "brand": "Bewell",
+          "tags": [],
+          "images": [
+            "images/bewell-rice-flour.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Bewell bajra flour",
+          "name": "Bajra Flour",
           "slug": "bewell-bajra-flour",
-          "image": "images/bewell-bajra-flour.jpg"
+          "image": "images/bewell-bajra-flour.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Bajra flour",
+          "brand": "Bewell",
+          "tags": [],
+          "images": [
+            "images/bewell-bajra-flour.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Zerog maida replacer",
+          "name": "Maida Replacer",
           "slug": "zerog-maida-replacer",
-          "image": "images/zerog-maida-replacer.webp"
+          "image": "images/zerog-maida-replacer.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Maida replacer",
+          "brand": "Zerog",
+          "tags": [],
+          "images": [
+            "images/zerog-maida-replacer.webp"
+          ],
+          "ingredients": ""
         }
       ]
     },
     {
-      "name": "Cookies & Biscuits",
-      "slug": "cookies-biscuits",
+      "name": "Biscuits",
+      "slug": "Biscuits",
       "image": "images/gluten-free-choco-d-lite-biscuits-100g.webp",
       "products": [
         {
-          "name": "Gluten Free Elaichi Cookies",
-          "slug": "gluten-free-elaichi-cookies",
-          "image": "images/gluten-free-elaichi-cookies.webp"
+          "name": "Wheafree Gluten Free Elaichi Cookies",
+          "slug": "wheafree-gluten-free-elaichi-cookies",
+          "image": "images/gluten-free-elaichi-cookies.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Elaichi Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Jeera Cookies",
-          "slug": "gluten-free-jeera-cookies",
-          "image": "images/gluten-free-jeera-cookies.webp"
+          "name": "Wheafree Gluten Free Jeera Cookies",
+          "slug": "wheafree-gluten-free-jeera-cookies",
+          "image": "images/gluten-free-jeera-cookies.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Jeera Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Chocochip Cookies",
-          "slug": "gluten-free-chocochip-cookies",
-          "image": "images/gluten-free-chocochip-cookies.webp"
+          "name": "Wheafree Gluten Free Chocochip Cookies",
+          "slug": "wheafree-gluten-free-chocochip-cookies",
+          "image": "images/gluten-free-chocochip-cookies.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Chocochip Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Choco D’Lite Biscuits - 100g",
-          "slug": "gluten-free-choco-d-lite-biscuits-100g",
-          "image": "images/gluten-free-choco-d-lite-biscuits-100g.webp"
+          "name": "Wheafree Gluten Free Choco D’Lite Biscuits - 100g",
+          "slug": "wheafree-gluten-free-choco-dlite-biscuits-100g",
+          "image": "images/gluten-free-choco-d-lite-biscuits-100g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Choco D’Lite Biscuits",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Jam Biscuits",
-          "slug": "gluten-free-jam-biscuits",
-          "image": "images/gluten-free-jam-biscuits.webp"
+          "name": "Wheafree Gluten Free Jam Biscuits",
+          "slug": "wheafree-gluten-free-jam-biscuits",
+          "image": "images/gluten-free-jam-biscuits.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Jam Biscuits",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Coconut Cookies - 200g",
-          "slug": "gluten-free-coconut-cookies-200g",
-          "image": "images/gluten-free-coconut-cookies-200g.webp"
+          "name": "Wheafree Gluten Free Coconut Cookies - 200g",
+          "slug": "wheafree-gluten-free-coconut-cookies-200g",
+          "image": "images/gluten-free-coconut-cookies-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Coconut Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Double Chocochip Cookies - 200g",
-          "slug": "gluten-free-double-chocochip-cookies-200g",
-          "image": "images/gluten-free-double-chocochip-cookies-200g.webp"
+          "name": "Wheafree Gluten Free Double Chocochip Cookies - 200g",
+          "slug": "wheafree-gluten-free-double-chocochip-cookies-200g",
+          "image": "images/gluten-free-double-chocochip-cookies-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Double Chocochip Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Pista Coconut Cookies - 200g",
-          "slug": "gluten-free-pista-coconut-cookies-200g",
-          "image": "images/gluten-free-pista-coconut-cookies-200g.webp"
+          "name": "Wheafree Gluten Free Pista Coconut Cookies - 200g",
+          "slug": "wheafree-gluten-free-pista-coconut-cookies-200g",
+          "image": "images/gluten-free-pista-coconut-cookies-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pista Coconut Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Ajwain Cookies - 200g",
-          "slug": "gluten-free-ajwain-cookies-200g",
-          "image": "images/gluten-free-ajwain-cookies-200g.webp"
+          "name": "Wheafree Gluten Free Ajwain Cookies - 200g",
+          "slug": "wheafree-gluten-free-ajwain-cookies-200g",
+          "image": "images/gluten-free-ajwain-cookies-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ajwain Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Khatai Cookies",
-          "slug": "gluten-free-khatai-cookies",
-          "image": "images/gluten-free-khatai-cookies.webp"
+          "name": "Wheafree Gluten Free Khatai Cookies",
+          "slug": "wheafree-gluten-free-khatai-cookies",
+          "image": "images/gluten-free-khatai-cookies.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Khatai Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Kaju Butter Cookies - 200g",
-          "slug": "gluten-free-kaju-butter-cookies-200g",
-          "image": "images/gluten-free-kaju-butter-cookies-200g.webp"
+          "name": "Wheafree Gluten Free Kaju Butter Cookies - 200g",
+          "slug": "wheafree-gluten-free-kaju-butter-cookies-200g",
+          "image": "images/gluten-free-kaju-butter-cookies-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Kaju Butter Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Choco Cookies",
-          "slug": "gluten-free-choco-cookies",
-          "image": "images/gluten-free-choco-cookies.webp"
+          "name": "Wheafree Gluten Free Choco Cookies",
+          "slug": "wheafree-gluten-free-choco-cookies",
+          "image": "images/gluten-free-choco-cookies.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Choco Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Butter Masala Biscuits - 120g",
-          "slug": "gluten-free-butter-masala-biscuits-120g",
-          "image": "images/gluten-free-butter-masala-biscuits-120g.webp"
+          "name": "Wheafree Gluten Free Butter Masala Biscuits - 120g",
+          "slug": "wheafree-gluten-free-butter-masala-biscuits-120g",
+          "image": "images/gluten-free-butter-masala-biscuits-120g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Butter Masala Biscuits",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Coco Vanilla Biscuits - 200g",
-          "slug": "gluten-free-coco-vanilla-biscuits-200g",
-          "image": "images/gluten-free-coco-vanilla-biscuits-200g.webp"
+          "name": "Wheafree Gluten Free Coco Vanilla Biscuits - 200g",
+          "slug": "wheafree-gluten-free-coco-vanilla-biscuits-200g",
+          "image": "images/gluten-free-coco-vanilla-biscuits-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Coco Vanilla Biscuits",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Almond Cookies - 200g",
-          "slug": "gluten-free-almond-cookies-200g",
-          "image": "images/gluten-free-almond-cookies-200g.webp"
+          "name": "Wheafree Gluten Free Almond Cookies - 200g",
+          "slug": "wheafree-gluten-free-almond-cookies-200g",
+          "image": "images/gluten-free-almond-cookies-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Almond Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Butter Namkeen Cookies - 200g",
-          "slug": "gluten-free-butter-namkeen-cookies-200g",
-          "image": "images/gluten-free-butter-namkeen-cookies-200g.webp"
+          "name": "Wheafree Gluten Free Butter Namkeen Cookies - 200g",
+          "slug": "wheafree-gluten-free-butter-namkeen-cookies-200g",
+          "image": "images/gluten-free-butter-namkeen-cookies-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Butter Namkeen Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Hi Fibre Digestive Cookies - 200g",
-          "slug": "gluten-free-hi-fibre-digestive-cookies-200g",
-          "image": "images/gluten-free-hi-fibre-digestive-cookies-200g.webp"
+          "name": "Wheafree Gluten Free Hi Fibre Digestive Cookies - 200g",
+          "slug": "wheafree-gluten-free-hi-fibre-digestive-cookies-200g",
+          "image": "images/gluten-free-hi-fibre-digestive-cookies-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Hi Fibre Digestive Cookies",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Strawberry Cream Biscuits - 200g",
-          "slug": "gluten-free-strawberry-cream-biscuits-200g",
-          "image": "images/gluten-free-strawberry-cream-biscuits-200g.webp"
+          "name": "Wheafree Gluten Free Strawberry Cream Biscuits - 200g",
+          "slug": "wheafree-gluten-free-strawberry-cream-biscuits-200g",
+          "image": "images/gluten-free-strawberry-cream-biscuits-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Strawberry Cream Biscuits",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
           "name": "Fidalgo chocochip",
           "slug": "fidalgo-chocochip",
-          "image": "images/fidalgo-chocochip.webp"
+          "image": "images/fidalgo-chocochip.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Chocochip",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Fidalgo Ajwain",
           "slug": "fidalgo-ajwain",
-          "image": "images/fidalgo-ajwain.webp"
+          "image": "images/fidalgo-ajwain.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ajwain",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Fidalgo Besan khatai",
           "slug": "fidalgo-besan-khatai",
-          "image": "images/fidalgo-besan-khatai.webp"
+          "image": "images/fidalgo-besan-khatai.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Besan khatai",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Fidalgo jeera",
           "slug": "fidalgo-jeera",
-          "image": "images/fidalgo-jeera.webp"
+          "image": "images/fidalgo-jeera.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Jeera",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Fidalgo elaichi",
           "slug": "fidalgo-elaichi",
-          "image": "images/fidalgo-elaichi.webp"
+          "image": "images/fidalgo-elaichi.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Elaichi",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Fidalgo butter",
           "slug": "fidalgo-butter",
-          "image": "images/fidalgo-butter.webp"
+          "image": "images/fidalgo-butter.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Butter",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Fidalgo Desi ghee aata",
           "slug": "fidalgo-desi-ghee-aata",
-          "image": "images/fidalgo-desi-ghee-aata.webp"
+          "image": "images/fidalgo-desi-ghee-aata.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Desi ghee aata",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Fidalgo coconut",
           "slug": "fidalgo-coconut",
-          "image": "images/fidalgo-coconut.webp"
+          "image": "images/fidalgo-coconut.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Coconut",
+          "brand": "Fidalgo",
+          "tags": []
         }
       ]
     },
@@ -322,111 +914,293 @@
       "image": "https://www.wheafree.com/cdn/shop/files/01_2595dcb7-0d64-423a-8a70-9ae5bf985da8.webp?v=1764999319",
       "products": [
         {
-          "name": "Gluten Free Ready to Eat Masala Parantha (4Pc)",
-          "slug": "gluten-free-ready-to-eat-masala-parantha-4pc",
-          "image": "images/gluten-free-ready-to-eat-masala-parantha-4pc.webp"
+          "name": "Wheafree Gluten Free Ready to Eat Masala Parantha (4Pc)",
+          "slug": "wheafree-gluten-free-ready-to-eat-masala-parantha-4pc",
+          "image": "images/gluten-free-ready-to-eat-masala-parantha-4pc.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ready to Eat Masala Parantha",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Ready to Eat Masala Missi Roti (4pcs)",
-          "slug": "gluten-free-ready-to-eat-masala-missi-roti-4pcs",
-          "image": "images/gluten-free-ready-to-eat-masala-missi-roti-4pcs.webp"
+          "name": "Wheafree Gluten Free Ready to Eat Masala Missi Roti (4pcs)",
+          "slug": "wheafree-gluten-free-ready-to-eat-masala-missi-roti-4pcs",
+          "image": "images/gluten-free-ready-to-eat-masala-missi-roti-4pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ready to Eat Masala Missi Rotis)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Chesse Stuffed Garlic Bread – Eggless - 1Pc",
-          "slug": "gluten-free-chesse-stuffed-garlic-bread-eggless-1pc",
-          "image": "images/gluten-free-chesse-stuffed-garlic-bread-eggless-1pc.webp"
+          "name": "Wheafree Gluten Free Chesse Stuffed Garlic Bread – Eggless - 1Pc",
+          "slug": "wheafree-gluten-free-chesse-stuffed-garlic-bread-eggless-1pc",
+          "image": "images/gluten-free-chesse-stuffed-garlic-bread-eggless-1pc.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Chesse Stuffed Garlic Bread",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Ready to Eat Farm House Pizza (Eggless)- 1Pc",
-          "slug": "gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc",
-          "image": "images/gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc.webp"
+          "name": "Wheafree Gluten Free Ready to Eat Farm House Pizza (Eggless)- 1Pc",
+          "slug": "wheafree-gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc",
+          "image": "images/gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ready to Eat Farm House Pizza",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Ready to Eat Veggie Delight  Pizza (Eggless)- 1Pc",
-          "slug": "gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc",
-          "image": "images/gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc.webp"
+          "name": "Wheafree Gluten Free Ready to Eat Veggie Delight  Pizza (Eggless)- 1Pc",
+          "slug": "wheafree-gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc",
+          "image": "images/gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ready to Eat Veggie Delight  Pizza",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
           "name": "Veggie Grilled Cheese Sandwich",
           "slug": "veggie-grilled-cheese-sandwich",
-          "image": "images/veggie-grilled-cheese-sandwich.webp"
+          "image": "images/veggie-grilled-cheese-sandwich.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Veggie Grilled Cheese Sandwich",
+          "brand": "",
+          "tags": []
         },
         {
-          "name": "Gluten Free Ready to Eat Grilled Sandwich- 1Pc",
-          "slug": "gluten-free-ready-to-eat-grilled-sandwich-1pc",
-          "image": "images/gluten-free-ready-to-eat-grilled-sandwich-1pc.webp"
+          "name": "Wheafree Gluten Free Ready to Eat Grilled Sandwich- 1Pc",
+          "slug": "wheafree-gluten-free-ready-to-eat-grilled-sandwich-1pc",
+          "image": "images/gluten-free-ready-to-eat-grilled-sandwich-1pc.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ready to Eat Grilled Sandwich",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Ready to Eat Pizza (Eggless)- 1Pc",
-          "slug": "gluten-free-ready-to-eat-pizza-eggless-1pc",
-          "image": "images/gluten-free-ready-to-eat-pizza-eggless-1pc.webp"
+          "name": "Wheafree Gluten Free Ready to Eat Pizza (Eggless)- 1Pc",
+          "slug": "wheafree-gluten-free-ready-to-eat-pizza-eggless-1pc",
+          "image": "images/gluten-free-ready-to-eat-pizza-eggless-1pc.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ready to Eat Pizza",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Ready to Eat Aloo Samosa (4pcs)",
-          "slug": "gluten-free-ready-to-eat-aloo-samosa-4pcs",
-          "image": "images/gluten-free-ready-to-eat-aloo-samosa-4pcs.webp"
+          "name": "Wheafree Gluten Free Ready to Eat Aloo Samosa (4pcs)",
+          "slug": "wheafree-gluten-free-ready-to-eat-aloo-samosa-4pcs",
+          "image": "images/gluten-free-ready-to-eat-aloo-samosa-4pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ready to Eat Aloo Samosas)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Ready to Eat Chapati (4pcs)",
-          "slug": "gluten-free-ready-to-eat-chapati-4pcs",
-          "image": "images/gluten-free-ready-to-eat-chapati-4pcs.webp"
+          "name": "Wheafree Gluten Free Ready to Eat Chapati (4pcs)",
+          "slug": "wheafree-gluten-free-ready-to-eat-chapati-4pcs",
+          "image": "images/gluten-free-ready-to-eat-chapati-4pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ready to Eat Chapatis)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         }
       ]
     },
     {
-      "name": "Indian Sweet Dishes",
-      "slug": "indian-sweets",
+      "name": "Sweet Dishes",
+      "slug": "sweets-dishes",
       "image": "images/jalebi.webp",
       "products": [
         {
-          "name": "Gluten Free Jalebi (250g)",
-          "slug": "gluten-free-jalebi-250g",
-          "image": "images/gluten-free-jalebi-250g.webp"
+          "name": "Wheafree Gluten Free Jalebi (250g)",
+          "slug": "wheafree-gluten-free-jalebi-250g",
+          "image": "images/gluten-free-jalebi-250g.webp",
+          "price": "",
+          "weight": "250g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Jalebi",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Gulab Jamun (300g)",
-          "slug": "gluten-free-gulab-jamun-300g",
-          "image": "images/gluten-free-gulab-jamun-300g.webp"
+          "name": "Wheafree Gluten Free Gulab Jamun (300g)",
+          "slug": "wheafree-gluten-free-gulab-jamun-300g",
+          "image": "images/gluten-free-gulab-jamun-300g.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Gulab Jamun",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Shakarpaara- 250g",
-          "slug": "gluten-free-shakarpaara-250g",
-          "image": "images/gluten-free-shakarpaara-250g.webp"
+          "name": "Wheafree Gluten Free Shakarpaara- 250g",
+          "slug": "wheafree-gluten-free-shakarpaara-250g",
+          "image": "images/gluten-free-shakarpaara-250g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Shakarpaara",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Kaju Barfi- 400g",
-          "slug": "gluten-free-kaju-barfi-400g",
-          "image": "images/gluten-free-kaju-barfi-400g.webp"
+          "name": "Wheafree Gluten Free Kaju Barfi- 400g",
+          "slug": "wheafree-gluten-free-kaju-barfi-400g",
+          "image": "images/gluten-free-kaju-barfi-400g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Kaju Barfi",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Besan Ladoo- 250g",
-          "slug": "gluten-free-besan-ladoo-250g",
-          "image": "images/gluten-free-besan-ladoo-250g.webp"
+          "name": "Wheafree Gluten Free Besan Ladoo- 250g",
+          "slug": "wheafree-gluten-free-besan-ladoo-250g",
+          "image": "images/gluten-free-besan-ladoo-250g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Besan Ladoo",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Gajak- 250g",
-          "slug": "gluten-free-gajak-250g",
-          "image": "images/gluten-free-gajak-250g.webp"
+          "name": "Wheafree Gluten Free Gajak- 250g",
+          "slug": "wheafree-gluten-free-gajak-250g",
+          "image": "images/gluten-free-gajak-250g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Gajak",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Gujia- 4Pcs",
-          "slug": "gluten-free-gujia-4pcs",
-          "image": "images/gluten-free-gujia-4pcs.webp"
+          "name": "Wheafree Gluten Free Gujia- 4Pcs",
+          "slug": "wheafree-gluten-free-gujia-4pcs",
+          "image": "images/gluten-free-gujia-4pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Gujias",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Desi Ghee Pinni- 200g",
-          "slug": "gluten-free-desi-ghee-pinni-200g",
-          "image": "images/gluten-free-desi-ghee-pinni-200g.webp"
+          "name": "Wheafree Gluten Free Desi Ghee Pinni- 200g",
+          "slug": "wheafree-gluten-free-desi-ghee-pinni-200g",
+          "image": "images/gluten-free-desi-ghee-pinni-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Desi Ghee Pinni",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Ghevar- 200g",
-          "slug": "gluten-free-ghevar-200g",
-          "image": "images/gluten-free-ghevar-200g.webp"
+          "name": "Wheafree Gluten Free Ghevar- 200g",
+          "slug": "wheafree-gluten-free-ghevar-200g",
+          "image": "images/gluten-free-ghevar-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ghevar",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Desi Ghee Kesar Ladoo (300g)",
-          "slug": "gluten-free-desi-ghee-kesar-ladoo-300g",
-          "image": "images/gluten-free-desi-ghee-kesar-ladoo-300g.webp"
+          "name": "Wheafree Gluten Free Desi Ghee Kesar Ladoo (300g)",
+          "slug": "wheafree-gluten-free-desi-ghee-kesar-ladoo-300g",
+          "image": "images/gluten-free-desi-ghee-kesar-ladoo-300g.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Desi Ghee Kesar Ladoo",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         }
       ]
     },
@@ -436,154 +1210,410 @@
       "image": "images/gluten-free-sandwich-bread-eggless-500g.webp",
       "products": [
         {
-          "name": "Gluten Free Bread (Eggless) (500g)",
-          "slug": "gluten-free-bread-eggless-500g",
-          "image": "images/gluten-free-bread-eggless-500g.webp"
+          "name": "Wheafree Gluten Free Bread (Eggless) (500g)",
+          "slug": "wheafree-gluten-free-bread-eggless-500g",
+          "image": "images/gluten-free-bread-eggless-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Bread",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Sandwich Bread (Eggless) (500g)",
-          "slug": "gluten-free-sandwich-bread-eggless-500g",
-          "image": "images/gluten-free-sandwich-bread-eggless-500g.webp"
+          "name": "Wheafree Gluten Free Sandwich Bread (Eggless) (500g)",
+          "slug": "wheafree-gluten-free-sandwich-bread-eggless-500g",
+          "image": "images/gluten-free-sandwich-bread-eggless-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Sandwich Bread",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Bread (500g)",
-          "slug": "gluten-free-bread-500g",
-          "image": "images/gluten-free-bread-500g.webp"
+          "name": "Wheafree Gluten Free Bread (500g)",
+          "slug": "wheafree-gluten-free-bread-500g",
+          "image": "images/gluten-free-bread-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Bread",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Pav – Eggless (6Pc)",
-          "slug": "gluten-free-pav-eggless-6pc",
-          "image": "images/gluten-free-pav-eggless-6pc.webp"
+          "name": "Wheafree Gluten Free Pav – Eggless (6Pc)",
+          "slug": "wheafree-gluten-free-pav-eggless-6pc",
+          "image": "images/gluten-free-pav-eggless-6pc.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pav",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Pizza Base Eggless (2pcs)",
-          "slug": "gluten-free-pizza-base-eggless-2pcs",
-          "image": "images/gluten-free-pizza-base-eggless-2pcs.webp"
+          "name": "Wheafree Gluten Free Pizza Base Eggless (2pcs)",
+          "slug": "wheafree-gluten-free-pizza-base-eggless-2pcs",
+          "image": "images/gluten-free-pizza-base-eggless-2pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pizza Bases)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Garlic Loaf – Eggless (350g)",
-          "slug": "gluten-free-garlic-loaf-eggless-350g",
-          "image": "images/gluten-free-garlic-loaf-eggless-350g.webp"
+          "name": "Wheafree Gluten Free Garlic Loaf – Eggless (350g)",
+          "slug": "wheafree-gluten-free-garlic-loaf-eggless-350g",
+          "image": "images/gluten-free-garlic-loaf-eggless-350g.webp",
+          "price": "",
+          "weight": "350g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Garlic Loaf",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Sandwich Bread (500g)",
-          "slug": "gluten-free-sandwich-bread-500g",
-          "image": "images/gluten-free-sandwich-bread-500g.webp"
+          "name": "Wheafree Gluten Free Sandwich Bread (500g)",
+          "slug": "wheafree-gluten-free-sandwich-bread-500g",
+          "image": "images/gluten-free-sandwich-bread-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Sandwich Bread",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Kulcha (2Pc)",
-          "slug": "gluten-free-kulcha-2pc",
-          "image": "images/gluten-free-kulcha-2pc.webp"
+          "name": "Wheafree Gluten Free Kulcha (2Pc)",
+          "slug": "wheafree-gluten-free-kulcha-2pc",
+          "image": "images/gluten-free-kulcha-2pc.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Kulcha",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Burgers (Eggless) (4 Pcs)",
-          "slug": "gluten-free-burgers-eggless-4-pcs",
-          "image": "images/gluten-free-burgers-eggless-4-pcs.webp"
+          "name": "Wheafree Gluten Free Burgers (Eggless) (4 Pcs)",
+          "slug": "wheafree-gluten-free-burgers-eggless-4-pcs",
+          "image": "images/gluten-free-burgers-eggless-4-pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Burgerss)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Sweet Bun (4 pcs)",
-          "slug": "gluten-free-sweet-bun-4-pcs",
-          "image": "images/gluten-free-sweet-bun-4-pcs.webp"
+          "name": "Wheafree Gluten Free Sweet Bun (4 pcs)",
+          "slug": "wheafree-gluten-free-sweet-bun-4-pcs",
+          "image": "images/gluten-free-sweet-bun-4-pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Sweet Buns)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Pav (6Pcs)",
-          "slug": "gluten-free-pav-6pcs",
-          "image": "images/gluten-free-pav-6pcs.webp"
+          "name": "Wheafree Gluten Free Pav (6Pcs)",
+          "slug": "wheafree-gluten-free-pav-6pcs",
+          "image": "images/gluten-free-pav-6pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pavs)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Pizza Base (2Pcs)",
-          "slug": "gluten-free-pizza-base-2pcs",
-          "image": "images/gluten-free-pizza-base-2pcs.webp"
+          "name": "Wheafree Gluten Free Pizza Base (2Pcs)",
+          "slug": "wheafree-gluten-free-pizza-base-2pcs",
+          "image": "images/gluten-free-pizza-base-2pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pizza Bases)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Kulcha – Eggless (2Pc)",
-          "slug": "gluten-free-kulcha-eggless-2pc",
-          "image": "images/gluten-free-kulcha-eggless-2pc.webp"
+          "name": "Wheafree Gluten Free Kulcha – Eggless (2Pc)",
+          "slug": "wheafree-gluten-free-kulcha-eggless-2pc",
+          "image": "images/gluten-free-kulcha-eggless-2pc.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Kulcha",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Hotdog (4Pc)",
-          "slug": "gluten-free-hotdog-4pc",
-          "image": "images/gluten-free-hotdog-4pc.webp"
+          "name": "Wheafree Gluten Free Hotdog (4Pc)",
+          "slug": "wheafree-gluten-free-hotdog-4pc",
+          "image": "images/gluten-free-hotdog-4pc.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Hotdog",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Sweet Bun (Eggless) 4Pcs",
-          "slug": "gluten-free-sweet-bun-eggless-4pcs",
-          "image": "images/gluten-free-sweet-bun-eggless-4pcs.webp"
+          "name": "Wheafree Gluten Free Sweet Bun (Eggless) 4Pcs",
+          "slug": "wheafree-gluten-free-sweet-bun-eggless-4pcs",
+          "image": "images/gluten-free-sweet-bun-eggless-4pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Sweet Buns",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Donuts (Eggless 3pcs)",
-          "slug": "gluten-free-donuts-eggless-3pcs",
-          "image": "images/gluten-free-donuts-eggless-3pcs.webp"
+          "name": "Wheafree Gluten Free Donuts (Eggless 3pcs)",
+          "slug": "wheafree-gluten-free-donuts-eggless-3pcs",
+          "image": "images/gluten-free-donuts-eggless-3pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Donutss)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Burgers (4Pcs)",
-          "slug": "gluten-free-burgers-4pcs",
-          "image": "images/gluten-free-burgers-4pcs.webp"
+          "name": "Wheafree Gluten Free Burgers (4Pcs)",
+          "slug": "wheafree-gluten-free-burgers-4pcs",
+          "image": "images/gluten-free-burgers-4pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Burgerss)",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Hotdog – Eggless (4Pc)",
-          "slug": "gluten-free-hotdog-eggless-4pc",
-          "image": "images/gluten-free-hotdog-eggless-4pc.webp"
+          "name": "Wheafree Gluten Free Hotdog – Eggless (4Pc)",
+          "slug": "wheafree-gluten-free-hotdog-eggless-4pc",
+          "image": "images/gluten-free-hotdog-eggless-4pc.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Hotdog",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
           "name": "Spring bread",
           "slug": "spring-bread",
-          "image": "images/spring-bread.webp"
+          "image": "images/spring-bread.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Bread",
+          "brand": "Spring",
+          "tags": []
         },
         {
           "name": "Spring Kulcha",
           "slug": "spring-kulcha",
-          "image": "images/spring-kulcha.webp"
+          "image": "images/spring-kulcha.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Kulcha",
+          "brand": "Spring",
+          "tags": []
         },
         {
           "name": "Spring burger bun",
           "slug": "spring-burger-bun",
-          "image": "images/spring-burger-bun.webp"
+          "image": "images/spring-burger-bun.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Burger bun",
+          "brand": "Spring",
+          "tags": []
         },
         {
           "name": "Spring pav",
           "slug": "spring-pav",
-          "image": "images/spring-pav.webp"
+          "image": "images/spring-pav.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pav",
+          "brand": "Spring",
+          "tags": []
         },
         {
           "name": "Spring pizza base",
           "slug": "spring-pizza-base",
-          "image": "images/spring-pizza-base.webp"
+          "image": "images/spring-pizza-base.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pizza base",
+          "brand": "Spring",
+          "tags": []
         },
         {
           "name": "Fidalgo bread",
           "slug": "fidalgo-bread",
-          "image": "images/fidalgo-bread.jpg"
+          "image": "images/fidalgo-bread.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Bread",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Fidalgo burger bun",
           "slug": "fidalgo-burger-bun",
-          "image": "images/fidalgo-burger-bun.webp"
+          "image": "images/fidalgo-burger-bun.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Burger bun",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Fidalgo pizza base",
           "slug": "fidalgo-pizza-base",
-          "image": "images/fidalgo-pizza-base.webp"
+          "image": "images/fidalgo-pizza-base.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pizza base",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Fidalgo kulcha",
           "slug": "fidalgo-kulcha",
-          "image": "images/fidalgo-kulcha.webp"
+          "image": "images/fidalgo-kulcha.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Kulcha",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Fidalgo pav",
           "slug": "fidalgo-pav",
-          "image": "images/fidalgo-pav.jpg"
+          "image": "images/fidalgo-pav.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pav",
+          "brand": "Fidalgo",
+          "tags": []
         },
         {
           "name": "Pure foods bread",
           "slug": "pure-foods-bread",
-          "image": "images/pure-foods-bread.webp"
+          "image": "images/pure-foods-bread.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Foods bread",
+          "brand": "Pure",
+          "tags": []
         },
         {
           "name": "Purefoods pizza base",
           "slug": "purefoods-pizza-base",
-          "image": "images/purefoods-pizza-base.webp"
+          "image": "images/purefoods-pizza-base.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pizza base",
+          "brand": "Purefoods",
+          "tags": []
         }
       ]
     },
@@ -593,129 +1623,322 @@
       "image": "images/gluten-free-rice-noodles-200g.webp",
       "products": [
         {
-          "name": "Gluten Free Rice Noodles - (200g)",
-          "slug": "gluten-free-rice-noodles-200g",
-          "image": "images/gluten-free-rice-noodles-200g.webp"
+          "name": "Wheafree Gluten Free Rice Noodles - (200g)",
+          "slug": "wheafree-gluten-free-rice-noodles-200g",
+          "image": "images/gluten-free-rice-noodles-200g.webp",
+          "price": "",
+          "weight": "200g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Rice Noodles",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Rice Maize Penne Pasta (250g)",
-          "slug": "gluten-free-rice-maize-penne-pasta-250g",
-          "image": "images/gluten-free-rice-maize-penne-pasta-250g.webp"
+          "name": "Wheafree Gluten Free Rice Maize Penne Pasta (250g)",
+          "slug": "wheafree-gluten-free-rice-maize-penne-pasta-250g",
+          "image": "images/gluten-free-rice-maize-penne-pasta-250g.webp",
+          "price": "",
+          "weight": "250g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Rice Maize Penne Pasta",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Cup Noodles (100g)",
-          "slug": "gluten-free-cup-noodles-100g",
-          "image": "images/gluten-free-cup-noodles-100g.webp"
+          "name": "Wheafree Gluten Free Cup Noodles (100g)",
+          "slug": "wheafree-gluten-free-cup-noodles-100g",
+          "image": "images/gluten-free-cup-noodles-100g.webp",
+          "price": "",
+          "weight": "100g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Cup Noodles",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Multigrain Fusilli (250g)",
-          "slug": "gluten-free-multigrain-fusilli-250g",
-          "image": "images/gluten-free-multigrain-fusilli-250g.webp"
+          "name": "Wheafree Gluten Free Multigrain Fusilli (250g)",
+          "slug": "wheafree-gluten-free-multigrain-fusilli-250g",
+          "image": "images/gluten-free-multigrain-fusilli-250g.webp",
+          "price": "",
+          "weight": "250g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Multigrain Fusilli",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Multigrain Flat Spaghetti - 200g",
-          "slug": "gluten-free-multigrain-flat-spaghetti-200g",
-          "image": "images/gluten-free-multigrain-flat-spaghetti-200g.webp"
+          "name": "Wheafree Gluten Free Multigrain Flat Spaghetti - 200g",
+          "slug": "wheafree-gluten-free-multigrain-flat-spaghetti-200g",
+          "image": "images/gluten-free-multigrain-flat-spaghetti-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Multigrain Flat Spaghetti",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Macaroni - 300g",
-          "slug": "gluten-free-macaroni-300g",
-          "image": "images/gluten-free-macaroni-300g.webp"
+          "name": "Wheafree Gluten Free Macaroni - 300g",
+          "slug": "wheafree-gluten-free-macaroni-300g",
+          "image": "images/gluten-free-macaroni-300g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Macaroni",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Rice Vermicelli – Sevian  (500g)",
-          "slug": "gluten-free-rice-vermicelli-sevian-500g",
-          "image": "images/gluten-free-rice-vermicelli-sevian-500g.webp"
+          "name": "Wheafree Gluten Free Rice Vermicelli – Sevian  (500g)",
+          "slug": "wheafree-gluten-free-rice-vermicelli-sevian-500g",
+          "image": "images/gluten-free-rice-vermicelli-sevian-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Rice Vermicelli – Sevian",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
           "name": "Combo Pack - Wheafree Gluten Free Macaroni (300g) & Rice Maize Penne Pasta (250g)",
-          "slug": "combo-pack-macaroni-penne",
-          "image": "images/combo-pack-macaroni-penne.webp"
+          "slug": "combo-pack-wheafree-gluten-free-macaroni-300g-rice-maize-penne-pasta-250g",
+          "image": "images/combo-pack-macaroni-penne.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pack - Wheafree  Macaroni & Rice Maize Penne Pasta",
+          "brand": "Combo",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
           "name": "Combo Pack - Wheafree Gluten Free Multigrain Fusilli (250g) and Macaroni (300g)",
-          "slug": "combo-pack-fusilli-macaroni",
-          "image": "images/combo-pack-fusilli-macaroni.webp"
+          "slug": "combo-pack-wheafree-gluten-free-multigrain-fusilli-250g-and-macaroni-300g",
+          "image": "images/combo-pack-fusilli-macaroni.webp",
+          "price": "",
+          "weight": "250g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pack - Wheafree  Multigrain Fusilli and Macaroni",
+          "brand": "Combo",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
           "name": "Mamy fuseli",
           "slug": "mamy-fuseli",
-          "image": "images/mamy-fuseli.webp"
+          "image": "images/mamy-fuseli.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Fuseli",
+          "brand": "Mamy",
+          "tags": []
         },
         {
           "name": "Mamy penne",
           "slug": "mamy-penne",
-          "image": "images/mamy-penne.webp"
+          "image": "images/mamy-penne.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Penne",
+          "brand": "Mamy",
+          "tags": []
         },
         {
           "name": "Mama vegetable noodles",
           "slug": "mama-vegetable-noodles",
-          "image": "images/mama-vegetable-noodles.webp"
+          "image": "images/mama-vegetable-noodles.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Vegetable noodles",
+          "brand": "Mama",
+          "tags": []
         },
         {
           "name": "Mama clear soup noodles",
           "slug": "mama-clear-soup-noodles",
-          "image": "images/mama-clear-soup-noodles.webp"
+          "image": "images/mama-clear-soup-noodles.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Clear soup noodles",
+          "brand": "Mama",
+          "tags": []
         },
         {
           "name": "Mama chicken noodles",
           "slug": "mama-chicken-noodles",
-          "image": "images/mama-chicken-noodles.webp"
+          "image": "images/mama-chicken-noodles.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Chicken noodles",
+          "brand": "Mama",
+          "tags": []
         },
         {
           "name": "Mama vermicelli",
           "slug": "mama-vermicelli",
-          "image": "images/mama-vermicelli.webp"
+          "image": "images/mama-vermicelli.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Vermicelli",
+          "brand": "Mama",
+          "tags": []
         },
         {
           "name": "Starlion vermicelli",
           "slug": "starlion-vermicelli",
-          "image": "images/starlion-vermicelli.jpg"
+          "image": "images/starlion-vermicelli.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Vermicelli",
+          "brand": "Starlion",
+          "tags": []
         },
         {
           "name": "Jvapa korean cheese ramen",
           "slug": "jvapa-korean-cheese-ramen",
-          "image": "images/jvapa-korean-cheese-ramen.webp"
+          "image": "images/jvapa-korean-cheese-ramen.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Korean cheese ramen",
+          "brand": "Jvapa",
+          "tags": []
         },
         {
           "name": "Jvapa korean kimchi ramen",
           "slug": "jvapa-korean-kimchi-ramen",
-          "image": "images/jvapa-korean-kimchi-ramen.webp"
+          "image": "images/jvapa-korean-kimchi-ramen.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Korean kimchi ramen",
+          "brand": "Jvapa",
+          "tags": []
         },
         {
           "name": "Jvapa rice paper",
           "slug": "jvapa-rice-paper",
-          "image": "images/jvapa-rice-paper.webp"
+          "image": "images/jvapa-rice-paper.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Rice paper",
+          "brand": "Jvapa",
+          "tags": []
         },
         {
           "name": "Grannaro pasta",
           "slug": "grannaro-pasta",
-          "image": "images/grannaro-pasta.webp"
+          "image": "images/grannaro-pasta.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pasta",
+          "brand": "Grannaro",
+          "tags": []
         },
         {
           "name": "Granbaro lasagna sheets",
           "slug": "granbaro-lasagna-sheets",
-          "image": "images/granbaro-lasagna-sheets.webp"
+          "image": "images/granbaro-lasagna-sheets.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Lasagna sheets",
+          "brand": "Granbaro",
+          "tags": []
         },
         {
           "name": "Grannaro sphagetti",
           "slug": "grannaro-sphagetti",
-          "image": "images/grannaro-sphagetti.jpg"
+          "image": "images/grannaro-sphagetti.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Sphagetti",
+          "brand": "Grannaro",
+          "tags": []
         },
         {
           "name": "Orgran macaroni",
           "slug": "orgran-macaroni",
-          "image": "images/orgran-macaroni.webp"
+          "image": "images/orgran-macaroni.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Macaroni",
+          "brand": "Orgran",
+          "tags": []
         },
         {
           "name": "Anmolpreet pasta",
           "slug": "anmolpreet-pasta",
-          "image": "images/anmolpreet-pasta.webp"
+          "image": "images/anmolpreet-pasta.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pasta",
+          "brand": "Anmolpreet",
+          "tags": []
         },
         {
           "name": "Anmolpreet macaroni",
           "slug": "anmolpreet-macaroni",
-          "image": "images/anmolpreet-macaroni.webp"
+          "image": "images/anmolpreet-macaroni.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Macaroni",
+          "brand": "Anmolpreet",
+          "tags": []
         }
       ]
     },
@@ -725,44 +1948,116 @@
       "image": "images/gluten-free-dosa-idli-mix-500g.webp",
       "products": [
         {
-          "name": "Gluten Free Maida Replacer (500g)",
-          "slug": "gluten-free-maida-replacer-500g",
-          "image": "images/gluten-free-maida-replacer-500g.webp"
+          "name": "Wheafree Gluten Free Maida Replacer (500g)",
+          "slug": "wheafree-gluten-free-maida-replacer-500g",
+          "image": "images/gluten-free-maida-replacer-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Maida Replacer",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Pancake Mix - 500g",
-          "slug": "gluten-free-pancake-mix-500g",
-          "image": "images/gluten-free-pancake-mix-500g.webp"
+          "name": "Wheafree Gluten Free Pancake Mix - 500g",
+          "slug": "wheafree-gluten-free-pancake-mix-500g",
+          "image": "images/gluten-free-pancake-mix-500g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pancake Mix",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Cake Mix (500g)",
-          "slug": "gluten-free-cake-mix-500g",
-          "image": "images/gluten-free-cake-mix-500g.webp"
+          "name": "Wheafree Gluten Free Cake Mix (500g)",
+          "slug": "wheafree-gluten-free-cake-mix-500g",
+          "image": "images/gluten-free-cake-mix-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Cake Mix",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Dosa/Idli Mix (500g)",
-          "slug": "gluten-free-dosa-idli-mix-500g",
-          "image": "images/gluten-free-dosa-idli-mix-500g.webp"
+          "name": "Wheafree Gluten Free Dosa/Idli Mix (500g)",
+          "slug": "wheafree-gluten-free-dosaidli-mix-500g",
+          "image": "images/gluten-free-dosa-idli-mix-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Dosa/Idli Mix",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Bread Mix (1kg)",
-          "slug": "gluten-free-bread-mix-1kg",
-          "image": "images/gluten-free-bread-mix-1kg.webp"
+          "name": "Wheafree Gluten Free Bread Mix (1kg)",
+          "slug": "wheafree-gluten-free-bread-mix-1kg",
+          "image": "images/gluten-free-bread-mix-1kg.webp",
+          "price": "",
+          "weight": "1kg",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Bread Mix",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Choco Cake Mix - 500g",
-          "slug": "gluten-free-choco-cake-mix-500g",
-          "image": "images/gluten-free-choco-cake-mix-500g.webp"
+          "name": "Wheafree Gluten Free Choco Cake Mix - 500g",
+          "slug": "wheafree-gluten-free-choco-cake-mix-500g",
+          "image": "images/gluten-free-choco-cake-mix-500g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Choco Cake Mix",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Bread Crumbs - 250g",
-          "slug": "gluten-free-bread-crumbs-250g",
-          "image": "images/gluten-free-bread-crumbs-250g.webp"
+          "name": "Wheafree Gluten Free Bread Crumbs - 250g",
+          "slug": "wheafree-gluten-free-bread-crumbs-250g",
+          "image": "images/gluten-free-bread-crumbs-250g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Bread Crumbs",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Ragi Millet Soup Mix - 150g (6 sachet)",
-          "slug": "gluten-free-ragi-millet-soup-mix-150g-6-sachet",
-          "image": "images/gluten-free-ragi-millet-soup-mix-150g-6-sachet.webp"
+          "name": "Wheafree Gluten Free Ragi Millet Soup Mix - 150g (6 sachet)",
+          "slug": "wheafree-gluten-free-ragi-millet-soup-mix-150g-6-sachet",
+          "image": "images/gluten-free-ragi-millet-soup-mix-150g-6-sachet.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ragi Millet Soup Mix",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         }
       ]
     },
@@ -774,27 +2069,72 @@
         {
           "name": "Wholefoods rusk",
           "slug": "wholefoods-rusk",
-          "image": "images/wholefoods-rusk.webp"
+          "image": "images/wholefoods-rusk.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Rusk",
+          "brand": "Wholefoods",
+          "tags": []
         },
         {
-          "name": "Gluten Free Milk Rusk - Eggless (300g)",
-          "slug": "gluten-free-milk-rusk-eggless-300g",
-          "image": "images/gluten-free-milk-rusk-eggless-300g.webp"
+          "name": "Wheafree Gluten Free Milk Rusk - Eggless (300g)",
+          "slug": "wheafree-gluten-free-milk-rusk-eggless-300g",
+          "image": "images/gluten-free-milk-rusk-eggless-300g.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Milk Rusk",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         },
         {
-          "name": "Gluten Free Cake Rusk - Contains Egg - (300g)",
-          "slug": "gluten-free-cake-rusk-contains-egg-300g",
-          "image": "images/gluten-free-cake-rusk-contains-egg-300g.webp"
+          "name": "Wheafree Gluten Free Cake Rusk - Contains Egg - (300g)",
+          "slug": "wheafree-gluten-free-cake-rusk-contains-egg-300g",
+          "image": "images/gluten-free-cake-rusk-contains-egg-300g.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Cake Rusk - Contains Egg",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Milk Rusk - Non-Veg (300g)",
-          "slug": "gluten-free-milk-rusk-non-veg-300g",
-          "image": "images/gluten-free-milk-rusk-non-veg-300g.webp"
+          "name": "Wheafree Gluten Free Milk Rusk - Non-Veg (300g)",
+          "slug": "wheafree-gluten-free-milk-rusk-non-veg-300g",
+          "image": "images/gluten-free-milk-rusk-non-veg-300g.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Milk Rusk - Non-Veg",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Cake Rusk Eggless - (300g)",
-          "slug": "gluten-free-cake-rusk-eggless-300g",
-          "image": "images/gluten-free-cake-rusk-eggless-300g.webp"
+          "name": "Wheafree Gluten Free Cake Rusk Eggless - (300g)",
+          "slug": "wheafree-gluten-free-cake-rusk-eggless-300g",
+          "image": "images/gluten-free-cake-rusk-eggless-300g.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Cake Rusk",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Eggless"
+          ]
         }
       ]
     },
@@ -804,144 +2144,360 @@
       "image": "images/gluten-free-achari-bites-250g.webp",
       "products": [
         {
-          "name": "Gluten Free Papri - 200g",
-          "slug": "gluten-free-papri-200g",
-          "image": "images/gluten-free-papri-200g.webp"
+          "name": "Wheafree Gluten Free Papri - 200g",
+          "slug": "wheafree-gluten-free-papri-200g",
+          "image": "images/gluten-free-papri-200g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Papri",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Chakli (400g)",
-          "slug": "gluten-free-chakli-400g",
-          "image": "images/gluten-free-chakli-400g.webp"
+          "name": "Wheafree Gluten Free Chakli (400g)",
+          "slug": "wheafree-gluten-free-chakli-400g",
+          "image": "images/gluten-free-chakli-400g.webp",
+          "price": "",
+          "weight": "400g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Chakli",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Namakpara (400g)",
-          "slug": "gluten-free-namakpara-400g",
-          "image": "images/gluten-free-namakpara-400g.webp"
+          "name": "Wheafree Gluten Free Namakpara (400g)",
+          "slug": "wheafree-gluten-free-namakpara-400g",
+          "image": "images/gluten-free-namakpara-400g.webp",
+          "price": "",
+          "weight": "400g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Namakpara",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Namkeen Mixture (400g)",
-          "slug": "gluten-free-namkeen-mixture-400g",
-          "image": "images/gluten-free-namkeen-mixture-400g.webp"
+          "name": "Wheafree Gluten Free Namkeen Mixture (400g)",
+          "slug": "wheafree-gluten-free-namkeen-mixture-400g",
+          "image": "images/gluten-free-namkeen-mixture-400g.webp",
+          "price": "",
+          "weight": "400g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Namkeen Mixture",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Bikaneri Bhujia (400g)",
-          "slug": "gluten-free-bikaneri-bhujia-400g",
-          "image": "images/gluten-free-bikaneri-bhujia-400g.webp"
+          "name": "Wheafree Gluten Free Bikaneri Bhujia (400g)",
+          "slug": "wheafree-gluten-free-bikaneri-bhujia-400g",
+          "image": "images/gluten-free-bikaneri-bhujia-400g.webp",
+          "price": "",
+          "weight": "400g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Bikaneri Bhujia",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Mathi - 400g",
-          "slug": "gluten-free-mathi-400g",
-          "image": "images/gluten-free-mathi-400g.webp"
+          "name": "Wheafree Gluten Free Mathi - 400g",
+          "slug": "wheafree-gluten-free-mathi-400g",
+          "image": "images/gluten-free-mathi-400g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Mathi",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Boondi - 300g",
-          "slug": "gluten-free-boondi-300g",
-          "image": "images/gluten-free-boondi-300g.webp"
+          "name": "Wheafree Gluten Free Boondi - 300g",
+          "slug": "wheafree-gluten-free-boondi-300g",
+          "image": "images/gluten-free-boondi-300g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Boondi",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Fried Twisters - 150g",
-          "slug": "gluten-free-fried-twisters-150g",
-          "image": "images/gluten-free-fried-twisters-150g.webp"
+          "name": "Wheafree Gluten Free Fried Twisters - 150g",
+          "slug": "wheafree-gluten-free-fried-twisters-150g",
+          "image": "images/gluten-free-fried-twisters-150g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Fried Twisters",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Masala Puffs (180g)",
-          "slug": "gluten-free-masala-puffs-180g",
-          "image": "images/gluten-free-masala-puffs-180g.webp"
+          "name": "Wheafree Gluten Free Masala Puffs (180g)",
+          "slug": "wheafree-gluten-free-masala-puffs-180g",
+          "image": "images/gluten-free-masala-puffs-180g.webp",
+          "price": "",
+          "weight": "180g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Masala Puffs",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Masala Chana Dal - 400g",
-          "slug": "gluten-free-masala-chana-dal-400g",
-          "image": "images/gluten-free-masala-chana-dal-400g.webp"
+          "name": "Wheafree Gluten Free Masala Chana Dal - 400g",
+          "slug": "wheafree-gluten-free-masala-chana-dal-400g",
+          "image": "images/gluten-free-masala-chana-dal-400g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Masala Chana Dal",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Makhana - Cheese Flavour (50g)",
-          "slug": "gluten-free-makhana-cheese-flavour-50g",
-          "image": "images/gluten-free-makhana-cheese-flavour-50g.webp"
+          "name": "Wheafree Gluten Free Makhana - Cheese Flavour (50g)",
+          "slug": "wheafree-gluten-free-makhana-cheese-flavour-50g",
+          "image": "images/gluten-free-makhana-cheese-flavour-50g.webp",
+          "price": "",
+          "weight": "50g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Makhana - Cheese Flavour",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Crunchy 5 Grains Mix (250g)",
-          "slug": "gluten-free-crunchy-5-grains-mix-250g",
-          "image": "images/gluten-free-crunchy-5-grains-mix-250g.webp"
+          "name": "Wheafree Gluten Free Crunchy 5 Grains Mix (250g)",
+          "slug": "wheafree-gluten-free-crunchy-5-grains-mix-250g",
+          "image": "images/gluten-free-crunchy-5-grains-mix-250g.webp",
+          "price": "",
+          "weight": "250g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Crunchyrains Mix",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Achari Bites - 250g",
-          "slug": "gluten-free-achari-bites-250g",
-          "image": "images/gluten-free-achari-bites-250g.webp"
+          "name": "Wheafree Gluten Free Achari Bites - 250g",
+          "slug": "wheafree-gluten-free-achari-bites-250g",
+          "image": "images/gluten-free-achari-bites-250g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Achari Bites",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Makhana - Mint Flavour (50g)",
-          "slug": "gluten-free-makhana-mint-flavour-50g",
-          "image": "images/gluten-free-makhana-mint-flavour-50g.webp"
+          "name": "Wheafree Gluten Free Makhana - Mint Flavour (50g)",
+          "slug": "wheafree-gluten-free-makhana-mint-flavour-50g",
+          "image": "images/gluten-free-makhana-mint-flavour-50g.webp",
+          "price": "",
+          "weight": "50g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Makhana - Mint Flavour",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Bajra & Ragi Mini Crackers – Baked Not Fried (200g)",
-          "slug": "gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g",
-          "image": "images/gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g.webp"
+          "name": "Wheafree Gluten Free Bajra & Ragi Mini Crackers – Baked Not Fried (200g)",
+          "slug": "wheafree-gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g",
+          "image": "images/gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g.webp",
+          "price": "",
+          "weight": "200g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Bajra & Ragi Mini Crackers – Baked Not Fried",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
-          "name": "Gluten Free Savouries Gift Pack",
-          "slug": "gluten-free-savouries-gift-pack",
-          "image": "images/gluten-free-savouries-gift-pack.webp"
-        },
-        {
-          "name": "Gluten Free Golgappa - 100g",
-          "slug": "gluten-free-golgappa-100g",
-          "image": "images/gluten-free-golgappa-100g.webp"
+          "name": "Wheafree Gluten Free Golgappa - 100g",
+          "slug": "wheafree-gluten-free-golgappa-100g",
+          "image": "images/gluten-free-golgappa-100g.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Golgappa",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
           "name": "Bewell matar snax",
           "slug": "bewell-matar-snax",
-          "image": "images/bewell-matar-snax.jpg"
+          "image": "images/bewell-matar-snax.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Matar snax",
+          "brand": "Bewell",
+          "tags": []
         },
         {
           "name": "Bewell namkeen mixture",
           "slug": "bewell-namkeen-mixture",
-          "image": "images/bewell-namkeen-mixture.jpg"
+          "image": "images/bewell-namkeen-mixture.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Namkeen mixture",
+          "brand": "Bewell",
+          "tags": []
         },
         {
           "name": "Bewell cornflakes mixture",
           "slug": "bewell-cornflakes-mixture",
-          "image": "images/bewell-cornflakes-mixture.jpg"
+          "image": "images/bewell-cornflakes-mixture.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Cornflakes mixture",
+          "brand": "Bewell",
+          "tags": []
         },
         {
           "name": "Bewell chiwra mix",
           "slug": "bewell-chiwra-mix",
-          "image": "images/bewell-chiwra-mix.webp"
+          "image": "images/bewell-chiwra-mix.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Chiwra mix",
+          "brand": "Bewell",
+          "tags": []
         },
         {
           "name": "Anmolpreet aloo bhujia",
           "slug": "anmolpreet-aloo-bhujia",
-          "image": "images/anmolpreet-aloo-bhujia.webp"
+          "image": "images/anmolpreet-aloo-bhujia.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Aloo bhujia",
+          "brand": "Anmolpreet",
+          "tags": []
         },
         {
           "name": "Anmolpreet halka fulka bhujia",
           "slug": "anmolpreet-halka-fulka-bhujia",
-          "image": "images/anmolpreet-halka-fulka-bhujia.jpg"
+          "image": "images/anmolpreet-halka-fulka-bhujia.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Halka fulka bhujia",
+          "brand": "Anmolpreet",
+          "tags": []
         },
         {
           "name": "Anmolpreet khatta meetha",
           "slug": "anmolpreet-khatta-meetha",
-          "image": "images/anmolpreet-khatta-meetha.jpg"
+          "image": "images/anmolpreet-khatta-meetha.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Khatta meetha",
+          "brand": "Anmolpreet",
+          "tags": []
         },
         {
           "name": "Anmolpreet honey puff",
           "slug": "anmolpreet-honey-puff",
-          "image": "images/anmolpreet-honey-puff.jpg"
+          "image": "images/anmolpreet-honey-puff.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Honey puff",
+          "brand": "Anmolpreet",
+          "tags": []
         },
         {
           "name": "Anmolpreet fruit puff",
           "slug": "anmolpreet-fruit-puff",
-          "image": "images/anmolpreet-fruit-puff.jpg"
+          "image": "images/anmolpreet-fruit-puff.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Fruit puff",
+          "brand": "Anmolpreet",
+          "tags": []
         },
         {
           "name": "Anmolpreet corn puffs",
           "slug": "anmolpreet-corn-puffs",
-          "image": "images/anmolpreet-corn-puffs.webp"
+          "image": "images/anmolpreet-corn-puffs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Corn puffs",
+          "brand": "Anmolpreet",
+          "tags": []
         },
         {
           "name": "Purefoods banana chips",
           "slug": "purefoods-banana-chips",
-          "image": "images/purefoods-banana-chips.webp"
+          "image": "images/purefoods-banana-chips.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Banana chips",
+          "brand": "Purefoods",
+          "tags": []
         }
       ]
     },
@@ -951,29 +2507,66 @@
       "image": "https://www.wheafree.com/cdn/shop/files/Ice-cream-cones_01.webp?v=1764998713",
       "products": [
         {
-          "name": "Gluten Free Baking Powder (200g)",
-          "slug": "gluten-free-baking-powder-200g",
-          "image": "images/gluten-free-baking-powder-200g.webp"
+          "name": "Wheafree Gluten Free Baking Powder (200g)",
+          "slug": "wheafree-gluten-free-baking-powder-200g",
+          "image": "images/gluten-free-baking-powder-200g.webp",
+          "price": "",
+          "weight": "200g",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Baking Powder",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
         },
         {
           "name": "Ice Cream Cones 4pcs",
           "slug": "ice-cream-cones-4pcs",
-          "image": "images/ice-cream-cones-4pcs.webp"
+          "image": "images/ice-cream-cones-4pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Ice Cream Coness",
+          "brand": "",
+          "tags": []
         },
         {
           "name": "Anmolpreet tomatoes ketchup",
           "slug": "anmolpreet-tomatoes-ketchup",
-          "image": "images/anmolpreet-tomatoes-ketchup.jpg"
+          "image": "images/anmolpreet-tomatoes-ketchup.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Tomatoes ketchup",
+          "brand": "Anmolpreet",
+          "tags": []
         },
         {
           "name": "Anmolpreet pizza pasta sauce",
           "slug": "anmolpreet-pizza-pasta-sauce",
-          "image": "images/anmolpreet-tomatoes-ketchup.jpg"
+          "image": "images/anmolpreet-tomatoes-ketchup.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Pizza pasta sauce",
+          "brand": "Anmolpreet",
+          "tags": []
         },
         {
           "name": "Anmolpreet mayonnaise",
           "slug": "anmolpreet-mayonnaise",
-          "image": "images/anmolpreet-mayonnaise.jpg"
+          "image": "images/anmolpreet-mayonnaise.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Mayonnaise",
+          "brand": "Anmolpreet",
+          "tags": []
         }
       ]
     },
@@ -985,32 +2578,74 @@
         {
           "name": "Bewell cornflakes",
           "slug": "bewell-cornflakes",
-          "image": "images/bewell-cornflakes.webp"
+          "image": "images/bewell-cornflakes.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Cornflakes",
+          "brand": "Bewell",
+          "tags": []
         },
         {
           "name": "Bewell chocoflakes",
           "slug": "bewell-chocoflakes",
-          "image": "images/bewell-chocoflakes.jpg"
+          "image": "images/bewell-chocoflakes.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Chocoflakes",
+          "brand": "Bewell",
+          "tags": []
         },
         {
           "name": "Bewell chocofills",
           "slug": "bewell-chocofills",
-          "image": "images/bewell-chocofills.webp"
+          "image": "images/bewell-chocofills.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Chocofills",
+          "brand": "Bewell",
+          "tags": []
         },
         {
           "name": "Nutriorg Oats",
           "slug": "nutriorg-oats",
-          "image": "images/nutriorg-oats.webp"
+          "image": "images/nutriorg-oats.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Oats",
+          "brand": "Nutriorg",
+          "tags": []
         },
         {
           "name": "Zerog Sooji",
           "slug": "zerog-sooji",
-          "image": "images/zerog-sooji.webp"
+          "image": "images/zerog-sooji.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Sooji",
+          "brand": "Zerog",
+          "tags": []
         },
         {
           "name": "Zerog Dalia",
           "slug": "zerog-dalia",
-          "image": "images/zerog-dalia.webp"
+          "image": "images/zerog-dalia.webp",
+          "price": "",
+          "weight": "",
+          "description": "",
+          "ingredientsImage": "",
+          "shortName": "Dalia",
+          "brand": "Zerog",
+          "tags": []
         }
       ]
     }
