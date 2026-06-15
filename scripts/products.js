@@ -101,27 +101,74 @@ function initializeProductDetailModal() {
       tagsContainer.innerHTML = tagsHtml;
     }
     
+    // Parse variants
+    let variants = [];
+    if (product.price && product.weight && product.price.includes(",") && product.weight.includes(",")) {
+      const prices = product.price.split(",").map(p => p.trim().replace(/\.00(?!\d)/g, ''));
+      const weights = product.weight.split(",").map(w => w.trim());
+      if (prices.length === weights.length && prices.length > 1) {
+        variants = weights.map((w, i) => ({ weight: w, price: prices[i] }));
+      }
+    }
+
+    const variantsContainer = document.getElementById("productDetailVariants");
+    const priceEl = document.getElementById("productDetailPrice");
+    const weightEl = document.getElementById("productDetailWeight");
+    const bulletEl = document.getElementById("productDetailBullet");
+    const orderBtn = document.getElementById("productDetailOrderBtn");
+
+    let currentPrice = (product.price || "").replace(/\.00(?!\d)/g, "");
+    let currentWeight = product.weight || "";
+
+    if (variants.length > 0) {
+      currentPrice = variants[0].price;
+      currentWeight = variants[0].weight;
+      if (variantsContainer) {
+        variantsContainer.innerHTML = "";
+        variants.forEach((v, index) => {
+          const btn = document.createElement("button");
+          btn.className = "product-variant-btn" + (index === 0 ? " active" : "");
+          const displayPrice = v.price.replace(/\.00(?!\d)/g, '');
+          btn.innerHTML = `${v.weight} <span style="opacity: 0.5; font-weight: 400; margin: 0 4px;">/</span> ${displayPrice}`;
+          btn.onclick = (e) => {
+            e.preventDefault();
+            variantsContainer.querySelectorAll(".product-variant-btn").forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            priceEl.textContent = displayPrice;
+            weightEl.textContent = v.weight;
+            if (orderBtn) {
+              orderBtn.href = `https://api.whatsapp.com/send?phone=919871124465&text=I%20would%20like%20to%20order%20${encodeURIComponent(product.slug || product.name)}%20(${encodeURIComponent(v.weight)})`;
+            }
+          };
+          variantsContainer.appendChild(btn);
+        });
+        variantsContainer.classList.add("active");
+      }
+    } else {
+      if (variantsContainer) {
+        variantsContainer.innerHTML = "";
+        variantsContainer.classList.remove("active");
+      }
+    }
+
     // Price - hide if empty
-    const priceEl = document.getElementById("productDetailPrice")
-    if (product.price && product.price.trim() !== "") {
-      priceEl.textContent = product.price
+    if (currentPrice.trim() !== "") {
+      priceEl.textContent = currentPrice
       priceEl.style.display = "block"
     } else {
       priceEl.style.display = "none"
     }
 
     // Weight - hide if empty
-    const weightEl = document.getElementById("productDetailWeight")
-    if (product.weight && product.weight.trim() !== "") {
-      weightEl.textContent = product.weight
+    if (currentWeight.trim() !== "") {
+      weightEl.textContent = currentWeight
       weightEl.style.display = "block"
     } else {
       weightEl.style.display = "none"
     }
     
     // Bullet point logic
-    const bulletEl = document.getElementById("productDetailBullet")
-    if (product.price && product.price.trim() !== "" && product.weight && product.weight.trim() !== "") {
+    if (currentPrice.trim() !== "" && currentWeight.trim() !== "") {
       if (bulletEl) bulletEl.style.display = "block";
     } else {
       if (bulletEl) bulletEl.style.display = "none";
@@ -181,9 +228,12 @@ function initializeProductDetailModal() {
     }
 
     // Update WhatsApp order link
-    const orderBtn = document.getElementById("productDetailOrderBtn")
     if (orderBtn) {
-      orderBtn.href = `https://api.whatsapp.com/send?phone=919871124465&text=I%20would%20like%20to%20order%20${encodeURIComponent(product.slug || product.name)}`
+      if (variants.length > 0) {
+        orderBtn.href = `https://api.whatsapp.com/send?phone=919871124465&text=I%20would%20like%20to%20order%20${encodeURIComponent(product.slug || product.name)}%20(${encodeURIComponent(variants[0].weight)})`
+      } else {
+        orderBtn.href = `https://api.whatsapp.com/send?phone=919871124465&text=I%20would%20like%20to%20order%20${encodeURIComponent(product.slug || product.name)}`
+      }
     }
 
     // Update carousel - only show if we have images and more than one image
