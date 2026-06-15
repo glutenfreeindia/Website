@@ -23,23 +23,6 @@
           "tags": []
         },
         {
-          "name": "Fruit and Nut Muffins",
-          "slug": "gluten-free-india-fruit-and-nut-muffins-300g",
-          "image": "images/fanMuffins.webp",
-          "images": [
-            "images/fanMuffins.webp",
-            "images/gluten-free-india-fruit-and-nut-muffins-300g-2.webp",
-            "images/gluten-free-india-fruit-and-nut-muffins-300g-3.webp"
-          ],
-          "price": "₹350",
-          "weight": "6 Pieces",
-          "description": "Freshly baked, delightfully fluffy gluten-free muffins. Loaded with premium inclusions, these are the perfect guilt-free morning treat or afternoon snack.",
-          "ingredientsImage": "",
-          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
-          "brand": "Gluten Free India",
-          "tags": []
-        },
-        {
           "name": "Jar Cake",
           "slug": "gluten-free-india-jar-cake-250g",
           "image": "images/gluten-free-india-jar-cake-250g.webp",
@@ -57,37 +40,20 @@
           "tags": []
         },
         {
-          "name": "Choco Dipped Muffins",
-          "slug": "gluten-free-india-choco-dipped-muffins-300g",
-          "image": "images/gluten-free-india-choco-dipped-muffins-300g.webp",
+          "name": "Truffle Cake",
+          "slug": "truffle-cake",
+          "image": "images/truffle-cake.webp",
           "images": [
-            "images/gluten-free-india-choco-dipped-muffins-300g.webp",
-            "images/gluten-free-india-choco-dipped-muffins-300g-2.webp",
-            "images/gluten-free-india-choco-dipped-muffins-300g-3.webp"
+            "images/truffle-cake.webp",
+            "images/truffle-cake-2.webp"
           ],
-          "price": "₹350",
-          "weight": "6 Pieces",
-          "description": "Freshly baked, delightfully fluffy gluten-free muffins. Loaded with premium inclusions, these are the perfect guilt-free morning treat or afternoon snack.",
-          "ingredientsImage": "",
-          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "price": "₹1200 per half kg",
+          "weight": "500g",
           "brand": "Gluten Free India",
-          "tags": []
-        },
-        {
-          "name": "Fruit and Nuts Slice Cake",
-          "slug": "gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g",
-          "image": "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g.webp",
-          "images": [
-            "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g.webp",
-            "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g-2.webp"
-          ],
-          "price": "₹350",
-          "weight": "300g",
-          "description": "A decadent, perfectly moist gluten-free slice cake bursting with rich flavors. Ideal for sharing with family or enjoying with a hot cup of coffee.",
-          "ingredientsImage": "",
+          "tags": [],
+          "description": "Work with our master bakers to create a completely customized, 100% gluten-free cake for your special occasion. Made with premium ingredients and unparalleled care. The price is ₹1200 per half kg, for bigger cakes a cheaper price can be offered.",
           "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
-          "brand": "Gluten Free India",
-          "tags": []
+          "ingredientsImage": ""
         },
         {
           "name": "Fruit and Nuts Round Cake",
@@ -106,62 +72,13 @@
           "tags": []
         },
         {
-          "name": "Pineapple Pastry",
-          "slug": "gluten-free-india-pineapple-pastry-250g",
-          "image": "images/pineapplepastry.webp",
-          "price": "₹350",
-          "weight": "2 Pieces",
-          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
-          "ingredientsImage": "",
-          "shortName": "Pineapple Pastry",
-          "brand": "Gluten Free India",
-          "tags": [],
-          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
-          "images": [
-            "images/pineapplepastry.webp"
-          ]
-        },
-        {
-          "name": "Black Forest Pastry",
-          "slug": "gluten-free-india-black-forest-pastry-250g",
-          "image": "images/blackForestPastry.webp",
-          "price": "₹350",
-          "weight": "2 Pieces",
-          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
-          "ingredientsImage": "",
-          "shortName": "Black Forest Pastry",
-          "brand": "Gluten Free India",
-          "tags": [],
-          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
-          "images": [
-            "images/blackForestPastry.webp"
-          ]
-        },
-        {
-          "name": "Truffle Pastry",
-          "slug": "gluten-free-india-truffle-pastry-250g",
-          "image": "images/trufflePastry.webp",
-          "price": "₹350",
-          "weight": "2 Pieces",
-          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
-          "ingredientsImage": "",
-          "shortName": "Truffle Pastry",
-          "brand": "Gluten Free India",
-          "tags": [],
-          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
-          "images": [
-            "images/trufflePastry.webp"
-          ]
-        },
-        {
           "name": "Cream Cakes (Customizable)",
           "slug": "gluten-free-india-custom-cakes-500g",
           "image": "images/customCake.webp",
-          "price": "₹1200",
+          "price": "₹1200 per half kg",
           "weight": "500g",
-          "description": "Work with our master bakers to create a completely customized, 100% gluten-free cake for your special occasion. Made with premium ingredients and unparalleled care.\n\nOur Popular Cream Cake Styles:\n- Black Forest\n- Pineapple Cake\n- Fruit Cake\n- Coconut Cake\n- Silk Cake\n- Lambeth Cake",
+          "description": "Work with our master bakers to create a completely customized, 100% gluten-free cake for your special occasion. Made with premium ingredients and unparalleled care. The price is ₹1200 per half kg, for bigger cakes a cheaper price can be offered.\n\nOur Popular Cream Cake Styles:\n- Black Forest\n- Pineapple Cake\n- Fruit Cake\n- Coconut Cake\n- Silk Cake\n- Lambeth Cake",
           "ingredientsImage": "",
-          "shortName": "Custom cakes",
           "brand": "Gluten Free India",
           "tags": [],
           "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
@@ -177,20 +94,99 @@
           ]
         },
         {
-          "name": "Truffle Cake",
-          "slug": "truffle-cake",
-          "image": "images/truffle-cake.webp",
+          "name": "Fruit and Nuts Slice Cake",
+          "slug": "gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g",
+          "image": "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g.webp",
           "images": [
-            "images/truffle-cake.webp",
-            "images/truffle-cake-2.webp"
+            "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g.webp",
+            "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g-2.webp"
           ],
-          "price": "₹1200",
-          "weight": "500g",
+          "price": "₹350",
+          "weight": "300g",
+          "description": "A decadent, perfectly moist gluten-free slice cake bursting with rich flavors. Ideal for sharing with family or enjoying with a hot cup of coffee.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
+        },
+        {
+          "name": "Choco Dipped Muffins",
+          "slug": "gluten-free-india-choco-dipped-muffins-300g",
+          "image": "images/gluten-free-india-choco-dipped-muffins-300g.webp",
+          "images": [
+            "images/gluten-free-india-choco-dipped-muffins-300g.webp",
+            "images/gluten-free-india-choco-dipped-muffins-300g-2.webp",
+            "images/gluten-free-india-choco-dipped-muffins-300g-3.webp"
+          ],
+          "price": "₹490",
+          "weight": "6 Pieces",
+          "description": "Freshly baked, delightfully fluffy gluten-free muffins. Loaded with premium inclusions, these are the perfect guilt-free morning treat or afternoon snack.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
+        },
+        {
+          "name": "Fruit and Nut Muffins",
+          "slug": "gluten-free-india-fruit-and-nut-muffins-300g",
+          "image": "images/fanMuffins.webp",
+          "images": [
+            "images/fanMuffins.webp",
+            "images/gluten-free-india-fruit-and-nut-muffins-300g-2.webp",
+            "images/gluten-free-india-fruit-and-nut-muffins-300g-3.webp"
+          ],
+          "price": "₹350",
+          "weight": "6 Pieces",
+          "description": "Freshly baked, delightfully fluffy gluten-free muffins. Loaded with premium inclusions, these are the perfect guilt-free morning treat or afternoon snack.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
+        },
+        {
+          "name": "Pineapple Pastry",
+          "slug": "gluten-free-india-pineapple-pastry-250g",
+          "image": "images/pineapplepastry.webp",
+          "price": "₹350",
+          "weight": "2 Pieces",
+          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
+          "ingredientsImage": "",
           "brand": "Gluten Free India",
           "tags": [],
-          "description": "Work with our master bakers to create a completely customized, 100% gluten-free cake for your special occasion. Made with premium ingredients and unparalleled care.",
           "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
-          "ingredientsImage": ""
+          "images": [
+            "images/pineapplepastry.webp"
+          ]
+        },
+        {
+          "name": "Black Forest Pastry",
+          "slug": "gluten-free-india-black-forest-pastry-250g",
+          "image": "images/blackForestPastry.webp",
+          "price": "₹350",
+          "weight": "2 Pieces",
+          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
+          "ingredientsImage": "",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "images": [
+            "images/blackForestPastry.webp"
+          ]
+        },
+        {
+          "name": "Truffle Pastry",
+          "slug": "gluten-free-india-truffle-pastry-250g",
+          "image": "images/trufflePastry.webp",
+          "price": "₹350",
+          "weight": "2 Pieces",
+          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
+          "ingredientsImage": "",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "images": [
+            "images/trufflePastry.webp"
+          ]
         },
         {
           "name": "Chocolate Round Cake",
@@ -236,10 +232,9 @@
           "slug": "wheafree-gluten-free-multigrain-flour-5kg",
           "image": "images/gluten-free-multigrain-flour-5kg.webp",
           "price": "",
-          "weight": "1Kg, 5Kg",
+          "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Multigrain Flour",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
@@ -253,11 +248,10 @@
           "name": "Besan",
           "slug": "wheafree-gluten-free-besan-1kg",
           "image": "images/gluten-free-besan-1kg.webp",
-          "price": "",
-          "weight": "1Kg",
-          "description": "",
+          "price": "₹180.00",
+          "weight": "1000g",
+          "description": "GLUTEN FREE: Wheafree Besan is made from 100 percent chana dal and is certified gluten free. At Wheafree, after machine sieving/ segregating and manual scrutiny, chana dal is grinded in a 100% dedicated gluten free environment and is lab tested for gluten results to be less than 20 ppm. This makes our Besan suitable especially for those who are celiac and gluten intolerant as there is no risk of cross contamination. RICH IN FIBER AND DIABETIC FRIENDLY: Wheafree Besan is rich in fibre which keeps the cholesterol levels under control, helps in proper functioning of the heart, healthy blood circulation and improved digestive system. Besan helps you keep your Diabetes in check as it is rich in complex carbohydrates and has a lower level of glycemic index (GI). Besan is also a good source of magnesium which improves insulin response by lowering insulin resistance. HOLISTIC NUTRITION: Besan has good amounts of B-vitamins Thiamine (B1), Riboflavin (B2), Pyridoxine and Folic Acid which help in the conversion of the micro-nutrients – Carbohydrates Proteins and Fats into energy. It has higher protein than wheat flour. Most of the fat contained in Besan, about 70%, are healthy unsaturated fats, which helps to lower the cholesterol levels. The high folic acid helps in the rapid growth and multiplication of the RBC’s and WBC’s in the bone marrow. AIDS IN WEIGHT LOSS: Wheafree Besan helps you burn your calories faster because of their low GI. Include Besan in your daily diet to boost your fat burning and increase the nutritional level. PREPARE SWEET AND SAVOURY DISHES: With Wheafree Besan, you can prepare numerous sweet and savoury items. Using Wheafree Besan, you can prepare delicious food items like dhokla, fritters/ pakoras, chila, Mysore pak, kadhi, fafda, sev, ladoo, halwa and many other sweets and namkeens. STORAGE CONDITIONS: Shift the contents of packet to an air tight container and keep it in cool and dry area to avoid the risk of infestation. SHELF LIFE: 6 Months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Besan",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
@@ -272,10 +266,9 @@
           "slug": "wheafree-gluten-free-missi-roti-flour-1kg",
           "image": "images/gluten-free-missi-roti-flour-1kg.webp",
           "price": "",
-          "weight": "1Kg",
+          "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Missi Roti Flour",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
@@ -289,11 +282,10 @@
           "name": "Corn Flour",
           "slug": "wheafree-gluten-free-corn-flour-200g",
           "image": "images/gluten-free-corn-flour-200g.webp",
-          "price": "",
+          "price": "₹120.00",
           "weight": "200g",
-          "description": "",
+          "description": "100% NATURAL AND GLUTEN FREE: Wheafree Corn Flour certified gluten free. This makes our Corn Flour suitable especially for those who are Celiac and gluten intolerant as there is no risk of cross contamination. PERFECT THICKENING AGENT: Wheafree Corn Flour dissolves effortlessly and will be a great thickener for soups, sauces, gravies, puddings and any lump free paste. Enhance the flavours of your dishes and enjoy your favourite dishes. RICH IN CARBOHYDRATES: Wheafree Corn Flour is high in Carbohydrates and your digestive system breaks down these carbohydrates into glucose, which your body uses as fuel. As Corn Flour is devoid of fibre, fat or protein, it provides your body with energy more quickly than whole-grain carbs. STORAGE INSTRUCTION: Store in a cool and dry place, away from direct sunlight SHELF LIFE: 365 Days from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Corn Flour",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
@@ -307,11 +299,10 @@
           "name": "Jowar Atta",
           "slug": "wheafree-gluten-free-jowar-atta-1kg",
           "image": "images/gluten-free-jowar-atta-1kg.webp",
-          "price": "",
-          "weight": "1kg",
-          "description": "",
+          "price": "₹140.00",
+          "weight": "1000g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Jowar Atta is made of pure and wholesome gluten free ingredient. This makes it suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. NUTRIENT RICH: Sorghum is a high-nutrient cereal grain. It has a low fat content but a high protein, fibre, B vitamins, and micronutrient con tent. Sorghum has an excellent nutrient profile. It contains a lot of vitamins and minerals, fibre, and protein, all of which are good for you. VARIETY OF NURIENTS: Sorghum is high in a variety of nutrients, including B vitamins, which are important for metabolism, nerve cell development, and maintaining healthy hair and skin. It’s also high in magnesium, a mineral essential for bone formation and heart health. Sorghum has a high nutrient profile. It contains a lot of vitamins and minerals, fibre, and protein, all of which are beneficial to your health. FIBRE RICH: A fiber-rich diet aids in weight management, cholesterol reduction, blood sugar stabilisation, and constipation prevention.",
           "ingredientsImage": "",
-          "shortName": "Jowar Atta",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
@@ -322,14 +313,13 @@
           "ingredients": ""
         },
         {
-          "name": "Maize Flour (Makki Atta)",
+          "name": "Maize Flour (makki Atta)",
           "slug": "wheafree-gluten-free-maize-flour-makki-atta-1kg",
           "image": "images/gluten-free-maize-flour-makki-atta-1kg.webp",
-          "price": "",
-          "weight": "1kg",
-          "description": "",
+          "price": "₹140.00",
+          "weight": "1000g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. Health or Taste? Now no need to compromise Improved Energy levels and Metabolism Storage Instructions: Shift the contents of packet to an air tight container and keep it in cool and dry area to remove risk of infestation. SHELF LIFE: 6 Months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Maize Flour (Makki Atta)",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
@@ -340,14 +330,13 @@
           "ingredients": ""
         },
         {
-          "name": "Kuttu Atta (Buckwheat Flour)",
+          "name": "Kuttu Atta (buckwheat Flour)",
           "slug": "wheafree-gluten-free-kuttu-atta-buckwheat-flour-500g",
           "image": "images/gluten-free-kuttu-atta-buckwheat-flour-500g.webp",
-          "price": "",
+          "price": "₹170.00",
           "weight": "500g",
-          "description": "",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. SUITABLE FOR DIABETICS: Kuttu atta is known to maintain the lipid balance in your body due to the presence of D-chiro-inositol which controls type-2 diabetes. This aids glucose metabolism which ensures your blood sugar levels stay well within limits. HELPS IN IMPROVING BONE STRENGTH: Calcium is important but equally important is the consumption of magnesium without which your body won’t be able to absorb the calcium and Buckwheat is loaded with it. GREAT FOR YOUR HAIR AND SKIN: Buckwheat is rich in antioxidants that play a key role in the generation of new skin cells and tissues which are needed to delay the appearance of wrinkles and keep the hair healthy. STORAGE INSTRUCTIONS: Store in a cool, dry and hygienic place to protect from insects, pests and strong odours.",
           "ingredientsImage": "",
-          "shortName": "Kuttu Atta (Buckwheat Flour)",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
@@ -361,11 +350,10 @@
           "name": "Singhara Atta",
           "slug": "wheafree-gluten-free-singhara-atta-water-chestnut-flour-500g",
           "image": "images/gluten-free-singhara-atta-water-chestnut-flour-500g.webp",
-          "price": "",
-          "weight": "500t",
-          "description": "",
+          "price": "₹270.00",
+          "weight": "500g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. Suitable for Celiacs Health or Taste? Now no need to compromise Improved Energy levels and Metabolism STORAGE INSTRUCTION: Store in a cool and dry place, away from direct sunlight",
           "ingredientsImage": "",
-          "shortName": "Singhara Atta (Water Chestnut Flour)",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
@@ -383,7 +371,6 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Healthy Aata",
           "brand": "Sai",
           "tags": [],
           "images": [
@@ -399,7 +386,6 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Multigrain aata",
           "brand": "Sai",
           "tags": [],
           "images": [
@@ -415,7 +401,6 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Grain",
           "brand": "Magical",
           "tags": [],
           "images": [
@@ -431,7 +416,6 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Navahar",
           "brand": "Navahar",
           "tags": [],
           "images": [
@@ -447,7 +431,6 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Anmolpreet",
           "brand": "Anmolpreet",
           "tags": [],
           "images": [
@@ -463,7 +446,6 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Fidalgo",
           "brand": "Fidalgo",
           "tags": [],
           "images": [
@@ -479,7 +461,6 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Lite",
           "brand": "Zerog",
           "tags": [],
           "images": [
@@ -495,7 +476,6 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Ragi flour",
           "brand": "Bewell",
           "tags": [],
           "images": [
@@ -511,7 +491,6 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Rice flour",
           "brand": "Bewell",
           "tags": [],
           "images": [
@@ -527,7 +506,6 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Bajra flour",
           "brand": "Bewell",
           "tags": [],
           "images": [
@@ -543,7 +521,6 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Maida replacer",
           "brand": "Zerog",
           "tags": [],
           "images": [
@@ -559,352 +536,364 @@
       "image": "images/gluten-free-choco-d-lite-biscuits-100g.webp",
       "products": [
         {
-          "name": "Wheafree Gluten Free Elaichi Cookies",
+          "name": "Elaichi Cookies",
           "slug": "wheafree-gluten-free-elaichi-cookies",
           "image": "images/gluten-free-elaichi-cookies.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Elaichi Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-elaichi-cookies.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Jeera Cookies",
+          "name": "Jeera Cookies",
           "slug": "wheafree-gluten-free-jeera-cookies",
           "image": "images/gluten-free-jeera-cookies.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹130.00",
+          "weight": "200g",
+          "description": "GLUTEN & LACTOSE FREE: Wheafree Jeera Sweet Namkeen Biscuits are your ideal gluten-free and lactose-free cookies. These healthy sweet and salty biscuits are perfect for those who are celiac, gluten intolerant, vegan, or lactose intolerant, as well as anyone looking for a tasty jeera biscuit made with millet (sorghum) for added nutrition. PERFECT TEA PARTNER: This jeera namkeen biscuits make the best bakery treats for tea lovers. Their melt-in-your-mouth texture, combined with sweet and salted flavours, pairs wonderfully with hot tea, coffee, or milk. CRISPY & CRUNCHY: Our jeera cookies feature a delightful crispy, crunchy texture infused with aromatic jeera/cumin. These sweet and salty namkeen biscuits provide a satisfying multigrain snack option that’s perfect for any time of the day. SHELF LIFE: With a shelf life of 6 months, this pack of jeera biscuits comes in a convenient biscuits box, ensuring you receive freshly manufactured products. The expiry date is printed on the back for easy reference, making them a great addition to your pantry or as part of a biscuits combo. Nutritious & Delicious Snack: Wheafree Jeera Sweet Namkeen Biscuits are your ideal gluten-free and lactose-free treat, made from a wholesome blend of ingredients like sorghum, brown rice, and Bengal split gram. Infused with aromatic jeera (cumin) and balanced with sweet and salty flavors, these biscuits deliver a satisfying snack that’s perfect with tea, coffee, or on their own. Crispy, Convenient, and Long-Lasting: Enjoy the delightful crispy texture of our jeera namkeen biscuits, perfect for on-the-go snacking or sharing with friends. Packaged in a convenient box, they have a shelf life of 6 months. To maintain freshness, store them in a cool, dry place, and enjoy these delicious treats whenever you like.",
           "ingredientsImage": "",
-          "shortName": "Jeera Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-jeera-cookies.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Chocochip Cookies",
+          "name": "Chocochip Cookies",
           "slug": "wheafree-gluten-free-chocochip-cookies",
           "image": "images/gluten-free-chocochip-cookies.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹140.00",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free chocochip cookies are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree chocochip cookies go perfectly with hot tea or coffee or milk. CRISPY & CRUNCHY: These cookies are crispy and crunchy, they have the perfect texture and chocolaty taste. PERFECT GIFT: Perfect as a sweet gift. Can be gifted on various special occasions like Diwali, Rakshabandhan, Janamashtmi, Dussehra, New year, Housewarming, Birthday, Anniversary, Christmas, Mother’s day, Father’s day, etc. ALLERGEN: Milk and Soy STORAGE INSTRUCTIONS: Store in cool, dry and hygienic place to protect from insects, pest and strong odours. SHELF LIFE: 6 Months from date of mfg. We send our customers the recently manufactured product, so the expiry date of the product will be 6 months from the date of manufacturing which is printed on the back of the product.",
           "ingredientsImage": "",
-          "shortName": "Chocochip Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-chocochip-cookies.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Choco D’Lite Biscuits - 100g",
+          "name": "Choco D’lite Biscuits",
           "slug": "wheafree-gluten-free-choco-dlite-biscuits-100g",
           "image": "images/gluten-free-choco-d-lite-biscuits-100g.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Choco D’Lite Biscuits",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-choco-d-lite-biscuits-100g.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Jam Biscuits",
+          "name": "Jam Biscuits",
           "slug": "wheafree-gluten-free-jam-biscuits",
           "image": "images/gluten-free-jam-biscuits.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹135.00",
+          "weight": "200g",
+          "description": "Crafted with Gluten-Free Ingredients: Indulge in the delightful taste of our mixed fruit jam, perfectly blended with real fruit pulp from apples, pineapples, bananas, raspberries, and strawberries. These biscuits are designed to be safe and enjoyable for anyone with celiac disease/gluten sensitivity or IBS (Irritable Bowel Syndrome). Enjoy a gut friendly, guilt-free snack that complements your gluten-free lifestyle. Crispy, Crunchy, and Delightfully Fruity: Experience the perfect crunch with every bite of these jam biscuits, filled with luscious fruit jam that bursts with mixed fruit flavors. The sweetness is finely tuned to offer an irresistible treat that turns snacking into a pleasure. Your Perfect Tea-Time Companion: Elevate your tea-time with our cookies, richly textured and packed with fruity jam filling. Whether accompanied by tea, coffee, or milk, they’re crafted to enhance your snacking moments, any time of day. Perfect for Gifting on Any Occasion: Whether celebrating Diwali, Christmas, Rakshabandhan, or a birthday, our premium jam-filled biscuits are the ideal gift. With their vibrant and quality-packed fruit flavors, they’re sure to delight on any special occasion. Burst of Fruity Flavors in Every Bite: Our biscuits are more than just snacks; they're an experience. Each bite is infused with a blend of mixed fruit pulp and select flavors, creating a memorable treat that’s rich in taste and filled with fruity goodness. Premium Quality and Versatile Snacking Option: Crafted from top-quality ingredients like Bengal split gram, rice, and sorghum, these cookies are not only perfect for your tea-time but also versatile enough for parties, lunchboxes, or as part of creative dessert recipes. The generous 400g pack ensures there is always enough to go around. Convenient Storage and Long Shelf Life: Our biscuits are as practical as they are delicious. Designed for easy storage with a 6-month shelf life, they can be kept in a cool, dry place to preserve the freshness and quality of the fruit jam filling.",
           "ingredientsImage": "",
-          "shortName": "Jam Biscuits",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Coconut Cookies - 200g",
+          "name": "Coconut Cookies",
           "slug": "wheafree-gluten-free-coconut-cookies-200g",
           "image": "images/gluten-free-coconut-cookies-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹130.00",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS : Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. CRISPY & CRUNCHY: These cookies are crispy and crunchy, they have the perfect texture and taste of coconut. YOUR PERFECT TEA PARTNER: Wheafree Coconut cookies go perfectly with hot tea or coffee or milk. STORAGE INSTRUCTIONS : Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. SHELF LIFE: 6 Months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Coconut Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Double Chocochip Cookies - 200g",
+          "name": "Double Chocochip Cookies",
           "slug": "wheafree-gluten-free-double-chocochip-cookies-200g",
           "image": "images/gluten-free-double-chocochip-cookies-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹180.00",
+          "weight": "200g",
+          "description": "PURE INDULGENCE: With Wheafree Double Chocochip cookies, indulge in a rich chocolaty cookies. Tickle your senses with the abundance of chocochips that will melt in your mouth and the crunchy gluten free cookie. GLUTEN FREE: Wheafree Double Chocochip Cookies are a pure and wholesome blend of gluten free ingredients. This makes Wheafree Double Chocochip Cookies suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. HANDMADE COOKIES: You will fall in love with our Double Chocochip Cookies. Each cookie is handmade and has the homestyle goodness with fresh baked aroma. STORAGE CONDITIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. SHELF LIFE: Best before 6 months from the date of manufacturing",
           "ingredientsImage": "",
-          "shortName": "Double Chocochip Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Pista Coconut Cookies - 200g",
+          "name": "Pista Coconut Cookies",
           "slug": "wheafree-gluten-free-pista-coconut-cookies-200g",
           "image": "images/gluten-free-pista-coconut-cookies-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹150.00",
+          "weight": "200g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredient. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Pista Coconut Cookies go perfectly with hot tea or coffee or milk. CRISPY & CRUNCHY: These cookies are crispy and crunchy, they have the perfect texture and sweet taste of pista and coconut. STORAGE INSTRUCTIONS: Store in cool, dry and hygienic place to protect from insects, pest and strong odours SHELF LIFE: 6 Months from date of mfg. We send our customers the recently manufactured product, so the expiry date of the product will be 6 months from the date of manufacturing which is printed on the back of the product.",
           "ingredientsImage": "",
-          "shortName": "Pista Coconut Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Ajwain Cookies - 200g",
+          "name": "Ajwain Cookies",
           "slug": "wheafree-gluten-free-ajwain-cookies-200g",
           "image": "images/gluten-free-ajwain-cookies-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹140.00",
+          "weight": "200g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Ajwain Cookies go perfectly with hot tea or coffee or milk. NO MAIDA & LACTOSE: These multigrain cookies have no wheat or maida and are lactose free. High quality and healthy ingredients like Bengal Split Gram, Sorghum, Amaranth & Black Split Gram etc. with the enrichment of Groundnut Oil are used to make the cookies. CRISPY & CRUNCHY: These cookies are crispy and crunchy, they have the perfect texture with sweet and salty ajwain flavour. STORAGE INSTRUCTIONS: Store in cool, dry and hygienic place to protect from insects, pests and strong odours. Once pack if opened, transfer the content to an air tight container. SHELF LIFE: 6 Months from date of mfg. We send our customers the recently manufactured product, so the expiry date of the product will be 6 months from the date of manufacturing which is printed on the back of the product.",
           "ingredientsImage": "",
-          "shortName": "Ajwain Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Khatai Cookies",
+          "name": "Khatai Cookies",
           "slug": "wheafree-gluten-free-khatai-cookies",
           "image": "images/gluten-free-khatai-cookies.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Khatai Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Kaju Butter Cookies - 200g",
+          "name": "Kaju Butter Cookies",
           "slug": "wheafree-gluten-free-kaju-butter-cookies-200g",
           "image": "images/gluten-free-kaju-butter-cookies-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹160.00",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. MADE WITH REAL CASHEWS: The cashews provide a rich, nutty flavor and a satisfying crunch to the cookies. RICH BUTTEY FLAVOR: The butter adds a decadent, rich flavor to the cookies that is impossible to resist. SOFT AND CHEWY TEXTURE: These cookies have a soft and chewy texture that is perfect for dipping in a cup of tea or coffee. PERFECTLY SWEETENED: The sweetness level of these cookies is just perfect, making it a perfect snack for any time of the day. Perfect as a sweet gift. Can be gifted on various special occasions like Diwali, Rakshabandhan, Janamashtmi, Dussehra, New year, Housewarming, Birthday, Anniversary, Christmas, Mother’s day, Father’s day, etc. SHELF LIFE: 6 Months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Kaju Butter Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Choco Cookies",
+          "name": "Choco Cookies",
           "slug": "wheafree-gluten-free-choco-cookies",
           "image": "images/gluten-free-choco-cookies.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹130.00",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Choco Cookies taste great solo, and pair up well with Coffee, Tea, and a Glass of Milk etc. CRISPY & CRUNCHY: These cookies are crispy and crunchy, they have the perfect texture and sweet taste of chocolate. PERFECT GIFT: Perfect as a sweet gift. Can be gifted on various special occasions like Diwali, Rakshabandhan, Janamashtmi, Dussehra, New year, Housewarming, Birthday, Anniversary, Christmas, Mother’s day, Father’s day, etc. STORAGE INSTRUCTIONS: Store in cool, dry and hygienic place to protect from insects, pest and strong odours. SHELF LIFE: 6 Months from date of mfg. We send our customers the recently manufactured product, so the expiry date of the product will be 6 months from the date of manufacturing which is printed on the back of the product.",
           "ingredientsImage": "",
-          "shortName": "Choco Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Butter Masala Biscuits - 120g",
+          "name": "Butter Masala Biscuits",
           "slug": "wheafree-gluten-free-butter-masala-biscuits-120g",
           "image": "images/gluten-free-butter-masala-biscuits-120g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹65.00",
+          "weight": "120g",
+          "description": "GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Butter Masala Biscuits go perfectly with hot tea or coffee or milk. CRISPY & CRUNCHY: These biscuits are crispy and crunchy, they have the perfect texture and sweet and savoury taste of butter masala. PERFECT GIFT: Perfect as a sweet gift. Can be gifted on various special occasions like Diwali, Rakshabandhan, Janamashtmi, Dussehra, New year, Housewarming, Birthday, Anniversary, Christmas, Mother’s day, Father’s day, etc. STORAGE INSTRUCTIONS: Store in cool, dry and hygienic place to protect from insects, pest and strong odours. SHELF LIFE: 6 Months from date of mfg. We send our customers the recently manufactured product, so the expiry date of the product will be 6 months from the date of manufacturing which is printed on the back of the product.",
           "ingredientsImage": "",
-          "shortName": "Butter Masala Biscuits",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Coco Vanilla Biscuits - 200g",
+          "name": "Coco Vanilla Biscuits",
           "slug": "wheafree-gluten-free-coco-vanilla-biscuits-200g",
           "image": "images/gluten-free-coco-vanilla-biscuits-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹140.00",
+          "weight": "200g",
+          "description": "GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. Storage Instructions: Store in cool, dry and hygienic place to protect from insects, pest and strong odours. Shelf Life: 6 Months Wheafree Cookies are an all-time favorites of all those who love tasty and healthy snacks. Perfect as a sweet gift. Can be gifted on various special occasions like Diwali, Rakshabandhan, Janamashtmi, Dussehra, New year, Housewarming, Birthday, Anniversary, Christmas, Mother’s day, Father’s day, etc.",
           "ingredientsImage": "",
-          "shortName": "Coco Vanilla Biscuits",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Almond Cookies - 200g",
+          "name": "Almond Cookies",
           "slug": "wheafree-gluten-free-almond-cookies-200g",
           "image": "images/gluten-free-almond-cookies-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹150.00",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. ALL TIME FAVOURITES: Wheafree Cookies are an all-time favorites of all those who love tasty and healthy snacks. PERFECT GIFT: Perfect as a sweet gift. Can be gifted on various special occasions like Diwali, Rakshabandhan, Janamashtmi, Dussehra, Diwali, New year, Housewarming, Birthday, Anniversary, Christmas, Mother’s day, Father’s day, etc. CRISPY & CRUNCHY: These cookies are crispy and crunchy, they have the perfect texture with almonds flavour. ALLERGENS: Milk and Tree Nuts (Almonds) STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. SHELF LIFE: 6 Months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Almond Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Butter Namkeen Cookies - 200g",
+          "name": "Butter Namkeen Cookies",
           "slug": "wheafree-gluten-free-butter-namkeen-cookies-200g",
           "image": "images/gluten-free-butter-namkeen-cookies-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹140.00",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Butter Namkeen Cookies go perfectly with hot tea or coffee or milk. CRISPY & CRUNCHY: These cookies are crispy and crunchy, they have the perfect texture with salty and buttery taste. STORAGE INSTRUCTIONS: Store in cool, dry and hygienic place to protect from insects, pest and strong odours SHELF LIFE: 6 Months from date of mfg. We send our customers the recently manufactured product, so the expiry date of the product will be 6 months from the date of manufacturing which is printed on the back of the product.",
           "ingredientsImage": "",
-          "shortName": "Butter Namkeen Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Hi Fibre Digestive Cookies - 200g",
+          "name": "Hi Fibre Digestive Cookies",
           "slug": "wheafree-gluten-free-hi-fibre-digestive-cookies-200g",
           "image": "images/gluten-free-hi-fibre-digestive-cookies-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹170.00",
+          "weight": "200g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Hi-Fibre Cookies go perfectly with hot tea or coffee or milk. CRISPY & CRUNCHY: These cookies are crispy and crunchy, they have the perfect texture and sweet taste. STORAGE INSTRUCTIONS: Store in cool, dry and hygienic place to protect from insects, pest and strong odours SHELF LIFE: 6 Months from date of mfg. We send our customers the recently manufactured product, so the expiry date of the product will be 6 months from the date of manufacturing which is printed on the back of the product.",
           "ingredientsImage": "",
-          "shortName": "Hi Fibre Digestive Cookies",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Strawberry Cream Biscuits - 200g",
+          "name": "Strawberry Cream Biscuits",
           "slug": "wheafree-gluten-free-strawberry-cream-biscuits-200g",
           "image": "images/gluten-free-strawberry-cream-biscuits-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹140.00",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. Strawberry Cream Biscuits taste great solo, and pair up well with Coffee, Tea, and a Glass of Milk etc. Storage Instructions: Store in cool, dry and hygienic place to protect from insects, pest and strong odours. SHELF LIFE: 6 Months from the date of manufacturing. Perfect as a sweet gift. Can be gifted on various special occasions like Diwali, Rakshabandhan, Janamashtmi, Dussehra, New year, Housewarming, Birthday, Anniversary, Christmas, Mother’s day, Father’s day, etc.",
           "ingredientsImage": "",
-          "shortName": "Strawberry Cream Biscuits",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo chocochip",
+          "name": "Chocochip Cookies",
           "slug": "fidalgo-chocochip",
           "image": "images/fidalgo-chocochip.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Chocochip",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo Ajwain",
+          "name": "Ajwain Cookies",
           "slug": "fidalgo-ajwain",
           "image": "images/fidalgo-ajwain.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Ajwain",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo Besan khatai",
+          "name": "Besan Khatai Cookies",
           "slug": "fidalgo-besan-khatai",
           "image": "images/fidalgo-besan-khatai.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Besan khatai",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo jeera",
+          "name": "Jeera Cookies",
           "slug": "fidalgo-jeera",
           "image": "images/fidalgo-jeera.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Jeera",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo elaichi",
+          "name": "Elaichi Cookies",
           "slug": "fidalgo-elaichi",
           "image": "images/fidalgo-elaichi.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Elaichi",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo butter",
+          "name": "Butter Cookies",
           "slug": "fidalgo-butter",
           "image": "images/fidalgo-butter.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Butter",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo Desi ghee aata",
+          "name": "Desi Ghee Aata Cookies",
           "slug": "fidalgo-desi-ghee-aata",
           "image": "images/fidalgo-desi-ghee-aata.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Desi ghee aata",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo coconut",
+          "name": "Coconut Cookies",
           "slug": "fidalgo-coconut",
           "image": "images/fidalgo-coconut.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Coconut",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         }
       ]
     },
@@ -914,77 +903,89 @@
       "image": "https://www.wheafree.com/cdn/shop/files/01_2595dcb7-0d64-423a-8a70-9ae5bf985da8.webp?v=1764999319",
       "products": [
         {
-          "name": "Wheafree Gluten Free Ready to Eat Masala Parantha (4Pc)",
+          "name": "Masala Parantha",
           "slug": "wheafree-gluten-free-ready-to-eat-masala-parantha-4pc",
           "image": "images/gluten-free-ready-to-eat-masala-parantha-4pc.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Ready to Eat Masala Parantha",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-masala-parantha-4pc.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Ready to Eat Masala Missi Roti (4pcs)",
+          "name": "Masala Missi Roti",
           "slug": "wheafree-gluten-free-ready-to-eat-masala-missi-roti-4pcs",
           "image": "images/gluten-free-ready-to-eat-masala-missi-roti-4pcs.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Ready to Eat Masala Missi Rotis)",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-masala-missi-roti-4pcs.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Chesse Stuffed Garlic Bread – Eggless - 1Pc",
+          "name": "Chesse Stuffed Garlic Bread",
           "slug": "wheafree-gluten-free-chesse-stuffed-garlic-bread-eggless-1pc",
           "image": "images/gluten-free-chesse-stuffed-garlic-bread-eggless-1pc.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Chesse Stuffed Garlic Bread",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-chesse-stuffed-garlic-bread-eggless-1pc.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Ready to Eat Farm House Pizza (Eggless)- 1Pc",
+          "name": "Farm House Pizza",
           "slug": "wheafree-gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc",
           "image": "images/gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Ready to Eat Farm House Pizza",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Ready to Eat Veggie Delight  Pizza (Eggless)- 1Pc",
+          "name": "Veggie Delight Pizza",
           "slug": "wheafree-gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc",
           "image": "images/gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Ready to Eat Veggie Delight  Pizza",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc.webp"
+          ],
+          "ingredients": ""
         },
         {
           "name": "Veggie Grilled Cheese Sandwich",
@@ -994,66 +995,80 @@
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Veggie Grilled Cheese Sandwich",
-          "brand": "",
-          "tags": []
+          "brand": "Gluten Free India",
+          "tags": [],
+          "images": [
+            "images/veggie-grilled-cheese-sandwich.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Ready to Eat Grilled Sandwich- 1Pc",
+          "name": "Grilled Sandwich",
           "slug": "wheafree-gluten-free-ready-to-eat-grilled-sandwich-1pc",
           "image": "images/gluten-free-ready-to-eat-grilled-sandwich-1pc.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Ready to Eat Grilled Sandwich",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-grilled-sandwich-1pc.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Ready to Eat Pizza (Eggless)- 1Pc",
+          "name": "Pizza",
           "slug": "wheafree-gluten-free-ready-to-eat-pizza-eggless-1pc",
           "image": "images/gluten-free-ready-to-eat-pizza-eggless-1pc.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Ready to Eat Pizza",
-          "brand": "Wheafree",
-          "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
-        },
-        {
-          "name": "Wheafree Gluten Free Ready to Eat Aloo Samosa (4pcs)",
-          "slug": "wheafree-gluten-free-ready-to-eat-aloo-samosa-4pcs",
-          "image": "images/gluten-free-ready-to-eat-aloo-samosa-4pcs.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
-          "ingredientsImage": "",
-          "shortName": "Ready to Eat Aloo Samosas)",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-pizza-eggless-1pc.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Ready to Eat Chapati (4pcs)",
+          "name": "Aloo Samosa",
+          "slug": "wheafree-gluten-free-ready-to-eat-aloo-samosa-4pcs",
+          "image": "images/gluten-free-ready-to-eat-aloo-samosa-4pcs.webp",
+          "price": "₹150.00",
+          "weight": "140g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 2 DAYS . 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-aloo-samosa-4pcs.webp"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Chapati",
           "slug": "wheafree-gluten-free-ready-to-eat-chapati-4pcs",
           "image": "images/gluten-free-ready-to-eat-chapati-4pcs.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Ready to Eat Chapatis)",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-chapati-4pcs.webp"
+          ],
+          "ingredients": ""
         }
       ]
     },
@@ -1063,144 +1078,144 @@
       "image": "images/jalebi.webp",
       "products": [
         {
-          "name": "Wheafree Gluten Free Jalebi (250g)",
+          "name": "Jalebi",
           "slug": "wheafree-gluten-free-jalebi-250g",
           "image": "images/gluten-free-jalebi-250g.webp",
-          "price": "",
+          "price": "₹160.00",
           "weight": "250g",
-          "description": "",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 15 DAYS 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be at the customer’s risk and cost as there are chances of it being spoilt in transit due to short shelf life, weather conditions and nature of product. It is also available at selected retail stores if preordered.",
           "ingredientsImage": "",
-          "shortName": "Jalebi",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Gulab Jamun (300g)",
+          "name": "Gulab Jamun",
           "slug": "wheafree-gluten-free-gulab-jamun-300g",
           "image": "images/gluten-free-gulab-jamun-300g.webp",
-          "price": "",
+          "price": "₹260.00",
           "weight": "300g",
-          "description": "",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 7 DAYS ONLY. 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be at the customer’s risk and cost as there are chances of it being spoilt in transit due to short shelf life, weather conditions and nature of product. It is also available at selected retail stores if preordered.",
           "ingredientsImage": "",
-          "shortName": "Gulab Jamun",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Shakarpaara- 250g",
+          "name": "Shakarpaara",
           "slug": "wheafree-gluten-free-shakarpaara-250g",
           "image": "images/gluten-free-shakarpaara-250g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹140.00",
+          "weight": "250g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are a pure and wholesome blend of gluten-free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten-free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests, and strong odors SHELF LIFE: 6 Months from the date of manufacturing. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Shakarpaara",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Kaju Barfi- 400g",
+          "name": "Kaju Barfi",
           "slug": "wheafree-gluten-free-kaju-barfi-400g",
           "image": "images/gluten-free-kaju-barfi-400g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹430.00",
+          "weight": "400g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be at the customer’s risk and cost as there are chances of it being spoilt in transit due to short shelf life, weather conditions and nature of product. It is also available at selected retail stores if preordered.",
           "ingredientsImage": "",
-          "shortName": "Kaju Barfi",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Besan Ladoo- 250g",
+          "name": "Besan Ladoo",
           "slug": "wheafree-gluten-free-besan-ladoo-250g",
           "image": "images/gluten-free-besan-ladoo-250g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹200.00",
+          "weight": "250g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be at the customer’s risk and cost as there are chances of it being spoilt in transit due to short shelf life, weather conditions and nature of product. It is also available at selected retail stores if preordered.",
           "ingredientsImage": "",
-          "shortName": "Besan Ladoo",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Gajak- 250g",
+          "name": "Gajak",
           "slug": "wheafree-gluten-free-gajak-250g",
           "image": "images/gluten-free-gajak-250g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹180.00",
+          "weight": "250g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours SHELF LIFE: 3 Months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Gajak",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Gujia- 4Pcs",
+          "name": "Gujia",
           "slug": "wheafree-gluten-free-gujia-4pcs",
           "image": "images/gluten-free-gujia-4pcs.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹300.00",
+          "weight": "160g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 7 DAYS ONLY. 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. Health or Taste? Now no need to compromise Improved Energy levels and Metabolism Storage Instructions: Store in cool, dry and hygienic place to protect from insects, pest and strong odours. If ordered online it will be at the customer’s risk and cost as there are chances of it being spoilt in transit due to short shelf life, weather conditions and nature of product. It is also available at selected retail stores if preordered.",
           "ingredientsImage": "",
-          "shortName": "Gujias",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Desi Ghee Pinni- 200g",
+          "name": "Desi Ghee Pinni",
           "slug": "wheafree-gluten-free-desi-ghee-pinni-200g",
           "image": "images/gluten-free-desi-ghee-pinni-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹260.00",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS : Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be at the customer’s risk and cost as there are chances of it being spoilt in transit due to short shelf life, weather conditions and nature of product. It is also available at selected retail stores if preordered.",
           "ingredientsImage": "",
-          "shortName": "Desi Ghee Pinni",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Ghevar- 200g",
+          "name": "Ghevar",
           "slug": "wheafree-gluten-free-ghevar-200g",
           "image": "images/gluten-free-ghevar-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹350.00",
+          "weight": "200g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 3 DAYS ONLY. 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. Health or Taste? Now no need to compromise Improved Energy levels and Metabolism Storage Instructions: Store in cool, dry and hygienic place to protect from insects, pest and strong odours. If ordered online it will be at the customer’s risk and cost as there are chances of it being spoilt in transit due to short shelf life, weather conditions and nature of product. It is also available at selected retail stores if preordered.",
           "ingredientsImage": "",
-          "shortName": "Ghevar",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Desi Ghee Kesar Ladoo (300g)",
+          "name": "Desi Ghee Kesar Ladoo",
           "slug": "wheafree-gluten-free-desi-ghee-kesar-ladoo-300g",
           "image": "images/gluten-free-desi-ghee-kesar-ladoo-300g.webp",
-          "price": "",
+          "price": "₹250.00",
           "weight": "300g",
-          "description": "",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 7 DAYS IN REFRIGERATED CONDITIONS. 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. Health or Taste? Now no need to compromise Improved Energy levels and Metabolism Storage Instructions: Store in cool, dry and hygienic place to protect from insects, pest and strong odours. If ordered online it will be at the customer’s risk and cost as there are chances of it being spoilt in transit due to short shelf life, weather conditions and nature of product. It is also available at selected retail stores if preordered.",
           "ingredientsImage": "",
-          "shortName": "Desi Ghee Kesar Ladoo",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         }
       ]
     },
@@ -1210,735 +1225,728 @@
       "image": "images/gluten-free-sandwich-bread-eggless-500g.webp",
       "products": [
         {
-          "name": "Wheafree Gluten Free Bread (Eggless) (500g)",
+          "name": "Bread",
           "slug": "wheafree-gluten-free-bread-eggless-500g",
           "image": "images/gluten-free-bread-eggless-500g.webp",
-          "price": "",
+          "price": "₹120.00",
           "weight": "500g",
-          "description": "",
+          "description": "(Delivery available only in Patiala, Punjab) NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Bread",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-bread-eggless-500g.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Sandwich Bread (Eggless) (500g)",
+          "name": "Sandwich Bread",
           "slug": "wheafree-gluten-free-sandwich-bread-eggless-500g",
           "image": "images/gluten-free-sandwich-bread-eggless-500g.webp",
-          "price": "",
+          "price": "₹130.00",
           "weight": "500g",
-          "description": "",
+          "description": "(Delivery available only in Patiala, Punjab) NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS. NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Sandwich Bread",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Bread (500g)",
+          "name": "Bread",
           "slug": "wheafree-gluten-free-bread-500g",
           "image": "images/gluten-free-bread-500g.webp",
-          "price": "",
+          "price": "₹120.00",
           "weight": "500g",
-          "description": "",
+          "description": "(Delivery available only in Patiala, Punjab) NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION AND IS NOT ELIGIBLE FOR FREE STANDARD SHIPPING (RS. 1000+). NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. Contains Eggs If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Bread",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free"
-          ]
+            "Gluten Free",
+            "Egg"
+          ],
+          "images": [
+            "images/gluten-free-bread-500g.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Pav – Eggless (6Pc)",
+          "name": "Pav",
           "slug": "wheafree-gluten-free-pav-eggless-6pc",
           "image": "images/gluten-free-pav-eggless-6pc.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹110.00",
+          "weight": "300g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Pav",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Pizza Base Eggless (2pcs)",
+          "name": "Pizza Base",
           "slug": "wheafree-gluten-free-pizza-base-eggless-2pcs",
           "image": "images/gluten-free-pizza-base-eggless-2pcs.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹110.00",
+          "weight": "220g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION. NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Pizza Bases)",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Garlic Loaf – Eggless (350g)",
+          "name": "Garlic Loaf",
           "slug": "wheafree-gluten-free-garlic-loaf-eggless-350g",
           "image": "images/gluten-free-garlic-loaf-eggless-350g.webp",
-          "price": "",
+          "price": "₹150.00",
           "weight": "350g",
-          "description": "",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION OR WITHIN 7 DAYS WITH REFRIGERATION AND IS NOT ELIGIBLE FOR FREE STANDARD SHIPPING (RS. 1000+). 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. I f ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Garlic Loaf",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Sandwich Bread (500g)",
+          "name": "Sandwich Bread",
           "slug": "wheafree-gluten-free-sandwich-bread-500g",
           "image": "images/gluten-free-sandwich-bread-500g.webp",
-          "price": "",
+          "price": "₹130.00",
           "weight": "500g",
-          "description": "",
+          "description": "(Delivery available only in Patiala, Punjab) NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION. NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. Contains Eggs If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Sandwich Bread",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free"
-          ]
+            "Gluten Free",
+            "Egg"
+          ],
+          "images": [
+            "images/gluten-free-sandwich-bread-500g.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Kulcha (2Pc)",
+          "name": "Kulcha",
           "slug": "wheafree-gluten-free-kulcha-2pc",
           "image": "images/gluten-free-kulcha-2pc.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹105.00",
+          "weight": "160g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION AND IS NOT ELIGIBLE FOR FREE STANDARD SHIPPING (RS. 1000+). NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. Contains Eggs If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Kulcha",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Burgers (Eggless) (4 Pcs)",
+          "name": "Burgers",
           "slug": "wheafree-gluten-free-burgers-eggless-4-pcs",
           "image": "images/gluten-free-burgers-eggless-4-pcs.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹120.00",
+          "weight": "320g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION AND IS NOT ELIGIBLE FOR FREE STANDARD SHIPPING (RS. 1000+). NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Burgerss)",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Sweet Bun (4 pcs)",
+          "name": "Sweet Bun",
           "slug": "wheafree-gluten-free-sweet-bun-4-pcs",
           "image": "images/gluten-free-sweet-bun-4-pcs.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹130.00",
+          "weight": "400g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF FOUR DAYS (7 DAYS WITH REFRIGERATION) NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS : Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. Contains Eggs. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Sweet Buns)",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Pav (6Pcs)",
+          "name": "Pav",
           "slug": "wheafree-gluten-free-pav-6pcs",
           "image": "images/gluten-free-pav-6pcs.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹110.00",
+          "weight": "300g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION. NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. Contains Eggs. I f ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Pavs)",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Pizza Base (2Pcs)",
+          "name": "Pizza Base",
           "slug": "wheafree-gluten-free-pizza-base-2pcs",
           "image": "images/gluten-free-pizza-base-2pcs.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹110.00",
+          "weight": "160g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION. NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. Contains Eggs If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Pizza Bases)",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Kulcha – Eggless (2Pc)",
+          "name": "Kulcha",
           "slug": "wheafree-gluten-free-kulcha-eggless-2pc",
           "image": "images/gluten-free-kulcha-eggless-2pc.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹105.00",
+          "weight": "160g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION AND IS NOT ELIGIBLE FOR FREE STANDARD SHIPPING (RS. 1000+). NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS : Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Kulcha",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Hotdog (4Pc)",
+          "name": "Hotdog",
           "slug": "wheafree-gluten-free-hotdog-4pc",
           "image": "images/gluten-free-hotdog-4pc.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹120.00",
+          "weight": "320g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION AND IS NOT ELIGIBLE FOR FREE STANDARD SHIPPING (RS. 1000+). NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. Contains Eggs. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Hotdog",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Sweet Bun (Eggless) 4Pcs",
+          "name": "Sweet Bun",
           "slug": "wheafree-gluten-free-sweet-bun-eggless-4pcs",
           "image": "images/gluten-free-sweet-bun-eggless-4pcs.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹130.00",
+          "weight": "320g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF FOUR DAYS (7 DAYS WITH REFRIGERATION) NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
           "ingredientsImage": "",
-          "shortName": "Sweet Buns",
-          "brand": "Wheafree",
-          "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
-        },
-        {
-          "name": "Wheafree Gluten Free Donuts (Eggless 3pcs)",
-          "slug": "wheafree-gluten-free-donuts-eggless-3pcs",
-          "image": "images/gluten-free-donuts-eggless-3pcs.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
-          "ingredientsImage": "",
-          "shortName": "Donutss)",
-          "brand": "Wheafree",
-          "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
-        },
-        {
-          "name": "Wheafree Gluten Free Burgers (4Pcs)",
-          "slug": "wheafree-gluten-free-burgers-4pcs",
-          "image": "images/gluten-free-burgers-4pcs.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
-          "ingredientsImage": "",
-          "shortName": "Burgerss)",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Hotdog – Eggless (4Pc)",
-          "slug": "wheafree-gluten-free-hotdog-eggless-4pc",
-          "image": "images/gluten-free-hotdog-eggless-4pc.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "name": "Donuts",
+          "slug": "wheafree-gluten-free-donuts-eggless-3pcs",
+          "image": "images/gluten-free-donuts-eggless-3pcs.webp",
+          "price": "₹220.00",
+          "weight": "180g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 14 DAYS WITH REFRIGERATION. NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS : Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS : Store in a cool, dry & hygienic place to protect from insects, pests and strong odours This product cannot be ordered online as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product. It is available from selected retail stores if preordered.",
           "ingredientsImage": "",
-          "shortName": "Hotdog",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Spring bread",
+          "name": "Burgers",
+          "slug": "wheafree-gluten-free-burgers-4pcs",
+          "image": "images/gluten-free-burgers-4pcs.webp",
+          "price": "₹120.00",
+          "weight": "320g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION AND IS NOT ELIGIBLE FOR FREE STANDARD SHIPPING (RS. 1000+). NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. Contains Eggs. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Hotdog",
+          "slug": "wheafree-gluten-free-hotdog-eggless-4pc",
+          "image": "images/gluten-free-hotdog-eggless-4pc.webp",
+          "price": "₹120.00",
+          "weight": "320g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 4 DAYS WITHOUT REFRIGERATION AND 7 DAYS WITH REFRIGERATION AND IS NOT ELIGIBLE FOR FREE STANDARD SHIPPING (RS. 1000+). NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online it will be on customer’s own cost and risk as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Bread",
           "slug": "spring-bread",
           "image": "images/spring-bread.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Bread",
           "brand": "Spring",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Spring Kulcha",
+          "name": "Kulcha",
           "slug": "spring-kulcha",
           "image": "images/spring-kulcha.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Kulcha",
           "brand": "Spring",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Spring burger bun",
+          "name": "Burger Bun",
           "slug": "spring-burger-bun",
           "image": "images/spring-burger-bun.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Burger bun",
           "brand": "Spring",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Spring pav",
+          "name": "Pav",
           "slug": "spring-pav",
           "image": "images/spring-pav.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Pav",
           "brand": "Spring",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Spring pizza base",
+          "name": "Pizza Base",
           "slug": "spring-pizza-base",
           "image": "images/spring-pizza-base.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Pizza base",
           "brand": "Spring",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo bread",
+          "name": "Bread",
           "slug": "fidalgo-bread",
           "image": "images/fidalgo-bread.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Bread",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo burger bun",
+          "name": "Burger Bun",
           "slug": "fidalgo-burger-bun",
           "image": "images/fidalgo-burger-bun.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Burger bun",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo pizza base",
+          "name": "Pizza Base",
           "slug": "fidalgo-pizza-base",
           "image": "images/fidalgo-pizza-base.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Pizza base",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo kulcha",
+          "name": "Kulcha",
           "slug": "fidalgo-kulcha",
           "image": "images/fidalgo-kulcha.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Kulcha",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Fidalgo pav",
+          "name": "Pav",
           "slug": "fidalgo-pav",
           "image": "images/fidalgo-pav.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Pav",
           "brand": "Fidalgo",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Pure foods bread",
+          "name": "Bread",
           "slug": "pure-foods-bread",
           "image": "images/pure-foods-bread.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Foods bread",
-          "brand": "Pure",
-          "tags": []
+          "brand": "Purefoods",
+          "tags": [],
+          "images": [
+            "images/pure-foods-bread.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Purefoods pizza base",
+          "name": "Pizza Base",
           "slug": "purefoods-pizza-base",
           "image": "images/purefoods-pizza-base.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Pizza base",
           "brand": "Purefoods",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         }
       ]
     },
     {
-      "name": "Pastas",
+      "name": "Pastas & Noodles",
       "slug": "pastas",
       "image": "images/gluten-free-rice-noodles-200g.webp",
       "products": [
         {
-          "name": "Wheafree Gluten Free Rice Noodles - (200g)",
+          "name": "Rice Noodles",
           "slug": "wheafree-gluten-free-rice-noodles-200g",
           "image": "images/gluten-free-rice-noodles-200g.webp",
-          "price": "",
+          "price": "₹150.00",
           "weight": "200g",
-          "description": "",
+          "description": "GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. COMES WITH A TASTE MAKER: Wheafree Rice Noodles comes along with a delicious tastemaker. Follow the directions and add the tastemaker to your gluten free noodles to savour the flavour. FOR BEST RESULTS: Follow the recipe step by step to get the best results with cooking Wheafree Rice Noodles. It is crucial to follow the directions to get the required results. Since these noodles are made from rice, if the cooking instructions aren’t followed properly the result will not be as desired. SHELF LIFE & STORAGE CONDITIONS: The shelf life is 6 Months from the date of manufacturing. Store in a cool, dry and hygienic place to protect from insects, pests & strong odours.",
           "ingredientsImage": "",
-          "shortName": "Rice Noodles",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Rice Maize Penne Pasta (250g)",
+          "name": "Rice Maize Penne Pasta",
           "slug": "wheafree-gluten-free-rice-maize-penne-pasta-250g",
           "image": "images/gluten-free-rice-maize-penne-pasta-250g.webp",
-          "price": "",
+          "price": "₹180.00",
           "weight": "250g",
-          "description": "",
+          "description": "GLUTEN FREE INGREDIENTS: Wheafree Rice Maize Penne Pasta is a pure and wholesome blend of gluten free ingredients. This makes our Rice Maize Penne Pasta suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. ADD ANY FLAVOUR: Owing to the neutral flavour of Wheafree Rice Maize Penne Pasta, you can season it with your favourite spices, herbs and sauces. They go well with red or white sauces and can are perfect for pasta salads. The pasta can retain the flavour and sauce on the entire surface. QUICK AND EASY TO COOK: Wheafree Rice Maize Penne Pasta is quick to cook and is ready in about 10 minutes. As these are gluten free and are made from Rice and Maize, it’s important to follow the instructions to cook them properly. STORAGE AND SHELF LIFE: Reseal and store in a cool, dry and hygienic place. Shelf life is 6 months from the date of Manufacturing. CHOLESTEROL FREE AND NO TRANS FAT: Wheafree Rice Maize Penne Pasta is devoid of any artificial flavours, colours and preservatives. These are also Cholesterol and Trans Fat Free.",
           "ingredientsImage": "",
-          "shortName": "Rice Maize Penne Pasta",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Cup Noodles (100g)",
+          "name": "Cup Noodles",
           "slug": "wheafree-gluten-free-cup-noodles-100g",
           "image": "images/gluten-free-cup-noodles-100g.webp",
-          "price": "",
+          "price": "₹85.00",
           "weight": "100g",
-          "description": "",
+          "description": "100% NATURAL AND GLUTEN-FREE – Wheafree Cup Noodles are a pure and wholesome blend of gluten-free ingredients. This makes Wheafree Cup Noodles suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten-free. EASY AND QUICK – Wheafree Cup Noodles can be prepared easily, all you need to do is follow the recipe as mentioned on the box. You just need boiling water to prepare them; you can drain or add more water depending on if you like your noodles soupy or not. INSTANT SOLUTION- Wheafree Cup Noodles are an instant solution for all your food cravings. A few simple steps to cook it and you have hot aromatic noodles ready for you to relish. UNIQUE FLAVOUR – Wheafree Cup Noodles comes with a tastemaker that has a uniquely delectable taste. The tastemaker also has dehydrated vegetables in it to give your noodles extra taste SHELF LIFE AND STORAGE CONDITIONS: 6 Months from date of manufacturing. Store in a cool, dry and hygienic place to protect from insects, pests and strong odours.",
           "ingredientsImage": "",
-          "shortName": "Cup Noodles",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Multigrain Fusilli (250g)",
+          "name": "Multigrain Fusilli",
           "slug": "wheafree-gluten-free-multigrain-fusilli-250g",
           "image": "images/gluten-free-multigrain-fusilli-250g.webp",
-          "price": "",
+          "price": "₹200.00",
           "weight": "250g",
-          "description": "",
+          "description": "GLUTEN FREE INGREDIENTS: Wheafree Multigrain Fusilli is a pure and wholesome blend of gluten free ingredients. This makes our Multigrain Fusilli suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. ADD ANY FLAVOUR: Owing to the neutral flavour of Wheafree Multigrain Fusilli, you can season it with your favourite spices, herbs and sauces. They go well with red or white sauces and can are perfect for pasta salads. The pasta can retain the flavour and sauce on the entire surface. QUICK AND EASY TO COOK: Wheafree Multigrain Fusilli is quick to cook and is ready in about 10 minutes. As these are gluten free and are made from multigrain like white rice, brown rice, maize, quinoa, sorghum, black split gram and chickpea, it’s important to follow the instructions to cook them properly. CHOLESTEROL FREE AND NO TRANS-FAT – Wheafree Multigrain Fusilli is devoid of any artificial flavours, colours and preservatives. These are also Cholesterol and Trans Fat Free. STORAGE AND SHELF LIFE: Reseal and store in a cool, dry and hygienic place. Shelf life is 6 months from the date of Manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Multigrain Fusilli",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Multigrain Flat Spaghetti - 200g",
+          "name": "Multigrain Flat Spaghetti",
           "slug": "wheafree-gluten-free-multigrain-flat-spaghetti-200g",
           "image": "images/gluten-free-multigrain-flat-spaghetti-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹225.00",
+          "weight": "200g",
+          "description": "HIGH QUALITY GLUTEN FREE INGREDIENTS: Made from a unique blend of grains, each serving of our Multigrain Flat Spaghetti is packed with wholesome goodness, providing an array of benefits for your well-being. The combination of rice, maize, quinoa, sorghum, black split gram and chickpeas brings a harmonious blend of flavors, textures and nutrients to your plate. SOURCE OF ESSENTIAL NUTRIENTS: Contains essential vitamins and minerals such as iron, magnesium and zinc. Also contains plant based protein from quinoa & chickpeas and dietary fiber for a healthy digestive system. HEALTHY & TASTY: Choose our Multigrain Flat Spaghetti (Fettuccine) to indulge in a gluten-free pasta experience that embraces quality, health and flavor. Elevate your culinary creations with this exceptional blend of grains and savor the remarkable benefits it brings to your table. CHILLI GARLIC SEASONING: It comes with Chilli Garlic Seasoning that is ready to use. Just boil the spaghetti, add the seasoning to it and you have a tasty & healthy meal. SHELF LIFE & STORAGE CONDITIONS: Best before 6 months from the date of manufacturing. Store in a cool, dry & hygienic place to protect from insects, pests and strong odours.",
           "ingredientsImage": "",
-          "shortName": "Multigrain Flat Spaghetti",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Macaroni - 300g",
+          "name": "Macaroni",
           "slug": "wheafree-gluten-free-macaroni-300g",
           "image": "images/gluten-free-macaroni-300g.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Macaroni",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Rice Vermicelli – Sevian  (500g)",
+          "name": "Rice Vermicelli (Sevian)",
           "slug": "wheafree-gluten-free-rice-vermicelli-sevian-500g",
           "image": "images/gluten-free-rice-vermicelli-sevian-500g.webp",
-          "price": "",
+          "price": "₹170.00",
           "weight": "500g",
-          "description": "",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Rice Vermicelli (Sevian) is a pure and wholesome blend of gluten free ingredients. This makes our Rice Vermicelli (Sevian) suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. ADD ANY FLAVOUR: Owing to the neutral flavour of Wheafree Rice Vermicelli (Sevian), you can add ingredients of your choice to give it flavour. Our Rice Vermicelli (Sevian) can be used to make a range of wonderful dishes, to satisfy the taste buds of everyone in the family. PREPARE BOTH SWEET AND SAVOURY DISHES: From creamy sweet sevian kheer to a savoury seviyan upma using our Rice Vermicelli. They are easy to cook with which you can prepare mouth-watering dishes whenever you feel like. STORAGE AND SHELF LIFE: Store in a cool and hygienic place to protect from insects, pests & strong odours. The Shelf Life is 6 months.",
           "ingredientsImage": "",
-          "shortName": "Rice Vermicelli – Sevian",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-rice-vermicelli-sevian-500g.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Combo Pack - Wheafree Gluten Free Macaroni (300g) & Rice Maize Penne Pasta (250g)",
+          "name": "Macaroni & Rice Maize Penne Pasta",
           "slug": "combo-pack-wheafree-gluten-free-macaroni-300g-rice-maize-penne-pasta-250g",
           "image": "images/combo-pack-macaroni-penne.webp",
           "price": "",
-          "weight": "300g",
+          "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Pack - Wheafree  Macaroni & Rice Maize Penne Pasta",
           "brand": "Combo",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Combo Pack - Wheafree Gluten Free Multigrain Fusilli (250g) and Macaroni (300g)",
-          "slug": "combo-pack-wheafree-gluten-free-multigrain-fusilli-250g-and-macaroni-300g",
-          "image": "images/combo-pack-fusilli-macaroni.webp",
-          "price": "",
-          "weight": "250g",
-          "description": "",
-          "ingredientsImage": "",
-          "shortName": "Pack - Wheafree  Multigrain Fusilli and Macaroni",
-          "brand": "Combo",
-          "tags": [
-            "Gluten Free"
-          ]
-        },
-        {
-          "name": "Mamy fuseli",
+          "name": "Fuseli",
           "slug": "mamy-fuseli",
           "image": "images/mamy-fuseli.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Fuseli",
           "brand": "Mamy",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Mamy penne",
+          "name": "Penne",
           "slug": "mamy-penne",
           "image": "images/mamy-penne.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Penne",
           "brand": "Mamy",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Mama vegetable noodles",
+          "name": "Vegetable Noodles",
           "slug": "mama-vegetable-noodles",
           "image": "images/mama-vegetable-noodles.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Vegetable noodles",
           "brand": "Mama",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Mama clear soup noodles",
+          "name": "Clear Soup Noodles",
           "slug": "mama-clear-soup-noodles",
           "image": "images/mama-clear-soup-noodles.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Clear soup noodles",
           "brand": "Mama",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Mama chicken noodles",
+          "name": "Chicken Noodles",
           "slug": "mama-chicken-noodles",
           "image": "images/mama-chicken-noodles.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Chicken noodles",
           "brand": "Mama",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Mama vermicelli",
+          "name": "Vermicelli",
           "slug": "mama-vermicelli",
           "image": "images/mama-vermicelli.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Vermicelli",
           "brand": "Mama",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Starlion vermicelli",
+          "name": "Vermicelli",
           "slug": "starlion-vermicelli",
           "image": "images/starlion-vermicelli.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Vermicelli",
           "brand": "Starlion",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Jvapa korean cheese ramen",
+          "name": "Korean Cheese Ramen",
           "slug": "jvapa-korean-cheese-ramen",
           "image": "images/jvapa-korean-cheese-ramen.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Korean cheese ramen",
           "brand": "Jvapa",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Jvapa korean kimchi ramen",
+          "name": "Korean Kimchi Ramen",
           "slug": "jvapa-korean-kimchi-ramen",
           "image": "images/jvapa-korean-kimchi-ramen.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Korean kimchi ramen",
           "brand": "Jvapa",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Jvapa rice paper",
+          "name": "Rice Paper",
           "slug": "jvapa-rice-paper",
           "image": "images/jvapa-rice-paper.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Rice paper",
           "brand": "Jvapa",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Grannaro pasta",
+          "name": "Pasta",
           "slug": "grannaro-pasta",
           "image": "images/grannaro-pasta.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Pasta",
           "brand": "Grannaro",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Granbaro lasagna sheets",
+          "name": "Lasagna Sheets",
           "slug": "granbaro-lasagna-sheets",
           "image": "images/granbaro-lasagna-sheets.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Lasagna sheets",
           "brand": "Granbaro",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Grannaro sphagetti",
+          "name": "Sphagetti",
           "slug": "grannaro-sphagetti",
           "image": "images/grannaro-sphagetti.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Sphagetti",
           "brand": "Grannaro",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Orgran macaroni",
+          "name": "Macaroni",
           "slug": "orgran-macaroni",
           "image": "images/orgran-macaroni.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Macaroni",
           "brand": "Orgran",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet pasta",
+          "name": "Pasta",
           "slug": "anmolpreet-pasta",
           "image": "images/anmolpreet-pasta.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Pasta",
           "brand": "Anmolpreet",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet macaroni",
+          "name": "Macaroni",
           "slug": "anmolpreet-macaroni",
           "image": "images/anmolpreet-macaroni.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Macaroni",
           "brand": "Anmolpreet",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         }
       ]
     },
@@ -1948,116 +1956,119 @@
       "image": "images/gluten-free-dosa-idli-mix-500g.webp",
       "products": [
         {
-          "name": "Wheafree Gluten Free Maida Replacer (500g)",
+          "name": "Maida Replacer",
           "slug": "wheafree-gluten-free-maida-replacer-500g",
           "image": "images/gluten-free-maida-replacer-500g.webp",
-          "price": "",
+          "price": "₹180.00",
           "weight": "500g",
-          "description": "",
+          "description": "GLUTEN FREE: Wheafree Maida Replacer is a pure and wholesome blend of gluten free ingredients. This makes Wheafree suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. PREPARE SWEET AND SAVOURY DISHES: Wheafree Maida is your gluten free alternative to prepare a number of delicious dishes like samosa, papri, flat bread (naan), cakes, jalebi, brownies, cupcakes etc. You can use it to thicken your sauces and as a batter in coating for fried food products. THICKENING SAUCES AND GRAVIES: Maida Replacer can be used as a thickening agent for sauces and gravies, as it can absorb liquids and create a smooth consistency. COATING AND FRYING: Maida is often used as a coating for foods that are going to be fried, such as chicken nuggets, fried fish, and samosas. STORAGE INSTRUCTIONS and SHELF LIFE: Once open, eliminate risk of infestation by storing contents in a well sealed dry container. 6 Months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Maida Replacer",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Pancake Mix - 500g",
+          "name": "Pancake Mix",
           "slug": "wheafree-gluten-free-pancake-mix-500g",
           "image": "images/gluten-free-pancake-mix-500g.webp",
+          "price": "₹200.00",
+          "weight": "500g",
+          "description": "GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. NEUTRAL BALANCED FLAVOUR: Wheafree Pancake Mix has a neutral balanced flavour which means you can easily make light and fluffy pancakes and have it as a sweet or savoury meal. When having pancakes sweet, it tastes best with maple syrup, fruits, chocolate spread, honey and jam. For savoury, pair it with hash browns, sautéed veggies, sausages and fried eggs. ALSO, MAKE WAFFLES AND CREPES : Using Wheafree Pancake Mix, you can also make tender waffles and thin soft crepes. One mix and you can enjoy three of your favourite dishes anytime. EASY AND QUICK: Stir, Pour and Flip! All you need to do is add water or milk to the pancake mix. You can add a ripe banana or an egg (optional) to get better textured and fluffier pancakes. Simply follow the steps on the pack and get ready to taste some scrumptiously tasty pancakes/waffles/crepes. STORAGE CONDITIONS : Once pack is opened, transfer the content to air tight container. SHELF LIFE: 6 Months from the date of manufacturing.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Cake Mix",
+          "slug": "wheafree-gluten-free-cake-mix-500g",
+          "image": "images/gluten-free-cake-mix-500g.webp",
+          "price": "₹220.00",
+          "weight": "500g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS : Wheafree Cake Mix is a pure and wholesome blend of gluten-free ingredients. This makes our Cake Mix suitable especially for those who are Celiac and gluten intolerant and also for those who simply love to eat gluten-free. BAKE THREE 500G CAKES : Using 165g of Wheafree Cake Mix, you can bake a 500g cake. We have carefully selected the ingredients and blended them in the right proportions. With Wheafree Cake Mix you can bake three irresistibly delicious, soft & spongy cakes. NO SUGAR ADDED : Wheafree Cake Mix has no added sugar in its premix. You can now add sugar of your desired quantity or natural sweetener according to your preference. This makes our Cake Mix, diabetic-friendly. HASSLE-FREE AND QUICK BAKING : With the mixing and measuring part done by us, all you need to do is simply add a few more ingredients and follow the steps mentioned on the pack. ALSO, PREPARE OTHER DESSERTS : With Wheafree Cake Mix you can also prepare cupcakes, cake pops, ice cream cakes, brownies, and the list is never-ending. Bake any of them with a simple start! STORAGE CONDITIONS : Once the pack is opened, transfer the content to an airtight container. SHELF LIFE: 6 Months from the date of manufacturing.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Dosa & Idli Mix",
+          "slug": "wheafree-gluten-free-dosaidli-mix-500g",
+          "image": "images/gluten-free-dosa-idli-mix-500g.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Pancake Mix",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-dosa-idli-mix-500g.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Cake Mix (500g)",
-          "slug": "wheafree-gluten-free-cake-mix-500g",
-          "image": "images/gluten-free-cake-mix-500g.webp",
-          "price": "",
-          "weight": "500g",
-          "description": "",
-          "ingredientsImage": "",
-          "shortName": "Cake Mix",
-          "brand": "Wheafree",
-          "tags": [
-            "Gluten Free"
-          ]
-        },
-        {
-          "name": "Wheafree Gluten Free Dosa/Idli Mix (500g)",
-          "slug": "wheafree-gluten-free-dosaidli-mix-500g",
-          "image": "images/gluten-free-dosa-idli-mix-500g.webp",
-          "price": "",
-          "weight": "500g",
-          "description": "",
-          "ingredientsImage": "",
-          "shortName": "Dosa/Idli Mix",
-          "brand": "Wheafree",
-          "tags": [
-            "Gluten Free"
-          ]
-        },
-        {
-          "name": "Wheafree Gluten Free Bread Mix (1kg)",
+          "name": "Bread Mix",
           "slug": "wheafree-gluten-free-bread-mix-1kg",
           "image": "images/gluten-free-bread-mix-1kg.webp",
-          "price": "",
-          "weight": "1kg",
-          "description": "",
+          "price": "₹330.00",
+          "weight": "1000g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Bread Mix is a pure and wholesome blend of gluten free ingredients. This makes our Bread Mix suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. BAKE FOUR 500G LOAVES: Using 250g of Wheafree Bread Mix, you can bake a 500g light-textured loaf with a crisp crust. With 1 kg of Bread Mix, we have provided you Dry Yeast and Xanthan Gum separately, divide them equally to bake four crusty loaves. EASY TO BAKE: Wheafree Bread Mix has made baking a bread easily possible at home. All you need are some simple ingredients and follow the instruction printed on the box. Enjoy the perfect loaf with your family – freshly baked with butter, with your favourite sandwich filling, toasted for breakfast or as a delicious dinner roll. SUITABLE FOR BOTH SWEET AND SAVOURY PREPARATIONS : With Wheafree Bread Mix you can bake a range of fresh bakery items and add a savoury or sweet touch to your dough. You can bake pizza base, garlic bread, banana bread, sweet buns, burgers etc. with our Bread Mix. STORAGE CONDITIONS : Once pack is opened , transfer the content to an air tight container. SHELF LIFE: 6 Months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Bread Mix",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Choco Cake Mix - 500g",
+          "name": "Choco Cake Mix",
           "slug": "wheafree-gluten-free-choco-cake-mix-500g",
           "image": "images/gluten-free-choco-cake-mix-500g.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Choco Cake Mix",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Bread Crumbs - 250g",
+          "name": "Bread Crumbs",
           "slug": "wheafree-gluten-free-bread-crumbs-250g",
           "image": "images/gluten-free-bread-crumbs-250g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹220.00",
+          "weight": "250g",
+          "description": "100% NATURAL AND GLUTEN FREE: Wheafree Bread Crumbs is certified gluten free. This makes our Bread Crumbs suitable especially for those who are Celiac and gluten intolerant as there is no risk of cross contamination. TOASTY, CRISPY and CRUNCHY: With Wheafree Bread Crumbs add a toasty, crispy and satisfying crunch to your culinary creations. With a gently toasted flavour that home chefs appreciate, you can achieve golden crispness and delightful crunch for your favourite dishes. NEUTRAL FLAVOUR: Wheafree Bread Crumbs has a neutral flavour and hence it does not leave any kind of bitterness to the dishes its added to. SHELF LIFE & STORAGE CONDITION: Shelf life is 6 months from the date of manufacturing. Once the pack is opened, transfer the content to an air tight container.",
           "ingredientsImage": "",
-          "shortName": "Bread Crumbs",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Ragi Millet Soup Mix - 150g (6 sachet)",
+          "name": "Ragi Millet Soup Mix",
           "slug": "wheafree-gluten-free-ragi-millet-soup-mix-150g-6-sachet",
           "image": "images/gluten-free-ragi-millet-soup-mix-150g-6-sachet.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Ragi Millet Soup Mix",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         }
       ]
     },
@@ -2067,74 +2078,72 @@
       "image": "images/gluten-free-milk-rusk-eggless-300g.webp",
       "products": [
         {
-          "name": "Wholefoods rusk",
+          "name": "Rusk",
           "slug": "wholefoods-rusk",
           "image": "images/wholefoods-rusk.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Rusk",
           "brand": "Wholefoods",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Milk Rusk - Eggless (300g)",
+          "name": "Milk Rusk",
           "slug": "wheafree-gluten-free-milk-rusk-eggless-300g",
           "image": "images/gluten-free-milk-rusk-eggless-300g.webp",
-          "price": "",
+          "price": "₹240.00",
           "weight": "300g",
-          "description": "",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Milk Rusk are a pure and wholesome blend of gluten free ingredients. This makes our Milk Rusk suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. CRISPY AND CRUNCHY: Our Milk Rusk are crispy and crunchy in texture and are a perfect companion to your daily cup of piping hot tea and or milk. FLAVOURSOME: Wheafree Milk Rusk is infused with fennel seeds and elaichi essence that releases a sweet & delicious aroma in every bite. Enhance their flavour by dipping them in hot tea or milk. STORAGE CONDITIONS: Store in a cool, dry and hygienic place to protect from insects, pests and strong odours. SHELF LIFE: Best before 2 months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Milk Rusk",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Cake Rusk - Contains Egg - (300g)",
+          "name": "Cake Rusk",
           "slug": "wheafree-gluten-free-cake-rusk-contains-egg-300g",
           "image": "images/gluten-free-cake-rusk-contains-egg-300g.webp",
           "price": "",
-          "weight": "300g",
+          "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Cake Rusk - Contains Egg",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Milk Rusk - Non-Veg (300g)",
+          "name": "Milk Rusk",
           "slug": "wheafree-gluten-free-milk-rusk-non-veg-300g",
           "image": "images/gluten-free-milk-rusk-non-veg-300g.webp",
-          "price": "",
+          "price": "₹220.00",
           "weight": "300g",
-          "description": "",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Milk Rusk are a pure and wholesome blend of gluten free ingredients. This makes our Milk Rusk suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. CRISPY AND CRUNCHY: Our Milk Rusk are crispy and crunchy in texture and are a perfect companion to your daily cup of piping hot tea and or milk. FLAVOURSOME: Wheafree Milk Rusk is infused with fennel seeds and elaichi essence that releases a sweet & delicious aroma in every bite. Enhance their flavour by dipping them in hot tea or milk. STORAGE CONDITIONS: Store in a cool, dry and hygienic place to protect from insects, pests and strong odours. SHELF LIFE: Best before 2 months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Milk Rusk - Non-Veg",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Cake Rusk Eggless - (300g)",
+          "name": "Cake Rusk",
           "slug": "wheafree-gluten-free-cake-rusk-eggless-300g",
           "image": "images/gluten-free-cake-rusk-eggless-300g.webp",
-          "price": "",
+          "price": "₹230.00",
           "weight": "300g",
-          "description": "",
+          "description": "GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. CRISPY AND CRUNCHY: Our Rusk are crispy and crunchy in texture and are a perfect companion to your daily cup of piping hot tea and or milk. FLAVOURSOME: Wheafree Rusk is infused with fennel seeds and elaichi essence that releases a sweet & delicious aroma in every bite. Enhance their flavour by dipping them in hot tea or milk. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. SHELF LIFE: Best before 6 months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Cake Rusk",
           "brand": "Wheafree",
           "tags": [
-            "Gluten Free",
-            "Eggless"
-          ]
+            "Gluten Free"
+          ],
+          "ingredients": ""
         }
       ]
     },
@@ -2144,360 +2153,369 @@
       "image": "images/gluten-free-achari-bites-250g.webp",
       "products": [
         {
-          "name": "Wheafree Gluten Free Papri - 200g",
+          "name": "Papri",
           "slug": "wheafree-gluten-free-papri-200g",
           "image": "images/gluten-free-papri-200g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹160.00",
+          "weight": "200g",
+          "description": "Gluten Free Papri – crispy, tasty & made with wholesome ingredients. Perfect for chaat & snacking. 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. SHELF LIFE: 3 Months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Papri",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Chakli (400g)",
+          "name": "Chakli",
           "slug": "wheafree-gluten-free-chakli-400g",
           "image": "images/gluten-free-chakli-400g.webp",
-          "price": "",
+          "price": "₹220.00",
           "weight": "400g",
-          "description": "",
+          "description": "GLUTEN FREE, VEGAN & LACTOSE FREE: Wheafree Chakli is a pure and wholesome snack prepared from gluten free ingredients. This makes our Chakli suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. CRISPY & CRUNCHY INDIAN SNACK: Wheafree Chakli is a perfect evening Namkeen/snack that goes well off with coffee, tea and shakes as well. Each bite provides you a desi taste of traditional spices with a crispy edge. STORAGE INSTRUCTIONS: Store in a cool, dry and hygienic place to protect from insects, pests and strong odors. SHELF LIFE: 6 Months from date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Chakli",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Namakpara (400g)",
+          "name": "Namakpara",
           "slug": "wheafree-gluten-free-namakpara-400g",
           "image": "images/gluten-free-namakpara-400g.webp",
-          "price": "",
-          "weight": "400g",
-          "description": "",
+          "price": "₹180.00",
+          "weight": "100g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Namakpara is a pure and wholesome blend of gluten-free ingredients. This makes our Namakpara suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten-free CRISPY & CRUNCHY INDIAN SNACK: Wheafree Namakpara is a perfect evening namkeen/snack that goes well off with coffee, tea and shakes as well. Each bite provides you a desi taste of traditional spices with a crispy edge. STORAGE INSTRUCTIONS: Store in a cool, dry, and hygienic place to protect from insects, pests, and strong odors. SHELF LIFE: 6 Months",
           "ingredientsImage": "",
-          "shortName": "Namakpara",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Namkeen Mixture (400g)",
+          "name": "Namkeen Mixture",
           "slug": "wheafree-gluten-free-namkeen-mixture-400g",
           "image": "images/gluten-free-namkeen-mixture-400g.webp",
-          "price": "",
+          "price": "₹180.00",
           "weight": "400g",
-          "description": "",
+          "description": "Authentic Indian Flavor: Indulge in the traditional taste of Indian farsan with our gluten-free namkeen mixture. A delicious blend of crispy Rice Puffs, Peanuts, and spices like Cumin and Turmeric, offering a khatta and meetha flavor profile that’s irresistible. Healthy & Wholesome Snacking: Packed with nutrient-rich ingredients like Chickpeas, Bengal Split Gram, and Peanuts, this gluten-free snack offers a healthier alternative to processed snacks. It’s a great source of protein and fiber, making it a balanced choice for your snacking needs. Perfect for Dietary Needs: Crafted with carefully selected gluten-free ingredients, this namkeen mixture is ideal for those with gluten sensitivity, IBS, or celiac disease. It’s a safe, delicious snack that ensures you can enjoy farsan without worrying about dietary restrictions. Anytime, Anywhere Snack: Conveniently packaged in resealable bags, this gluten-free namkeen stays fresh and crispy, making it the perfect on-the-go snack for work, travel, or a quick bite at home. Satisfy your cravings anytime, anywhere. Kid-Friendly & Family-Approved: A fun, crunchy snack that’s suitable for the entire family, including kids. With its natural ingredients and khatta and meetha flavors, it’s a treat that kids will love in their lunchboxes or as an after-school snack. Tea-Time Companion: Pair this flavorful farsan with your favorite cup of tea or coffee for the perfect break. The combination of crispy Rice Flakes and zesty Garlic Paste offers a satisfying crunch, making it a delightful addition to your tea-time routine. Ideal for Gatherings & Events: Whether it’s a casual get-together or a festive occasion, this gluten-free namkeen adds a touch of authentic Indian taste to your spread. Its unique blend of spices and crunch makes it a crowd-pleasing snack that caters to all, including those with dietary needs. Storage Condition: Store in a cool and hygienic place to protect from insects, pests and strong odours. Shelf life: 6 Months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Namkeen Mixture",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Bikaneri Bhujia (400g)",
+          "name": "Bikaneri Bhujia",
           "slug": "wheafree-gluten-free-bikaneri-bhujia-400g",
           "image": "images/gluten-free-bikaneri-bhujia-400g.webp",
-          "price": "",
+          "price": "₹200.00",
           "weight": "400g",
-          "description": "",
+          "description": "Gluten-Free Goodness: Wheafree Bikaneri Bhujia is made with gluten-free ingredients like Bengal Split Gram Flour and Rice Flour, making it an excellent choice for those with celiac disease or gluten intolerance. The gram flour offers a healthy dose of protein and fiber, promoting digestive health while ensuring you don’t compromise on taste or quality. Flavorful Crunch: Enjoy a satisfying crunch in every bite, with the perfect blend of spices like Cumin, Black Pepper, and Carom Seeds. This sev-style namkeen snack delivers a spicy and tangy flavor while offering digestive benefits and supporting metabolism for a snack that’s both tasty and healthy. Authentic Rajasthani Taste: Experience the true flavor of Bikaneri Bhujia, made with traditional gram flour and seasoned with authentic spices like Red Chilli Powder, Cloves, and Dried Mango Powder. This popular besan bhujia brings the bold flavors of Rajasthan straight to your snack bowl, offering the added benefits of immune-boosting nutrients like Vitamin C and antioxidants. Perfect Tea-Time Snack: With its crunchy texture and bold flavours, Wheafree Bikaneri Bhujia is an ideal gluten-free snack to pair with tea or coffee. The inclusion of Ginger Paste and Cloves not only enhances the taste but also provides digestive support, making it the perfect addition to your tea-time routine. Convenient and Travel-Friendly: Packaged in resealable, lightweight packaging, Wheafree Bikaneri Bhujia is perfect for on-the-go snacking. Whether you’re at work, school, or travelling, this namkeen provides a mess-free and convenient option for satisfying your cravings anywhere, anytime, without compromising on quality. Healthy Snack for Kids: This besan bhujia is a great choice for kids, providing a healthy and gluten-free snack that’s free from preservatives and artificial additives. Packed with gram flour, it’s rich in protein and fiber, making it an ideal snack for fueling children throughout the day. Wholesome and Guilt-Free: Enjoy the crunchy delight of Wheafree Bikaneri Bhujia, made with gram flour and enriched with the health benefits of Cloves and Nutmeg. This namkeen snack is a perfect guilt-free option, offering both antioxidant and anti-inflammatory properties, making it a wholesome snack you can enjoy anytime, guilt-free. It’s an ideal choice for those with celiac disease who need a safe and delicious option. Storage Instructions: Store in cool, dry and hygienic place to protect from insects, pest and strong odours. Shelf Life: 6 Months from date of mfg. We send our customers the recently manufactured product, so the expiry date of the product will be 6 months from the date of manufacturing which is printed on the back of the product.",
           "ingredientsImage": "",
-          "shortName": "Bikaneri Bhujia",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Mathi - 400g",
+          "name": "Mathi",
           "slug": "wheafree-gluten-free-mathi-400g",
           "image": "images/gluten-free-mathi-400g.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Mathi",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Boondi - 300g",
+          "name": "Boondi",
           "slug": "wheafree-gluten-free-boondi-300g",
           "image": "images/gluten-free-boondi-300g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹150.00",
+          "weight": "300g",
+          "description": "100% NATURAL AND GLUTEN FREE : Wheafree Boondi is a pure and wholesome blend of gluten free ingredients. TASTY : Wheafree Boondi is an authentic and deeply satisfying snack. Wheafree Boondi is your perfect snack partner for you and can be munched on at any time of the day. CLASSIC SALTY TASTE : Feels amazing with chaat recipes like Dahi Bhalla, Dahi Vada or added in Jaljeera or mixed in the spicy water of Pani Puri. TEXTURE: Tiny, round & crunchy Boondi. These crispy tiny balls (Boondi) when mixed with Dahi/Curd makes an excellent Boondi Raita. This Raita goes very well with Dishes like Biryani & Pulao. STORAGE INSTRUCTIONS : Store in cool, dry and hygienic place to protect from insects, pest and strong odours. SHELF LIFE : Best before 2 months from the date of mfg.",
           "ingredientsImage": "",
-          "shortName": "Boondi",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Fried Twisters - 150g",
+          "name": "Fried Twisters",
           "slug": "wheafree-gluten-free-fried-twisters-150g",
           "image": "images/gluten-free-fried-twisters-150g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹85.00",
+          "weight": "150g",
+          "description": "GLUTEN FREE: Wheafree Fried Twisters are a pure and wholesome blend of gluten free ingredients. This makes Wheafree Fried Twisters suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. TASTY AND CRUNCHY SNACK: Wheafree Fried Twisters is an authentic and deeply satisfying snack. It goes really well with tea, coffee and can be served to kids too. Wheafree Fried Twisters is your perfect snack partner for you and can be munched on at any time of the day. STORAGE CONDITIONS: Store in a cool, dry and hygienic place to protect from insects, pests & strong odours. SHELF LIFE: 3 months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Fried Twisters",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Masala Puffs (180g)",
+          "name": "Masala Puffs",
           "slug": "wheafree-gluten-free-masala-puffs-180g",
           "image": "images/gluten-free-masala-puffs-180g.webp",
-          "price": "",
+          "price": "₹215.00",
           "weight": "180g",
-          "description": "",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Masala Puffs are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. GLUTEN FREE & VEGETARIAN: The masala puffs are also suitable for vegetarians and are processed in a dedicated gluten-free facility to ensure that there is no cross-contamination. DELICIOUS: Try our Masala Puffs today and experience the delicious combination of Indian spices and gluten-free ingredients. Your taste buds will thank you! YOUR ANY TIME SNACK: These puffs are the perfect snack for any time of the day. Enjoy them as a tasty and satisfying midday snack or as a crunchy addition to your evening tea. They’re also great for parties and gatherings, as they’re easy to grab and eat on the go. STORAGE INSTRUCTIONS & SHELF LIFE: Store in cool, dry and hygienic place to protect from insects, pest and strong odours. Once the pack is opened, consume the contents of the package within 30 days. Reseal the pack after every use to avoid the risk of sogginess of the contents. Shelf life is 3 months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Masala Puffs",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Masala Chana Dal - 400g",
+          "name": "Masala Chana Dal",
           "slug": "wheafree-gluten-free-masala-chana-dal-400g",
           "image": "images/gluten-free-masala-chana-dal-400g.webp",
-          "price": "",
-          "weight": "",
-          "description": "",
+          "price": "₹135.00",
+          "weight": "400g",
+          "description": "100% NATURAL AND GLUTEN FREE: Wheafree Chana Dal is a pure and wholesome blend of gluten-free ingredients. This makes Wheafree Chana Dal suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten-free. TASTY: Wheafree Chana Dal is an authentic and deeply satisfying snack. Wheafree Chana Dal is your perfect snack partner for you and can be munched on at any time of the day. Storage Instructions : Store in cool, dry, and hygienic place to protect from insects, pests, and strong odours. Shelf Life: Best before 6 months from the date of mfg.",
           "ingredientsImage": "",
-          "shortName": "Masala Chana Dal",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Makhana - Cheese Flavour (50g)",
+          "name": "Makhana (Cheese Flavour)",
           "slug": "wheafree-gluten-free-makhana-cheese-flavour-50g",
           "image": "images/gluten-free-makhana-cheese-flavour-50g.webp",
-          "price": "",
-          "weight": "50g",
-          "description": "",
+          "price": "₹145.00",
+          "weight": "500g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Makhanas have pure and wholesome gluten free ingredients. This makes our Makhanas suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. ROASTED, NOT FRIED AND NO TRANS FAT : Our Makhanas are a healthy alternative to satisfy your cravings as they are roasted and not fried. With no trans-fat, they are your guilt free snack to enjoy at any time of the day. LIP SMACKING FLAVOUR: Indulge in the lip smacking cheesilicious makhanas keeping the hunger pangs on check. These makhanas are crispy and crunchy in texture and is a perfect all time snack. ANTIOXIDANT & GOOD FOR BONES: The magnesium in makhanas helps improve the quality of blood and oxygen in the body, it also improves the insulin response by lowering the insulin resistance. Makhanas have a decent amount of calcium, which makes them perfect for strengthening your bones. STORAGE INSTRUCTIONS: Store in cool, dry and hygienic place. Once open, store in an air tight container. If lacking crunch, microwave for 1 minute. SHELF LIFE: 6 months from the date of manufacturing.",
           "ingredientsImage": "",
-          "shortName": "Makhana - Cheese Flavour",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-makhana-cheese-flavour-50g.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Crunchy 5 Grains Mix (250g)",
+          "name": "Crunchy 5 Grains Mix",
           "slug": "wheafree-gluten-free-crunchy-5-grains-mix-250g",
           "image": "images/gluten-free-crunchy-5-grains-mix-250g.webp",
           "price": "",
-          "weight": "250g",
-          "description": "",
-          "ingredientsImage": "",
-          "shortName": "Crunchyrains Mix",
-          "brand": "Wheafree",
-          "tags": [
-            "Gluten Free"
-          ]
-        },
-        {
-          "name": "Wheafree Gluten Free Achari Bites - 250g",
-          "slug": "wheafree-gluten-free-achari-bites-250g",
-          "image": "images/gluten-free-achari-bites-250g.webp",
-          "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Achari Bites",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Wheafree Gluten Free Makhana - Mint Flavour (50g)",
+          "name": "Achari Bites",
+          "slug": "wheafree-gluten-free-achari-bites-250g",
+          "image": "images/gluten-free-achari-bites-250g.webp",
+          "price": "₹180.00",
+          "weight": "250g",
+          "description": "Natural and Gluten-Free Ingredients: Made with pure, gluten-free ingredients, Wheafree Achari Bites are ideal for those who are celiac, gluten-intolerant, or simply looking for a delicious gluten-free snack. Sumptuous Flavor in Every Bite: Indulge in the sumptuous, tangy taste of traditional Indian spices, delivering an irresistible burst of flavor with every crunchy bite. Irresistible Crunch: Delight in the perfect crispy texture of every bite, making this snack a crowd-favorite for those who crave satisfying, flavorful treats. Your All-Time Favourite Snack: Whether you're at home, at work, or on the go, this snack quickly becomes your go-to choice for any occasion – a true snack sensation. Difficult to Miss: Once you try these bold, flavorful bites, you’ll find them difficult to miss – the perfect snack for when hunger strikes and flavor calls. Easy to Carry & Travel-Friendly: Conveniently packed, these bites are easy to carry along with you on any adventure, making them the ideal snack for road trips, hikes, or travel. Perfect for Munching: Satisfy your cravings with a tasty snack that's made for munching anytime, anywhere. Perfect for sharing, snacking solo, or enjoying your favorite activities. Storage Instructions: Store in a cool, dry, hygienic place to keep fresh and free from pests and strong odours. Shelf Life: 6 months from the date of manufacturing. We ensure freshness by delivering recently manufactured products, with the expiry date on the back product.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Makhana (Mint Flavour)",
           "slug": "wheafree-gluten-free-makhana-mint-flavour-50g",
           "image": "images/gluten-free-makhana-mint-flavour-50g.webp",
           "price": "",
-          "weight": "50g",
-          "description": "",
-          "ingredientsImage": "",
-          "shortName": "Makhana - Mint Flavour",
-          "brand": "Wheafree",
-          "tags": [
-            "Gluten Free"
-          ]
-        },
-        {
-          "name": "Wheafree Gluten Free Bajra & Ragi Mini Crackers – Baked Not Fried (200g)",
-          "slug": "wheafree-gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g",
-          "image": "images/gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g.webp",
-          "price": "",
-          "weight": "200g",
-          "description": "",
-          "ingredientsImage": "",
-          "shortName": "Bajra & Ragi Mini Crackers – Baked Not Fried",
-          "brand": "Wheafree",
-          "tags": [
-            "Gluten Free"
-          ]
-        },
-        {
-          "name": "Wheafree Gluten Free Golgappa - 100g",
-          "slug": "wheafree-gluten-free-golgappa-100g",
-          "image": "images/gluten-free-golgappa-100g.webp",
-          "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Golgappa",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "images": [
+            "images/gluten-free-makhana-mint-flavour-50g.webp"
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Bewell matar snax",
+          "name": "Bajra & Ragi Mini Crackers",
+          "slug": "wheafree-gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g",
+          "image": "images/gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g.webp",
+          "price": "₹200.00",
+          "weight": "200g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Mini Crackers are a pure and wholesome blend of gluten free ingredients. This makes our Mini Crackers are suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free BAKED, NOT FRIED AND NO TRANS FAT: Our Mini Crackers are a healthy alternative to satisfy your cravings as they are baked. With no trans-fat, they are your guilt free snack to enjoy at any time of the day. LIP SMACKING FLAVOUR: Relish the delicious taste of Bajra and Ragi crackers that are seasoned with lip smacking spices to keep the hunger pangs on check. These crackers are crispy and crunchy in texture and is a perfect evening namkeen/snack that goes well off with coffee, tea and shakes as well. Each bite provides you a desi taste of traditional spices with a crispy edge. GOOD HEART & DIABETIC FRIENDLY: Bajra is rich in Magnesium which helps maintain the nerve function and normal heartbeat. The magnesium also improves the insulin response by lowering the insulin resistance whereas ragi is rich in fibre minerals and amino acids, this makes our Mini Crackers a good snack for those with diabetes. STORAGE INSTRUCTIONS & SHELF LIFE: Store in a cool, dry and hygienic place to protect from insects, pests and strong odours. The Shelf life is 6 Months from date of manufacturing.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g.webp"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Golgappa",
+          "slug": "wheafree-gluten-free-golgappa-100g",
+          "image": "images/gluten-free-golgappa-100g.webp",
+          "price": "₹200.00",
+          "weight": "",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. This product cannot be ordered online as there are chances of it being spoilt in transit due to the short shelf life, weather conditions and nature of the product. It is available from selected retail stores if preordered.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Matar Snax",
           "slug": "bewell-matar-snax",
           "image": "images/bewell-matar-snax.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Matar snax",
           "brand": "Bewell",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Bewell namkeen mixture",
+          "name": "Namkeen Mixture",
           "slug": "bewell-namkeen-mixture",
           "image": "images/bewell-namkeen-mixture.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Namkeen mixture",
           "brand": "Bewell",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Bewell cornflakes mixture",
+          "name": "Cornflakes Mixture",
           "slug": "bewell-cornflakes-mixture",
           "image": "images/bewell-cornflakes-mixture.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Cornflakes mixture",
           "brand": "Bewell",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Bewell chiwra mix",
+          "name": "Chiwra Mix",
           "slug": "bewell-chiwra-mix",
           "image": "images/bewell-chiwra-mix.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Chiwra mix",
           "brand": "Bewell",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet aloo bhujia",
+          "name": "Aloo Bhujia",
           "slug": "anmolpreet-aloo-bhujia",
           "image": "images/anmolpreet-aloo-bhujia.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Aloo bhujia",
           "brand": "Anmolpreet",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet halka fulka bhujia",
+          "name": "Halka Fulka Bhujia",
           "slug": "anmolpreet-halka-fulka-bhujia",
           "image": "images/anmolpreet-halka-fulka-bhujia.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Halka fulka bhujia",
           "brand": "Anmolpreet",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet khatta meetha",
+          "name": "Khatta Meetha",
           "slug": "anmolpreet-khatta-meetha",
           "image": "images/anmolpreet-khatta-meetha.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Khatta meetha",
           "brand": "Anmolpreet",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet honey puff",
+          "name": "Honey Puff",
           "slug": "anmolpreet-honey-puff",
           "image": "images/anmolpreet-honey-puff.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Honey puff",
           "brand": "Anmolpreet",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet fruit puff",
+          "name": "Fruit Puff",
           "slug": "anmolpreet-fruit-puff",
           "image": "images/anmolpreet-fruit-puff.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Fruit puff",
           "brand": "Anmolpreet",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet corn puffs",
+          "name": "Corn Puffs",
           "slug": "anmolpreet-corn-puffs",
           "image": "images/anmolpreet-corn-puffs.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Corn puffs",
           "brand": "Anmolpreet",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Purefoods banana chips",
+          "name": "Banana Chips",
           "slug": "purefoods-banana-chips",
           "image": "images/purefoods-banana-chips.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Banana chips",
           "brand": "Purefoods",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         }
       ]
     },
@@ -2507,66 +2525,66 @@
       "image": "https://www.wheafree.com/cdn/shop/files/Ice-cream-cones_01.webp?v=1764998713",
       "products": [
         {
-          "name": "Wheafree Gluten Free Baking Powder (200g)",
+          "name": "Baking Powder",
           "slug": "wheafree-gluten-free-baking-powder-200g",
           "image": "images/gluten-free-baking-powder-200g.webp",
-          "price": "",
+          "price": "₹180.00",
           "weight": "200g",
-          "description": "",
+          "description": "100% NATURAL AND GLUTEN FREE: Wheafree Baking Powder is certified gluten free. This makes our Baking Powder suitable especially for those who are Celiac and gluten intolerant as there is no risk of cross contamination. GIVES VOLUME AND TEXTURE: Wheafree Baking Powder is a “Double Action” Baking Powder which helps you make your baking goods fluffier and lighter in texture. PERFECT FOR ALL YOUR BAKING NEEDS: You can make cakes, muffins, cookies, pastries, biscuits naans and kulchas, and many more. You can also use it as an alternative for yeast in your bread recipes. NEUTRAL FLAVOUR: Wheafree Baking Powder has a neutral flavour and hence it does not leave any kind of bitterness to the baked goods. SHELF LIFE & STORAGE CONDITION: Shelf life is 12 months from the date of manufacturing. Once the pack is opened, transfer the content to an air tight container.",
           "ingredientsImage": "",
-          "shortName": "Baking Powder",
           "brand": "Wheafree",
           "tags": [
             "Gluten Free"
-          ]
+          ],
+          "ingredients": ""
         },
         {
-          "name": "Ice Cream Cones 4pcs",
+          "name": "Ice Cream Cones",
           "slug": "ice-cream-cones-4pcs",
           "image": "images/ice-cream-cones-4pcs.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Ice Cream Coness",
-          "brand": "",
-          "tags": []
+          "brand": "Gluten Free India",
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet tomatoes ketchup",
+          "name": "Tomatoes Ketchup",
           "slug": "anmolpreet-tomatoes-ketchup",
           "image": "images/anmolpreet-tomatoes-ketchup.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Tomatoes ketchup",
           "brand": "Anmolpreet",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet pizza pasta sauce",
+          "name": "Pizza Pasta Sauce",
           "slug": "anmolpreet-pizza-pasta-sauce",
           "image": "images/anmolpreet-tomatoes-ketchup.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Pizza pasta sauce",
           "brand": "Anmolpreet",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Anmolpreet mayonnaise",
+          "name": "Mayonnaise",
           "slug": "anmolpreet-mayonnaise",
           "image": "images/anmolpreet-mayonnaise.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Mayonnaise",
           "brand": "Anmolpreet",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         }
       ]
     },
@@ -2576,76 +2594,76 @@
       "image": "images/nutriorg-oats.webp",
       "products": [
         {
-          "name": "Bewell cornflakes",
+          "name": "Cornflakes",
           "slug": "bewell-cornflakes",
           "image": "images/bewell-cornflakes.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Cornflakes",
           "brand": "Bewell",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Bewell chocoflakes",
+          "name": "Chocoflakes",
           "slug": "bewell-chocoflakes",
           "image": "images/bewell-chocoflakes.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Chocoflakes",
           "brand": "Bewell",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Bewell chocofills",
+          "name": "Chocofills",
           "slug": "bewell-chocofills",
           "image": "images/bewell-chocofills.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Chocofills",
           "brand": "Bewell",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Nutriorg Oats",
+          "name": "Oats",
           "slug": "nutriorg-oats",
           "image": "images/nutriorg-oats.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Oats",
           "brand": "Nutriorg",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Zerog Sooji",
+          "name": "Sooji",
           "slug": "zerog-sooji",
           "image": "images/zerog-sooji.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Sooji",
           "brand": "Zerog",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         },
         {
-          "name": "Zerog Dalia",
+          "name": "Dalia",
           "slug": "zerog-dalia",
           "image": "images/zerog-dalia.webp",
           "price": "",
           "weight": "",
           "description": "",
           "ingredientsImage": "",
-          "shortName": "Dalia",
           "brand": "Zerog",
-          "tags": []
+          "tags": [],
+          "ingredients": ""
         }
       ]
     }

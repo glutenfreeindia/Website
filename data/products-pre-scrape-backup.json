@@ -1,0 +1,2624 @@
+{
+  "categories": [
+    {
+      "name": "Our Bakery",
+      "slug": "our-bakery",
+      "image": "images/Cupcakes.webp",
+      "products": [
+        {
+          "name": "Chocolate Chip Muffins",
+          "slug": "gluten-free-india-chocolate-chip-muffins-300g",
+          "image": "images/Cupcakes.webp",
+          "images": [
+            "images/Cupcakes.webp",
+            "images/gluten-free-india-chocolate-chip-muffins-300g-2.webp",
+            "images/gluten-free-india-chocolate-chip-muffins-300g-3.webp"
+          ],
+          "price": "₹350",
+          "weight": "6 Pieces",
+          "description": "Freshly baked, delightfully fluffy gluten-free muffins. Loaded with premium inclusions, these are the perfect guilt-free morning treat or afternoon snack.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
+        },
+        {
+          "name": "Jar Cake",
+          "slug": "gluten-free-india-jar-cake-250g",
+          "image": "images/gluten-free-india-jar-cake-250g.webp",
+          "images": [
+            "images/gluten-free-india-jar-cake-250g.webp",
+            "images/gluten-free-india-jar-cake-250g-2.webp",
+            "images/gluten-free-india-jar-cake-250g-3.webp"
+          ],
+          "price": "₹350",
+          "weight": "250g",
+          "description": "Indulge in layers of our rich, gluten-free cake perfectly portioned in a convenient, aesthetically pleasing jar. A delightful treat on the go!",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
+        },
+        {
+          "name": "Truffle Cake",
+          "slug": "truffle-cake",
+          "image": "images/truffle-cake.webp",
+          "images": [
+            "images/truffle-cake.webp",
+            "images/truffle-cake-2.webp"
+          ],
+          "price": "₹1200 per half kg",
+          "weight": "500g",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "description": "Work with our master bakers to create a completely customized, 100% gluten-free cake for your special occasion. Made with premium ingredients and unparalleled care. The price is ₹1200 per half kg, for bigger cakes a cheaper price can be offered.",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "ingredientsImage": ""
+        },
+        {
+          "name": "Fruit and Nuts Round Cake",
+          "slug": "gluten-free-india-fruit-and-nuts-round-cake-500g",
+          "image": "images/gluten-free-india-fruit-and-nuts-round-cake-500g.webp",
+          "images": [
+            "images/gluten-free-india-fruit-and-nuts-round-cake-500g.webp",
+            "images/gluten-free-india-fruit-and-nuts-round-cake-500g-2.webp"
+          ],
+          "price": "₹550, ₹850",
+          "weight": "500g, 800g",
+          "description": "A beautiful, celebration ready gluten free fruit and nuts round cake. Baked fresh with wholesome ingredients to ensure every bite is soft, moist, and unforgettable.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
+        },
+        {
+          "name": "Cream Cakes (Customizable)",
+          "slug": "gluten-free-india-custom-cakes-500g",
+          "image": "images/customCake.webp",
+          "price": "₹1200 per half kg",
+          "weight": "500g",
+          "description": "Work with our master bakers to create a completely customized, 100% gluten-free cake for your special occasion. Made with premium ingredients and unparalleled care. The price is ₹1200 per half kg, for bigger cakes a cheaper price can be offered.\n\nOur Popular Cream Cake Styles:\n- Black Forest\n- Pineapple Cake\n- Fruit Cake\n- Coconut Cake\n- Silk Cake\n- Lambeth Cake",
+          "ingredientsImage": "",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "images": [
+            "images/customCake.webp",
+            "images/gluten-free-india-custom-cakes-500g-2.webp",
+            "images/gluten-free-india-custom-cakes-500g-3.webp",
+            "images/gluten-free-india-custom-cakes-500g-4.webp",
+            "images/gluten-free-india-custom-cakes-500g-5.webp",
+            "images/gluten-free-india-custom-cakes-500g-6.webp",
+            "images/gluten-free-india-custom-cakes-500g-7.webp",
+            "images/gluten-free-india-custom-cakes-500g-8.webp"
+          ]
+        },
+        {
+          "name": "Fruit and Nuts Slice Cake",
+          "slug": "gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g",
+          "image": "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g.webp",
+          "images": [
+            "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g.webp",
+            "images/gluten-free-india-chocolate-fruit-and-nuts-slice-cake-500g-2.webp"
+          ],
+          "price": "₹350",
+          "weight": "300g",
+          "description": "A decadent, perfectly moist gluten-free slice cake bursting with rich flavors. Ideal for sharing with family or enjoying with a hot cup of coffee.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
+        },
+        {
+          "name": "Choco Dipped Muffins",
+          "slug": "gluten-free-india-choco-dipped-muffins-300g",
+          "image": "images/gluten-free-india-choco-dipped-muffins-300g.webp",
+          "images": [
+            "images/gluten-free-india-choco-dipped-muffins-300g.webp",
+            "images/gluten-free-india-choco-dipped-muffins-300g-2.webp",
+            "images/gluten-free-india-choco-dipped-muffins-300g-3.webp"
+          ],
+          "price": "₹490",
+          "weight": "6 Pieces",
+          "description": "Freshly baked, delightfully fluffy gluten-free muffins. Loaded with premium inclusions, these are the perfect guilt-free morning treat or afternoon snack.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
+        },
+        {
+          "name": "Fruit and Nut Muffins",
+          "slug": "gluten-free-india-fruit-and-nut-muffins-300g",
+          "image": "images/fanMuffins.webp",
+          "images": [
+            "images/fanMuffins.webp",
+            "images/gluten-free-india-fruit-and-nut-muffins-300g-2.webp",
+            "images/gluten-free-india-fruit-and-nut-muffins-300g-3.webp"
+          ],
+          "price": "₹350",
+          "weight": "6 Pieces",
+          "description": "Freshly baked, delightfully fluffy gluten-free muffins. Loaded with premium inclusions, these are the perfect guilt-free morning treat or afternoon snack.",
+          "ingredientsImage": "",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "brand": "Gluten Free India",
+          "tags": []
+        },
+        {
+          "name": "Pineapple Pastry",
+          "slug": "gluten-free-india-pineapple-pastry-250g",
+          "image": "images/pineapplepastry.webp",
+          "price": "₹350",
+          "weight": "2 Pieces",
+          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
+          "ingredientsImage": "",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "images": [
+            "images/pineapplepastry.webp"
+          ]
+        },
+        {
+          "name": "Black Forest Pastry",
+          "slug": "gluten-free-india-black-forest-pastry-250g",
+          "image": "images/blackForestPastry.webp",
+          "price": "₹350",
+          "weight": "2 Pieces",
+          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
+          "ingredientsImage": "",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "images": [
+            "images/blackForestPastry.webp"
+          ]
+        },
+        {
+          "name": "Truffle Pastry",
+          "slug": "gluten-free-india-truffle-pastry-250g",
+          "image": "images/trufflePastry.webp",
+          "price": "₹350",
+          "weight": "2 Pieces",
+          "description": "A classic, elegant pastry made entirely gluten-free. Layers of soft sponge and creamy frosting come together to create a true bakery masterpiece.",
+          "ingredientsImage": "",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "images": [
+            "images/trufflePastry.webp"
+          ]
+        },
+        {
+          "name": "Chocolate Round Cake",
+          "slug": "chocolate-round-cake",
+          "image": "images/chocolate-round-cake.webp",
+          "images": [
+            "images/chocolate-round-cake.webp",
+            "images/chocolate-round-cake-2.webp"
+          ],
+          "price": "₹550, ₹850",
+          "weight": "₹550, ₹850",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "description": "A beautiful, celebration ready gluten free chocolate round cake. Baked fresh with wholesome ingredients to ensure every bite is soft, moist, and unforgettable.",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "ingredientsImage": ""
+        },
+        {
+          "name": "Chocolate Slice Cake",
+          "slug": "chocolate-slice-cake",
+          "image": "images/chocolate-slice-cake.webp",
+          "images": [
+            "images/chocolate-slice-cake.webp",
+            "images/chocolate-slice-cake-2.webp"
+          ],
+          "price": "₹350",
+          "weight": "300g",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "description": "A decadent, perfectly moist gluten-free slice cake bursting with rich flavors. Ideal for sharing with family or enjoying with a hot cup of coffee.",
+          "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
+          "ingredientsImage": ""
+        }
+      ]
+    },
+    {
+      "name": "Flours",
+      "slug": "flours",
+      "image": "images/gluten-free-multigrain-flour-5kg.webp",
+      "products": [
+        {
+          "name": "Multigrain Flour",
+          "slug": "wheafree-gluten-free-multigrain-flour-5kg",
+          "image": "images/gluten-free-multigrain-flour-5kg.webp",
+          "price": "₹970",
+          "weight": "1kg",
+          "description": "Our gluten free multigrain flour is a wholesome blend of ingredients making it not only tasty but also healthy. Our flour can help you increase your energy levels, metabolism and improve immunity especially if you are celiac.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-multigrain-flour-5kg.webp"
+          ],
+          "ingredients": "White."
+        },
+        {
+          "name": "Besan",
+          "slug": "wheafree-gluten-free-besan-1kg",
+          "image": "images/gluten-free-besan-1kg.webp",
+          "price": "₹150",
+          "weight": "1kg",
+          "description": "GLUTEN FREE: Wheafree Besan is made from 100 percent chana dal and is certified gluten free. At Wheafree, after machine sieving/ segregating and manual scrutiny, chana dal is grinded in a 100% dedicated gluten free environment and is lab tested for gluten results to be less than 20 ppm.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-besan-1kg.webp"
+          ],
+          "ingredients": "Bengal Split Grams (Chana Dal) GLUTEN FREE: Wheafree Besan is made from 100 percent chana dal and is certified gluten free."
+        },
+        {
+          "name": "Missi Roti Flour",
+          "slug": "wheafree-gluten-free-missi-roti-flour-1kg",
+          "image": "images/gluten-free-missi-roti-flour-1kg.webp",
+          "price": "₹580",
+          "weight": "1kg",
+          "description": "GLUTEN FREE INGREDIENTS - Wheafree Missi Roti Flour is a pure and wholesome blend of gluten free ingredients. This makes our Missi Roti Flour suitable especially for those who are Celiac and gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-missi-roti-flour-1kg.webp"
+          ],
+          "ingredients": "Wheafree Missi Roti Flour is a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Corn Flour",
+          "slug": "wheafree-gluten-free-corn-flour-200g",
+          "image": "images/gluten-free-corn-flour-200g.webp",
+          "price": "₹360",
+          "weight": "200g",
+          "description": "100% NATURAL AND GLUTEN FREE: Wheafree Corn Flour certified gluten free. This makes our Corn Flour suitable especially for those who are Celiac and gluten intolerant as there is no risk of cross contamination.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-corn-flour-200g.webp"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Jowar Atta",
+          "slug": "wheafree-gluten-free-jowar-atta-1kg",
+          "image": "images/gluten-free-jowar-atta-1kg.webp",
+          "price": "₹120",
+          "weight": "1kg",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Jowar Atta is made of pure and wholesome gluten free ingredient. This makes it suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. NUTRIENT RICH: Sorghum is a high-nutrient cereal grain.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-jowar-atta-1kg.webp"
+          ],
+          "ingredients": "Wheafree Gluten Free Jowar Atta is made of pure and wholesome gluten free ingredient."
+        },
+        {
+          "name": "Maize Flour (makki Atta)",
+          "slug": "wheafree-gluten-free-maize-flour-makki-atta-1kg",
+          "image": "images/gluten-free-maize-flour-makki-atta-1kg.webp",
+          "price": "₹120",
+          "weight": "1kg",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-maize-flour-makki-atta-1kg.webp"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Kuttu Atta (buckwheat Flour)",
+          "slug": "wheafree-gluten-free-kuttu-atta-buckwheat-flour-500g",
+          "image": "images/gluten-free-kuttu-atta-buckwheat-flour-500g.webp",
+          "price": "₹300",
+          "weight": "500g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. SUITABLE FOR DIABETICS: Kuttu atta is known to maintain the lipid balance in your body due to the presence of D-chiro ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-kuttu-atta-buckwheat-flour-500g.webp"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Singhara Atta",
+          "slug": "wheafree-gluten-free-singhara-atta-water-chestnut-flour-500g",
+          "image": "images/gluten-free-singhara-atta-water-chestnut-flour-500g.webp",
+          "price": "₹540",
+          "weight": "500g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-singhara-atta-water-chestnut-flour-500g.webp"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Healthy Aata",
+          "slug": "sai-healthy-aata",
+          "image": "images/sai-healthy-aata.webp",
+          "price": "₹650",
+          "weight": "5kg",
+          "description": "Buy Healthy Atta (Gluten Free Flour) 5 Kg online. Fuel your family's health with this bulk pack of Healthy Atta from Sai Food Products (India), a Gluten Free and Wheat Free food products manufacturer based in Ludhiana, Punjab.",
+          "ingredientsImage": "",
+          "brand": "Sai",
+          "tags": [],
+          "images": [
+            "images/sai-healthy-aata.webp"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Multigrain Aata",
+          "slug": "sai-multigrain-aata",
+          "image": "images/sai-multigrain-aata.webp",
+          "price": "₹736",
+          "weight": "5kg",
+          "description": "Buy Multigrain Atta (Gluten Free Flour) 5 Kg online for nutritious and fiber-rich meals, try this Multigrain Atta packed by Sai Food Products (India), a prominent Gluten Free food products manufacturer in Ludhiana, Punjab.",
+          "ingredientsImage": "",
+          "brand": "Sai",
+          "tags": [],
+          "images": [
+            "images/sai-multigrain-aata.webp"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Atta Mix",
+          "slug": "magical-grain",
+          "image": "images/magical-grain.webp",
+          "price": "",
+          "weight": "6g",
+          "description": "Product description Made from pure ingredients: Jowar atta is prepared and packed hygienically .No colour, chemical or preservative .It is Gluten free flour and better than wheat atta if you wish to maintain your weight. Free from soyabean , peanuts and dairy products. Shelf life : 6 months.",
+          "ingredientsImage": "",
+          "brand": "Magical",
+          "tags": [],
+          "images": [
+            "images/magical-grain.webp"
+          ],
+          "ingredients": "Jowar atta is prepared and packed hygienically."
+        },
+        {
+          "name": "Multigrain Atta",
+          "slug": "navahar",
+          "image": "images/navahar.webp",
+          "price": "₹399",
+          "weight": "1kg",
+          "description": "NAVHAR Multigrain Wheat Free Atta is a premium, gluten-free flour crafted to deliver superior nutrition and taste in every meal. Made from a balanced blend of wholesome millets, rice, and soybeans, this atta is specially designed for those seeking a healthier alternative to regular wheat flour.",
+          "ingredientsImage": "",
+          "brand": "Navahar",
+          "tags": [],
+          "images": [
+            "images/navahar.webp"
+          ],
+          "ingredients": "White Corn, White Sorghum, Kodo Millet White, Little Millet, Barnyard Millet, Rice, Foxtail Millet, Makhana, Soyabean, Chana Dal, Guargum, Browntop Millet Benefits of Multigrain Atta Heart Health: The blend contains components like chana dal and soyabean, which may contribute to heart health by reducing cholesterol levels."
+        },
+        {
+          "name": "White Flour",
+          "slug": "anmolpreet",
+          "image": "images/anmolpreet.webp",
+          "price": "₹130",
+          "weight": "0g",
+          "description": "Anmolpreet Food Products, 2228/7A, Chander Nagar, ST. No.2, Bajwa Colony, Opp Civil City, Ludhiana (Punjab) Item Type Name White Flour | Gluten Free | Wheat Free Country of Origin India Best Sellers Rank #22,104 in Grocery & Gourmet Foods (See Top 100 in Grocery & Gourmet Foods) #216 in Wheat Flours ASIN B0GDV3PGXF Customer Reviews 3.0 3.0 out of 5 stars(2) 3.0 out of 5 stars Item Weight 2 ...",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": [],
+          "images": [
+            "images/anmolpreet.webp"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Chapati Atta",
+          "slug": "fidalgo",
+          "image": "images/fidalgo.webp",
+          "price": "",
+          "weight": "1kg",
+          "description": "Fidalgo's Gluten Free Premium Chappati Atta (1KG) : Amazon.in: Grocery & Gourmet Foods Legal Disclaimer: Actual product packaging and materials may contain more and different information than what is shown on our app or website. We recommend that you do not rely solely on the information presented here and that you always read labels, warnings, and directions before using or consuming a product.",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": [],
+          "images": [
+            "images/fidalgo.webp"
+          ],
+          "ingredients": "Rice, Sorghum, Pearl Millet, Assorted pulses, Maize, Tapioca Available on Amazon : https://amzn."
+        },
+        {
+          "name": "Lite Flour",
+          "slug": "zerog-lite",
+          "image": "images/zerog-lite.webp",
+          "price": "",
+          "weight": "1.25kg",
+          "description": "About this item 100% Gluten-Free Facility: Milled, processed, and packed in a dedicated gluten-free environment, ensuring purity and safety for those with gluten sensitivities. Versatile All-Purpose Flour: for various culinary and baking applications, making it an excellent substitute to traditional wheat flour.",
+          "ingredientsImage": "",
+          "brand": "Zerog",
+          "tags": [],
+          "images": [
+            "images/zerog-lite.webp"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Ragi Flour",
+          "slug": "bewell-ragi-flour",
+          "image": "images/bewell-ragi-flour.webp",
+          "price": "₹1000",
+          "weight": "2kg",
+          "description": "This gluten-free flour is perfect for those with dietary restrictions and adds a wholesome touch to your daily diet. Enjoy the natural goodness of bewell Ragi Atta in your cooking and baking!",
+          "ingredientsImage": "",
+          "brand": "Bewell",
+          "tags": [],
+          "images": [
+            "images/bewell-ragi-flour.webp"
+          ],
+          "ingredients": "2 tablespoons Aachi Ragi Flour 1 cup water Optional: ½ cup milk and sweetener (jaggery, honey, or sugar) Instructions: Mix the flour with water to make a smooth paste."
+        },
+        {
+          "name": "Rice Flour",
+          "slug": "bewell-rice-flour",
+          "image": "images/bewell-rice-flour.webp",
+          "price": "₹1000",
+          "weight": "500g",
+          "description": "BeWell Gluten-Free Rice Flour offers superior taste and quality. Each pack contains 500g of natural white rice flour. Versatile ingredient suitable for various cooking applications. Perfect for traditional Indian recipes and global favorites. Gluten-free option for those with dietary restrictions.",
+          "ingredientsImage": "",
+          "brand": "Bewell",
+          "tags": [],
+          "images": [
+            "images/bewell-rice-flour.webp"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Bajra Flour",
+          "slug": "bewell-bajra-flour",
+          "image": "images/bewell-bajra-flour.webp",
+          "price": "₹1000",
+          "weight": "400g",
+          "description": "Bajra Flour is processed from naturally grown traditional bajra siridhanya. It is 100% Gluten free. Available Size 400GM Add to cart Buy Now Order On Whatsapp 100% Original Product Share: Description Additional info Return & Shipping Reviews (0)",
+          "ingredientsImage": "",
+          "brand": "Bewell",
+          "tags": [],
+          "images": [
+            "images/bewell-bajra-flour.webp"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Maida Replacer",
+          "slug": "zerog-maida-replacer",
+          "image": "images/zerog-maida-replacer.webp",
+          "price": "₹121",
+          "weight": "500g",
+          "description": "Premium Quality Ingredients: Our ZERO-G Lite Maida is crafted from the finest rice flour, top-grade sorghum (Jowar), and maize starch, ensuring a premium and gluten-free baking experience.",
+          "ingredientsImage": "",
+          "brand": "Zerog",
+          "tags": [],
+          "images": [
+            "images/zerog-maida-replacer.webp"
+          ],
+          "ingredients": "Our ZERO-G Lite Maida is crafted from the finest rice flour, top-grade sorghum (Jowar), and maize starch, ensuring a premium and gluten-free baking experience."
+        }
+      ]
+    },
+    {
+      "name": "Biscuits",
+      "slug": "Biscuits",
+      "image": "images/gluten-free-choco-d-lite-biscuits-100g.webp",
+      "products": [
+        {
+          "name": "Elaichi Cookies",
+          "slug": "wheafree-gluten-free-elaichi-cookies",
+          "image": "images/gluten-free-elaichi-cookies.webp",
+          "price": "₹390",
+          "weight": "400g",
+          "description": "Complete Dietary Solution: These gluten-free, lactose-free biscuits are made without palm oil and are non-GMO, making them a perfect snack for those with celiac disease, gluten intolerance, vegans, and health-conscious individuals. Perfect Tea Companion: These tea biscuits enhance the flavor of your favorite elaichi te",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-elaichi-cookies.webp"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Jeera Cookies",
+          "slug": "wheafree-gluten-free-jeera-cookies",
+          "image": "images/gluten-free-jeera-cookies.webp",
+          "price": "₹100",
+          "weight": "200g",
+          "description": "The expiry date is printed on the back for easy reference, making them a great addition to your pantry or as part of a biscuits combo. Nutritious & Delicious Snack: Wheafree Jeera Sweet Namkeen Biscuits are your ideal gluten-free and lactose-free treat, made from a wholesome blend of ingredients like sorghum, brown rice, and Bengal split gram.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-jeera-cookies.webp"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Chocochip Cookies",
+          "slug": "wheafree-gluten-free-chocochip-cookies",
+          "image": "images/gluten-free-chocochip-cookies.webp",
+          "price": "₹420",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free chocochip cookies are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-chocochip-cookies.webp"
+          ],
+          "ingredients": "Wheafree Gluten Free chocochip cookies are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Choco D’lite Biscuits",
+          "slug": "wheafree-gluten-free-choco-dlite-biscuits-100g",
+          "image": "images/gluten-free-choco-d-lite-biscuits-100g.webp",
+          "price": "₹390",
+          "weight": "100g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Choco D'Lite Biscuits go perfectly with hot tea or coffee or milk. CRISPY & CRUNCHY: These biscuits are ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-choco-d-lite-biscuits-100g.webp"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Jam Biscuits",
+          "slug": "wheafree-gluten-free-jam-biscuits",
+          "image": "images/gluten-free-jam-biscuits.webp",
+          "price": "₹420",
+          "weight": "200g",
+          "description": "Crafted with Gluten-Free Ingredients: Indulge in the delightful taste of our mixed fruit jam, perfectly blended with real fruit pulp from apples, pineapples, bananas, raspberries, and strawberries. These biscuits are designed to be safe and enjoyable for anyone with celiac disease/gluten sensitivity or IBS (Irritable Bowel Syndrome).",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Indulge in the delightful taste of our mixed fruit jam, perfectly blended with real fruit pulp from apples, pineapples, bananas, raspberries, and strawberries."
+        },
+        {
+          "name": "Coconut Cookies",
+          "slug": "wheafree-gluten-free-coconut-cookies-200g",
+          "image": "images/gluten-free-coconut-cookies-200g.webp",
+          "price": "₹100",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. CRISPY & CRUNCHY: These cookies are crispy and crunchy, they have the perfect texture and taste of coconut. YOUR PERFECT ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Double Chocochip Cookies",
+          "slug": "wheafree-gluten-free-double-chocochip-cookies-200g",
+          "image": "images/gluten-free-double-chocochip-cookies-200g.webp",
+          "price": "₹360",
+          "weight": "200g",
+          "description": "GLUTEN FREE: Wheafree Double Chocochip Cookies are a pure and wholesome blend of gluten free ingredients. This makes Wheafree Double Chocochip Cookies suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free chocochip cookies are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Pista Coconut Cookies",
+          "slug": "wheafree-gluten-free-pista-coconut-cookies-200g",
+          "image": "images/gluten-free-pista-coconut-cookies-200g.webp",
+          "price": "₹290",
+          "weight": "200g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredient. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Pista Coconut Cookies go perfectly with hot tea or coffee or milk. CRISPY & CRUNCHY: These cookies are ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredient."
+        },
+        {
+          "name": "Ajwain Cookies",
+          "slug": "wheafree-gluten-free-ajwain-cookies-200g",
+          "image": "images/gluten-free-ajwain-cookies-200g.webp",
+          "price": "₹420",
+          "weight": "200g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Ajwain Cookies go perfectly with hot tea or coffee or milk. NO MAIDA & LACTOSE: These multigrain cookies ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Khatai Cookies",
+          "slug": "wheafree-gluten-free-khatai-cookies",
+          "image": "images/gluten-free-khatai-cookies.webp",
+          "price": "₹520",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Khatai Cookies go perfectly with hot tea or coffee or milk. PERFECT GIFT: Perfect as a ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Kaju Butter Cookies",
+          "slug": "wheafree-gluten-free-kaju-butter-cookies-200g",
+          "image": "images/gluten-free-kaju-butter-cookies-200g.webp",
+          "price": "₹320",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. MADE WITH REAL CASHEWS: The cashews provide a rich, nutty flavor and a satisfying crunch to the cookies. RICH BUTTEY FLAVOR ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Choco Cookies",
+          "slug": "wheafree-gluten-free-choco-cookies",
+          "image": "images/gluten-free-choco-cookies.webp",
+          "price": "₹120",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Choco Cookies taste great solo, and pair up well with Coffee, Tea, and a Glass of Milk etc ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Butter Masala Biscuits",
+          "slug": "wheafree-gluten-free-butter-masala-biscuits-120g",
+          "image": "images/gluten-free-butter-masala-biscuits-120g.webp",
+          "price": "₹60",
+          "weight": "20g",
+          "description": "GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Butter Masala Biscuits go perfectly with hot tea or coffee or milk. CRISPY & CRUNCHY: These biscuits are crispy ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Coco Vanilla Biscuits",
+          "slug": "wheafree-gluten-free-coco-vanilla-biscuits-200g",
+          "image": "images/gluten-free-coco-vanilla-biscuits-200g.webp",
+          "price": "₹405",
+          "weight": "200g",
+          "description": "GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. Storage Instructions: Store in cool, dry and hygienic place to protect from insects, pest and strong odours. Shelf Life: 6 Months Wheafree Cookies ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Almond Cookies",
+          "slug": "wheafree-gluten-free-almond-cookies-200g",
+          "image": "images/gluten-free-almond-cookies-200g.webp",
+          "price": "₹420",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. ALL TIME FAVOURITES: Wheafree Cookies are an al",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Butter Namkeen Cookies",
+          "slug": "wheafree-gluten-free-butter-namkeen-cookies-200g",
+          "image": "images/gluten-free-butter-namkeen-cookies-200g.webp",
+          "price": "₹420",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Butter Namkeen Cookies go perfectly with hot tea or coffee or milk. CRISPY & CRUNCHY ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Hi Fibre Digestive Cookies",
+          "slug": "wheafree-gluten-free-hi-fibre-digestive-cookies-200g",
+          "image": "images/gluten-free-hi-fibre-digestive-cookies-200g.webp",
+          "price": "",
+          "weight": "200g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. YOUR PERFECT TEA PARTNER: Wheafree Hi-Fibre Cookies go perfectly with hot tea or coffee or milk. CRISPY & CRUNCHY: These cookies are crispy ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Strawberry Cream Biscuits",
+          "slug": "wheafree-gluten-free-strawberry-cream-biscuits-200g",
+          "image": "images/gluten-free-strawberry-cream-biscuits-200g.webp",
+          "price": "₹420",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. Strawberry Cream Biscuits taste great solo, and pair up well with Coffee, Tea, and a Glass of Milk etc. Storage ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Chocochip Cookies",
+          "slug": "fidalgo-chocochip",
+          "image": "images/fidalgo-chocochip.webp",
+          "price": "₹120",
+          "weight": "200g",
+          "description": "Fidalgo's Gluten Free Multigrain Dark Chocolate Chip Cookies - 200 Gm : Amazon.in: Grocery & Gourmet Foods Customers find these gluten-free cookies tasty with just the right amount of sweetness and appreciate their quality, with one noting they're better than imported alternatives. Customers consider them a good gluten-free option and a healthier snack choice, though opinions about texture are ...",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": []
+        },
+        {
+          "name": "Ajwain Cookies",
+          "slug": "fidalgo-ajwain",
+          "image": "images/fidalgo-ajwain.webp",
+          "price": "₹102.50",
+          "weight": "200g",
+          "description": "Product description Delicious, sweet and salty Ajwain cookies for every mood. Manufactured in completely gluten free environment. Our major concern is that celiac/wheat allergy patients get a safe, clean, healthy and of course, tasty product.",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": []
+        },
+        {
+          "name": "Besan Khatai Cookies",
+          "slug": "fidalgo-besan-khatai",
+          "image": "images/fidalgo-besan-khatai.webp",
+          "price": "₹130.00",
+          "weight": "200g",
+          "description": "About the Product Gluten-Free Goodness: Fidalgo's Multigrain Besan Khatai is carefully crafted to be entirely gluten-free, making it an ideal choice for individuals with gluten sensitivities or those following a gluten-free diet. Wholesome Ingredients: We believe that healthy food doesn't have to sacrifice taste. Our Khatai is made with a blend of premium-quality multigrain flours and ...",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": [],
+          "ingredients": "We believe that healthy food doesn't have to sacrifice taste."
+        },
+        {
+          "name": "Jeera Cookies",
+          "slug": "fidalgo-jeera",
+          "image": "images/fidalgo-jeera.webp",
+          "price": "₹120",
+          "weight": "200g",
+          "description": "Fidalgo Gluten Free Multigrain Jeera Cookies, 200g Serve your guests and celebrate your festivals and special occasions with this tasty and delicious gluten free snacks from the house of Fidalgo gluten free products.",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": []
+        },
+        {
+          "name": "Elaichi Cookies",
+          "slug": "fidalgo-elaichi",
+          "image": "images/fidalgo-elaichi.webp",
+          "price": "₹240",
+          "weight": "200g",
+          "description": "Made in completely gluten free atmosphere. Tasty Elaichi cookies: This is our most loved product, by both children and their parents.Serve your guests and celebrate your festivals and special occasions with this tasty and delicious gluten free snacks",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": []
+        },
+        {
+          "name": "Butter Cookies",
+          "slug": "fidalgo-butter",
+          "image": "images/fidalgo-butter.webp",
+          "price": "₹120.00",
+          "weight": "200g",
+          "description": "Fidalgo Butter Cookies - 200gms Enjoy the melt-in-your-mouth goodness of Fidalgo Butter Cookies. In a convenient 200gms pack, these classic cookies are crafted with care, delivering a rich and buttery flavor. Elevate your tea or coffee time with the delightful simplicity of Fidalgo Butter Cookies.",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": []
+        },
+        {
+          "name": "Desi Ghee Aata Cookies",
+          "slug": "fidalgo-desi-ghee-aata",
+          "image": "images/fidalgo-desi-ghee-aata.webp",
+          "price": "₹140.00",
+          "weight": "200g",
+          "description": "About this item Gluten-Free: Made in completely gluten free atmosphere. Tasty Desi Ghee Atta cookies: Made with pure desi ghee, these are the perfect taste of desi cookies. The nostalgia hits hard with these The perfect snack for your tea. Light and Fresh Desi Ghee Atta Cookies: No one can have just one.",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": []
+        },
+        {
+          "name": "Coconut Cookies",
+          "slug": "fidalgo-coconut",
+          "image": "images/fidalgo-coconut.webp",
+          "price": "₹102.5",
+          "weight": "200g",
+          "description": "Fidalgo Gluten Free Multigrain Coconut Cookies 200 Gram : Amazon.in: Grocery & Gourmet Foods Gluten-Free: Made in completely gluten free atmosphere, without any risk of cross contamination. Multigrain: This is real multigrain (even for our non celiac patients). More than six different varieties of grain are used to make the flour (in the same facility) that is used in making these cookies ...",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "Ready To Eat",
+      "slug": "ready-to-eat",
+      "image": "https://www.wheafree.com/cdn/shop/files/01_2595dcb7-0d64-423a-8a70-9ae5bf985da8.webp?v=1764999319",
+      "products": [
+        {
+          "name": "Masala Parantha",
+          "slug": "wheafree-gluten-free-ready-to-eat-masala-parantha-4pc",
+          "image": "images/gluten-free-ready-to-eat-masala-parantha-4pc.webp",
+          "price": "4 Pieces",
+          "weight": "1kg",
+          "description": "Wheafree Masala Parantha are made from a wholesome blend of Bengal Grams, Rice Flour, Sorghum, Maize, Black and Green Split Grams, Lentils and seeds like Pomegranate, Fenugreek, Carom, Coriander, Aniseed, Cummins and Nigella. These ingredients help you in weight management and act as anti-inflammatory.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-masala-parantha-4pc.webp"
+          ],
+          "ingredients": ""
+        },
+        {
+          "name": "Masala Missi Roti",
+          "slug": "wheafree-gluten-free-ready-to-eat-masala-missi-roti-4pcs",
+          "image": "images/gluten-free-ready-to-eat-masala-missi-roti-4pcs.webp",
+          "price": "4 Pieces",
+          "weight": "1kg",
+          "description": "GLUTEN FREE INGREDIENTS - Wheafree Missi Roti Flour is a pure and wholesome blend of gluten free ingredients. This makes our Missi Roti Flour suitable especially for those who are Celiac and gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-masala-missi-roti-4pcs.webp"
+          ],
+          "ingredients": "Wheafree Missi Roti Flour is a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Chesse Stuffed Garlic Bread",
+          "slug": "wheafree-gluten-free-chesse-stuffed-garlic-bread-eggless-1pc",
+          "image": "images/gluten-free-chesse-stuffed-garlic-bread-eggless-1pc.webp",
+          "price": "1 Piece",
+          "weight": "",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-chesse-stuffed-garlic-bread-eggless-1pc.webp"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Farm House Pizza",
+          "slug": "wheafree-gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc",
+          "image": "images/gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc.webp",
+          "price": "₹260",
+          "weight": "200g",
+          "description": "Our Ready to Eat Pizza is a joy for your belly and soul! NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 2 DAYS ONLY. 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. Indulge in a ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-farm-house-pizza-eggless-1pc.webp"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Veggie Delight Pizza",
+          "slug": "wheafree-gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc",
+          "image": "images/gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc.webp",
+          "price": "₹260",
+          "weight": "1kg",
+          "description": "Our Ready to Eat Pizza is a joy for your belly and soul! NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 2 DAYS ONLY. 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intole",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-veggie-delight-pizza-eggless-1pc.webp"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Veggie Grilled Cheese Sandwich",
+          "slug": "veggie-grilled-cheese-sandwich",
+          "image": "images/veggie-grilled-cheese-sandwich.webp",
+          "price": "1 Piece",
+          "weight": "",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Gluten Free India",
+          "tags": [],
+          "images": [
+            "images/veggie-grilled-cheese-sandwich.webp"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Grilled Sandwich",
+          "slug": "wheafree-gluten-free-ready-to-eat-grilled-sandwich-1pc",
+          "image": "images/gluten-free-ready-to-eat-grilled-sandwich-1pc.webp",
+          "price": "₹125",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-grilled-sandwich-1pc.webp"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Pizza",
+          "slug": "wheafree-gluten-free-ready-to-eat-pizza-eggless-1pc",
+          "image": "images/gluten-free-ready-to-eat-pizza-eggless-1pc.webp",
+          "price": "₹260",
+          "weight": "10.9oz",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-pizza-eggless-1pc.webp"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Aloo Samosa",
+          "slug": "wheafree-gluten-free-ready-to-eat-aloo-samosa-4pcs",
+          "image": "images/gluten-free-ready-to-eat-aloo-samosa-4pcs.webp",
+          "price": "₹221",
+          "weight": "500g",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 2 DAYS . 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-aloo-samosa-4pcs.webp"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Chapati",
+          "slug": "wheafree-gluten-free-ready-to-eat-chapati-4pcs",
+          "image": "images/gluten-free-ready-to-eat-chapati-4pcs.webp",
+          "price": "₹800",
+          "weight": "",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-ready-to-eat-chapati-4pcs.webp"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        }
+      ]
+    },
+    {
+      "name": "Sweet Dishes",
+      "slug": "sweets-dishes",
+      "image": "images/jalebi.webp",
+      "products": [
+        {
+          "name": "Jalebi",
+          "slug": "wheafree-gluten-free-jalebi-250g",
+          "image": "images/gluten-free-jalebi-250g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Gulab Jamun",
+          "slug": "wheafree-gluten-free-gulab-jamun-300g",
+          "image": "images/gluten-free-gulab-jamun-300g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Shakarpaara",
+          "slug": "wheafree-gluten-free-shakarpaara-250g",
+          "image": "images/gluten-free-shakarpaara-250g.webp",
+          "price": "₹99900",
+          "weight": "250g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are a pure and wholesome blend of gluten-free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten-free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests, and strong odors SHELF LIFE: 6 Months from the date ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are a pure and wholesome blend of gluten-free ingredients."
+        },
+        {
+          "name": "Kaju Barfi",
+          "slug": "wheafree-gluten-free-kaju-barfi-400g",
+          "image": "images/gluten-free-kaju-barfi-400g.webp",
+          "price": "",
+          "weight": "400g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Besan Ladoo",
+          "slug": "wheafree-gluten-free-besan-ladoo-250g",
+          "image": "images/gluten-free-besan-ladoo-250g.webp",
+          "price": "₹160",
+          "weight": "12.55g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. If ordered online ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Gajak",
+          "slug": "wheafree-gluten-free-gajak-250g",
+          "image": "images/gluten-free-gajak-250g.webp",
+          "price": "₹140",
+          "weight": "250g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours SHELF LIFE: 3 Months ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Gujia",
+          "slug": "wheafree-gluten-free-gujia-4pcs",
+          "image": "images/gluten-free-gujia-4pcs.webp",
+          "price": "₹99900",
+          "weight": "1kg",
+          "description": "NOTE: THIS PRODUCT HAS SHORT SHELF LIFE OF 7 DAYS ONLY. 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. Health or Taste? Now no need to compromise Improved Energy levels ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Desi Ghee Pinni",
+          "slug": "wheafree-gluten-free-desi-ghee-pinni-200g",
+          "image": "images/gluten-free-desi-ghee-pinni-200g.webp",
+          "price": "₹220",
+          "weight": "200g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Ghevar",
+          "slug": "wheafree-gluten-free-ghevar-200g",
+          "image": "images/gluten-free-ghevar-200g.webp",
+          "price": "₹221",
+          "weight": "300g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Desi Ghee Kesar Ladoo",
+          "slug": "wheafree-gluten-free-desi-ghee-kesar-ladoo-300g",
+          "image": "images/gluten-free-desi-ghee-kesar-ladoo-300g.webp",
+          "price": "₹170",
+          "weight": "1kg",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        }
+      ]
+    },
+    {
+      "name": "Breads",
+      "slug": "breads",
+      "image": "images/gluten-free-sandwich-bread-eggless-500g.webp",
+      "products": [
+        {
+          "name": "Bread",
+          "slug": "wheafree-gluten-free-bread-eggless-500g",
+          "image": "images/gluten-free-bread-eggless-500g.webp",
+          "price": "₹330",
+          "weight": "250g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Bread Mix is a pure and wholesome blend of gluten free ingredients. This makes our Bread Mix suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-bread-eggless-500g.webp"
+          ],
+          "ingredients": "Wheafree Bread Mix is a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Sandwich Bread",
+          "slug": "wheafree-gluten-free-sandwich-bread-eggless-500g",
+          "image": "images/gluten-free-sandwich-bread-eggless-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Bread",
+          "slug": "wheafree-gluten-free-bread-500g",
+          "image": "images/gluten-free-bread-500g.webp",
+          "price": "₹450",
+          "weight": "250g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Bread Mix is a pure and wholesome blend of gluten free ingredients. This makes our Bread Mix suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Egg"
+          ],
+          "images": [
+            "images/gluten-free-bread-500g.webp"
+          ],
+          "ingredients": "Wheafree Bread Mix is a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Pav",
+          "slug": "wheafree-gluten-free-pav-eggless-6pc",
+          "image": "images/gluten-free-pav-eggless-6pc.webp",
+          "price": "₹800",
+          "weight": "500g",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Pizza Base",
+          "slug": "wheafree-gluten-free-pizza-base-eggless-2pcs",
+          "image": "images/gluten-free-pizza-base-eggless-2pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Garlic Loaf",
+          "slug": "wheafree-gluten-free-garlic-loaf-eggless-350g",
+          "image": "images/gluten-free-garlic-loaf-eggless-350g.webp",
+          "price": "",
+          "weight": "350g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Sandwich Bread",
+          "slug": "wheafree-gluten-free-sandwich-bread-500g",
+          "image": "images/gluten-free-sandwich-bread-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free",
+            "Egg"
+          ],
+          "images": [
+            "images/gluten-free-sandwich-bread-500g.webp"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Kulcha",
+          "slug": "wheafree-gluten-free-kulcha-2pc",
+          "image": "images/gluten-free-kulcha-2pc.webp",
+          "price": "",
+          "weight": "1kg",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Burgers",
+          "slug": "wheafree-gluten-free-burgers-eggless-4-pcs",
+          "image": "images/gluten-free-burgers-eggless-4-pcs.webp",
+          "price": "₹221",
+          "weight": "200g",
+          "description": "Wheafree - India's Most Trusted Gluten Free Brand with the Widest Range of Gluten Free Products. Now delivering pan India and shipping overseas.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Namakpara is a pure and wholesome blend of gluten-free ingredients."
+        },
+        {
+          "name": "Sweet Bun",
+          "slug": "wheafree-gluten-free-sweet-bun-4-pcs",
+          "image": "images/gluten-free-sweet-bun-4-pcs.webp",
+          "price": "",
+          "weight": "320g",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Pav",
+          "slug": "wheafree-gluten-free-pav-6pcs",
+          "image": "images/gluten-free-pav-6pcs.webp",
+          "price": "",
+          "weight": "5kg",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Pizza Base",
+          "slug": "wheafree-gluten-free-pizza-base-2pcs",
+          "image": "images/gluten-free-pizza-base-2pcs.webp",
+          "price": "",
+          "weight": "",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Kulcha",
+          "slug": "wheafree-gluten-free-kulcha-eggless-2pc",
+          "image": "images/gluten-free-kulcha-eggless-2pc.webp",
+          "price": "₹99900",
+          "weight": "1kg",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Hotdog",
+          "slug": "wheafree-gluten-free-hotdog-4pc",
+          "image": "images/gluten-free-hotdog-4pc.webp",
+          "price": "₹221",
+          "weight": "300g",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Sweet Bun",
+          "slug": "wheafree-gluten-free-sweet-bun-eggless-4pcs",
+          "image": "images/gluten-free-sweet-bun-eggless-4pcs.webp",
+          "price": "",
+          "weight": "320g",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Donuts",
+          "slug": "wheafree-gluten-free-donuts-eggless-3pcs",
+          "image": "images/gluten-free-donuts-eggless-3pcs.webp",
+          "price": "₹221",
+          "weight": "300g",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Burgers",
+          "slug": "wheafree-gluten-free-burgers-4pcs",
+          "image": "images/gluten-free-burgers-4pcs.webp",
+          "price": "₹221",
+          "weight": "200g",
+          "description": "Wheafree Eggless Burger (4 Pcs - 200 Gms): Delight in the scrumptious goodness of Wheafree Eggless Burgers. This pack includes 4 delectable eggless burgers, each weighing 200 Gms, crafted with care to provide a savory and satisfying burger experience without eggs.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Hotdog",
+          "slug": "wheafree-gluten-free-hotdog-eggless-4pc",
+          "image": "images/gluten-free-hotdog-eggless-4pc.webp",
+          "price": "₹221",
+          "weight": "300g",
+          "description": "NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Bread",
+          "slug": "spring-bread",
+          "image": "images/spring-bread.webp",
+          "price": "",
+          "weight": "",
+          "description": "Discover Sprinng Foods' gluten free plain bread made with rice flour and tapioca starch for delicious, healthy sandwiches.",
+          "ingredientsImage": "",
+          "brand": "Spring",
+          "tags": []
+        },
+        {
+          "name": "Kulcha",
+          "slug": "spring-kulcha",
+          "image": "images/spring-kulcha.webp",
+          "price": "",
+          "weight": "140g",
+          "description": "Enjoy our gluten free kulcha, the perfect, delicious companion to chole or any curry. Light, soft, and flavorful!",
+          "ingredientsImage": "",
+          "brand": "Spring",
+          "tags": [],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Burger Bun",
+          "slug": "spring-burger-bun",
+          "image": "images/spring-burger-bun.webp",
+          "price": "",
+          "weight": "150g",
+          "description": "Sprinng Gluten Free Burger Buns,150 g Each (Pack of 2), Low GI, Unflavoured, Wheat Free, Freshly Baked Soft Texture, Pre Sliced for Easy Filling, Ideal for Burgers, Sliders and Sandwiches, Made in Celiac-Safe Facility.",
+          "ingredientsImage": "",
+          "brand": "Spring",
+          "tags": []
+        },
+        {
+          "name": "Pav",
+          "slug": "spring-pav",
+          "image": "images/spring-pav.webp",
+          "price": "",
+          "weight": "200g",
+          "description": "Discover our wholesome gluten free pav made from rice flour and tapioca starch. Buy fresh breads online at Sprinng Foods.",
+          "ingredientsImage": "",
+          "brand": "Spring",
+          "tags": [],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Pizza Base",
+          "slug": "spring-pizza-base",
+          "image": "images/spring-pizza-base.webp",
+          "price": "",
+          "weight": "10.6oz",
+          "description": "Get premium pizza bases including organic and grain-free choices. Perfect for dietary preferences and authentic pizza cravings.",
+          "ingredientsImage": "",
+          "brand": "Spring",
+          "tags": [],
+          "ingredients": "Made with high-quality gluten-free ingredients, these pizza crusts provide a tasty, wholesome base for all your pizza creations."
+        },
+        {
+          "name": "Bread",
+          "slug": "fidalgo-bread",
+          "image": "images/fidalgo-bread.webp",
+          "price": "",
+          "weight": "1kg",
+          "description": "Fidalgo Gluten-Free BreadSavor the taste of freshly baked, wholesome goodness with Fidalgo Gluten-Free Bread. Perfectly crafted for those with gluten sensitivities or anyone following a gluten-free lifestyle, this bread offers the ideal balance of softness and texture, making it a delicious choice for sandwiches, toast, or a side to any meal. Made with high-quality, gluten-free ingredients ...",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": []
+        },
+        {
+          "name": "Burger Bun",
+          "slug": "fidalgo-burger-bun",
+          "image": "images/fidalgo-burger-bun.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "This description highlights the key attributes and culinary appeal of Gluten-Free Fidalgo pav, making it an enticing choice for those seeking a gluten-free option rooted in Portuguese baking heritage.",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": []
+        },
+        {
+          "name": "Pizza Base",
+          "slug": "fidalgo-pizza-base",
+          "image": "images/fidalgo-pizza-base.webp",
+          "price": "₹130",
+          "weight": "200g",
+          "description": "Crafted with high-quality, gluten-free ingredients, it ensures you can enjoy a delicious pizza without compromising on taste or texture. Ready to bake, Fidalgo Gluten-Free Pizza Base is ideal for quick and easy meals.",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": [],
+          "ingredients": "Made with the goodness of brown rice and sorghum for added health benefits."
+        },
+        {
+          "name": "Kulcha",
+          "slug": "fidalgo-kulcha",
+          "image": "images/fidalgo-kulcha.webp",
+          "price": "",
+          "weight": "160g",
+          "description": "NOGLU by Fidalgo Gluten-Free Kulcha offers a delicious and soft texture, made from the finest gluten-free ingredients. Perfect for those with gluten sensitivities or anyone seeking a healthier alternative without compromising on flavor. This 160g pack contains kulchas that are easy to heat and serve, making them a convenient addition to your meals.",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": []
+        },
+        {
+          "name": "Pav",
+          "slug": "fidalgo-pav",
+          "image": "images/fidalgo-pav.webp",
+          "price": "",
+          "weight": "200g",
+          "description": "Fidalgo Gluten-Free PavEnjoy the soft, fluffy goodness of Fidalgo Gluten-Free Pav, a perfect treat for anyone following a gluten-free lifestyle. Made with high-quality, gluten-free ingredients, this pav is soft on the inside and slightly crisp on the outside, offering the ideal texture for a satisfying snack or meal. Perfect for pairing with curries, stews, or your favorite spreads, Fidalgo ...",
+          "ingredientsImage": "",
+          "brand": "Fidalgo",
+          "tags": []
+        },
+        {
+          "name": "Bread",
+          "slug": "pure-foods-bread",
+          "image": "images/pure-foods-bread.webp",
+          "price": "",
+          "weight": "250g",
+          "description": "Shop healthy delicious White Bread (Gluten-Free and Lactose-Free) Online at PureFoods. We offer a wide range of gluten & lactose free products at affordable rates.",
+          "ingredientsImage": "",
+          "brand": "Purefoods",
+          "tags": [],
+          "images": [
+            "images/pure-foods-bread.webp"
+          ],
+          "ingredients": "Made with a blend of rice flour, cassava starch, and almond flour for authentic taste and texture."
+        },
+        {
+          "name": "Pizza Base",
+          "slug": "purefoods-pizza-base",
+          "image": "images/purefoods-pizza-base.webp",
+          "price": "",
+          "weight": "350g",
+          "description": "Made from high-quality, natural ingredients, this soft yet crisp pizza base is free from gluten and lactose, making it ideal for those with dietary sensitivities or anyone seeking a cleaner, lighter meal option.",
+          "ingredientsImage": "",
+          "brand": "Purefoods",
+          "tags": [],
+          "ingredients": "Made with the goodness of brown rice and sorghum for added health benefits."
+        }
+      ]
+    },
+    {
+      "name": "Pastas & Noodles",
+      "slug": "pastas",
+      "image": "images/gluten-free-rice-noodles-200g.webp",
+      "products": [
+        {
+          "name": "Rice Noodles",
+          "slug": "wheafree-gluten-free-rice-noodles-200g",
+          "image": "images/gluten-free-rice-noodles-200g.webp",
+          "price": "₹450",
+          "weight": "200g",
+          "description": "GLUTEN FREE INGREDIENTS: Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. COMES WITH A TASTE MAKER: Wheafree Rice Noodles comes along with a delicious tastemaker.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Rice Maize Penne Pasta",
+          "slug": "wheafree-gluten-free-rice-maize-penne-pasta-250g",
+          "image": "images/gluten-free-rice-maize-penne-pasta-250g.webp",
+          "price": "₹380",
+          "weight": "250g",
+          "description": "GLUTEN FREE INGREDIENTS: Wheafree Rice Maize Penne Pasta is a pure and wholesome blend of gluten free ingredients. This makes our Rice Maize Penne Pasta suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Rice Maize Penne Pasta is a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Cup Noodles",
+          "slug": "wheafree-gluten-free-cup-noodles-100g",
+          "image": "images/gluten-free-cup-noodles-100g.webp",
+          "price": "₹80.00",
+          "weight": "100g",
+          "description": "100% NATURAL AND GLUTEN-FREE - Wheafree Cup Noodles are a pure and wholesome blend of gluten-free ingredients. This makes Wheafree Cup Noodles suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten-free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Rice Flour, Sorghum , Maize Starch, Brown Rice, Black Split Gram, Green Split Gram, Pink Gram, Stabilizer (E415), Baking Powder, Salt, Refined Cottonseed Oil, Dehydrated Vegetables (Ring beans, Carrot flakes and Cabbage),Sugar."
+        },
+        {
+          "name": "Multigrain Fusilli",
+          "slug": "wheafree-gluten-free-multigrain-fusilli-250g",
+          "image": "images/gluten-free-multigrain-fusilli-250g.webp",
+          "price": "₹330",
+          "weight": "250g",
+          "description": "QUICK AND EASY TO COOK: Wheafree Multigrain Fusilli is quick to cook and is ready in about 10 minutes. As these are gluten free and are made from multigrain like white rice, brown rice, maize, quinoa, sorghum, black split gram and chickpea, it's important to follow the instructions to cook them properly.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
+        },
+        {
+          "name": "Multigrain Flat Spaghetti",
+          "slug": "wheafree-gluten-free-multigrain-flat-spaghetti-200g",
+          "image": "images/gluten-free-multigrain-flat-spaghetti-200g.webp",
+          "price": "",
+          "weight": "200g",
+          "description": "HIGH QUALITY GLUTEN FREE INGREDIENTS: Made from a unique blend of grains, each serving of our Multigrain Flat Spaghetti is packed with wholesome goodness, providing an array of benefits for your well-being. The combination of rice, maize, quinoa, sorghum, black split gram and chickpeas brings a harmonious blend of flav",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Made from a unique blend of grains, each serving of our Multigrain Flat Spaghetti is packed with wholesome goodness, providing an array of benefits for your well-being."
+        },
+        {
+          "name": "Macaroni",
+          "slug": "wheafree-gluten-free-macaroni-300g",
+          "image": "images/gluten-free-macaroni-300g.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "Great for Every Lifestyle and Occasion: Whether you're catering to gluten-free, vegetarian, or heart-smart diets, this macaroni fits seamlessly into any lifestyle.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Tri-Color Macaroni is a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Rice Vermicelli (Sevian)",
+          "slug": "wheafree-gluten-free-rice-vermicelli-sevian-500g",
+          "image": "images/gluten-free-rice-vermicelli-sevian-500g.webp",
+          "price": "₹150",
+          "weight": "500g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Rice Vermicelli (Sevian) is a pure and wholesome blend of gluten free ingredients. This makes our Rice Vermicelli (Sevian) suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-rice-vermicelli-sevian-500g.webp"
+          ],
+          "ingredients": "Wheafree Rice Vermicelli (Sevian) is a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Macaroni & Rice Maize Penne Pasta",
+          "slug": "combo-pack-wheafree-gluten-free-macaroni-300g-rice-maize-penne-pasta-250g",
+          "image": "images/combo-pack-macaroni-penne.webp",
+          "price": "₹340",
+          "weight": "250g",
+          "description": "With Wheafree Macaroni and Rice Maize Penne Pasta you can cook traditional pasta delicacies at home. Get creative in the kitchen with these easy-to-cook gluten free pasta. You can pair them well with a variety of sauces and vegetables. It is an ideal meal for those who are celiac, gluten intolerant, vegan and vegetaria",
+          "ingredientsImage": "",
+          "brand": "Combo",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Tri-Color Macaroni: Rice Flour, Maize Flour, Tapioca Starch, Maize Starch, Salt, Xanthan Gum (E415), Natural Green Food Color."
+        },
+        {
+          "name": "Fuseli",
+          "slug": "mamy-fuseli",
+          "image": "images/mamy-fuseli.webp",
+          "price": "₹360",
+          "weight": "500g",
+          "description": "Discover Mamy Fusilli Rice Pasta 500g - gluten-free, deliciously twisted pasta perfect for your favorite dishes. Enjoy versatile recipes and a delightful taste!",
+          "ingredientsImage": "",
+          "brand": "Mamy",
+          "tags": []
+        },
+        {
+          "name": "Penne",
+          "slug": "mamy-penne",
+          "image": "images/mamy-penne.webp",
+          "price": "₹375.00",
+          "weight": "500g",
+          "description": "Discover Mamy Penne Rice Pasta 500g - gluten-free, delicious, and versatile! Perfect for your favorite pasta dishes. Elevate your meals with MAMA today!",
+          "ingredientsImage": "",
+          "brand": "Mamy",
+          "tags": []
+        },
+        {
+          "name": "Vegetable Noodles",
+          "slug": "mama-vegetable-noodles",
+          "image": "images/mama-vegetable-noodles.webp",
+          "price": "₹550",
+          "weight": "55g",
+          "description": "A veg noodle soup, very comforting, good taste, and very easy to make—just pour hot water, cover and it will be ready in 3 minutes. You can spice it up with other stuff, I added parmigiano reggiano to mine and tastes like a veg italian brodo.",
+          "ingredientsImage": "",
+          "brand": "Mama",
+          "tags": []
+        },
+        {
+          "name": "Clear Soup Noodles",
+          "slug": "mama-clear-soup-noodles",
+          "image": "images/mama-clear-soup-noodles.webp",
+          "price": "",
+          "weight": "1.76oz",
+          "description": "About this item Instant, easy-to-prepare rice vermicelli soup Authentic Oriental-style flavor with clear broth Ideal for quick meals, snacks, or on-the-go lunches Perfect for customizing with your favorite toppings, just natural flavor Enjoy a bowl of warmth and comfort, packed with delicious flavors, any time you need it.",
+          "ingredientsImage": "",
+          "brand": "Mama",
+          "tags": []
+        },
+        {
+          "name": "Chicken Noodles",
+          "slug": "mama-chicken-noodles",
+          "image": "images/mama-chicken-noodles.webp",
+          "price": "",
+          "weight": "55g",
+          "description": "MAMA Gluten Free Instant Rice Noodles, Chicken - Pack of 10 : Amazon.in: Grocery & Gourmet Foods Mama instant noodles are among the most beloved Instant Noodles brands in the world. These noodles from Thailand come in many shapes and flavors. These chicken flavored noodles are made from rice flour. Just add the spice mix and oil and the healthiest type of noodle are ready within 5 minutes ...",
+          "ingredientsImage": "",
+          "brand": "Mama",
+          "tags": [],
+          "ingredients": "Rice flour, chicken flavor seasoning, salt, vegetable oil, spices."
+        },
+        {
+          "name": "Vermicelli",
+          "slug": "mama-vermicelli",
+          "image": "images/mama-vermicelli.webp",
+          "price": "₹305",
+          "weight": "400g",
+          "description": "Instant Rice Vermicelli Noodles Cooking Instruction: Place Noodles in a large bowl, cover with boiling water. Let stand for 3 min. or 2 min. if using for stir-fry. Rinse thoroughly in cold water and drain. Add to stir-fries, soups, salads or serve as a side dish. Storage: Store in cool dry place, Away from sunlight Ingredients - Rice, Tapioca Starch Gluten-Free | Non GMO | Vegan",
+          "ingredientsImage": "",
+          "brand": "Mama",
+          "tags": [],
+          "ingredients": "Rice, Tapioca Starch Gluten-Free | Non GMO | Vegan Buy MAMA Instant Gluten Free Rice Vermicelli 400g Rice Noodles Vegetarian for Rs."
+        },
+        {
+          "name": "Vermicelli",
+          "slug": "starlion-vermicelli",
+          "image": "images/starlion-vermicelli.webp",
+          "price": "",
+          "weight": "200g",
+          "description": "Description Star Lion Rice Vermicelli is a premium-quality, thin rice noodle made from 100% pure rice flour, ensuring an authentic Asian culinary experience. This gluten-free, vegan, and vegetarian product is ideal for a variety of dishes, including stir-fries, soups, salads, and spring rolls.",
+          "ingredientsImage": "",
+          "brand": "Starlion",
+          "tags": [],
+          "ingredients": "Use in stir-fry, soups, salads, and spring rolls."
+        },
+        {
+          "name": "Korean Cheese Ramen",
+          "slug": "jvapa-korean-cheese-ramen",
+          "image": "images/jvapa-korean-cheese-ramen.webp",
+          "price": "₹47",
+          "weight": "540g",
+          "description": "Jvapa Jeju Rice Noodles - Naturally Gluten Free, Made with 100% Rice, Combo with Instant Noodles 540g (Korean Flavours with Seasoning) | Super Spicy KoreanKimchi & KoreanCheese",
+          "ingredientsImage": "",
+          "brand": "Jvapa",
+          "tags": []
+        },
+        {
+          "name": "Korean Kimchi Ramen",
+          "slug": "jvapa-korean-kimchi-ramen",
+          "image": "images/jvapa-korean-kimchi-ramen.webp",
+          "price": "₹47",
+          "weight": "540g",
+          "description": "Buy Jvapa Jeju Rice Ramen - Super Spicy Korean Kimchi by Jvapa at ₹47 on Zepto. Enjoy fast delivery and a smooth shopping experience at your doorstep.",
+          "ingredientsImage": "",
+          "brand": "Jvapa",
+          "tags": []
+        },
+        {
+          "name": "Rice Paper",
+          "slug": "jvapa-rice-paper",
+          "image": "images/jvapa-rice-paper.webp",
+          "price": "₹311",
+          "weight": "400g",
+          "description": "Look no further because Jvapa Rice Paper Sheets are here to spice things up! These sheets are gluten-free, and made entirely of natural rice, so you can feel good about the food you're consuming. What's best? You'll be whipping up spring rolls, sushi, and other delectable delicacies in no time because of how simple they are to work with.",
+          "ingredientsImage": "",
+          "brand": "Jvapa",
+          "tags": []
+        },
+        {
+          "name": "Pasta",
+          "slug": "grannaro-pasta",
+          "image": "images/grannaro-pasta.webp",
+          "price": "",
+          "weight": "14.1oz",
+          "description": "The choice of Gluten-Free Granoro ingredients Granoro Gluten-Free Products Gluten-Free pasta with quinoa flour A balanced recipe, with rice flour, corn (white and yellow) and quinoa! The purpose of choosing Quinoa is to rebalance the nutritional contributions of rice and corn, to obtain a food that goes well beyond only eliminating gluten!",
+          "ingredientsImage": "",
+          "brand": "Grannaro",
+          "tags": [],
+          "ingredients": "C orn flour, rice flour, quinoa flour (3%), emulsifiers: mono and diglycerides of fatty acids."
+        },
+        {
+          "name": "Lasagna Sheets",
+          "slug": "granbaro-lasagna-sheets",
+          "image": "images/granbaro-lasagna-sheets.webp",
+          "price": "",
+          "weight": "9oz",
+          "description": "GLUTEN-FREE WITH QUINOA FLOUR Made with a blend of corn, rice, and quinoa flour (3%), offering a more balanced nutritional profile compared to standard gluten-free pasta. AUTHENTIC ITALIAN LASAGNA EXPERIENCE Delivers traditional taste, golden color, and firm texture similar to classic durum wheat pasta—without gluten. OVEN-READY - NO PRE-BOIL NEEDED Convenient lasagna sheets ready to layer ...",
+          "ingredientsImage": "",
+          "brand": "Granbaro",
+          "tags": []
+        },
+        {
+          "name": "Sphagetti",
+          "slug": "grannaro-sphagetti",
+          "image": "images/grannaro-sphagetti.webp",
+          "price": "",
+          "weight": "14.1oz",
+          "description": "Made with a gluten-free blend of corn, rice, and quinoa flours, this spaghetti delivers a firm bite and traditional taste. Great with tomato sauces, pesto, or seafood. Cooks in 11 minutes and won't break or stick—just twirl and enjoy. Ingredients: Corn Flour, Rice Flour, Quinoa Flour (3%), Emulsifiers: Mono and Diglycerides of Fatty Acids. May contain traces of Soy. Product Weight: 14.1 oz ...",
+          "ingredientsImage": "",
+          "brand": "Grannaro",
+          "tags": [],
+          "ingredients": "Corn Flour, Rice Flour, Quinoa Flour (3%), Emulsifiers: Mono and Diglycerides of Fatty Acids."
+        },
+        {
+          "name": "Macaroni",
+          "slug": "orgran-macaroni",
+          "image": "images/orgran-macaroni.webp",
+          "price": "₹1138",
+          "weight": "250g",
+          "description": "Free to feel good Orgran is a leading and trusted choice for a healthier diet. All Orgran products are Gluten Free, plant based and free from the major health allergens.",
+          "ingredientsImage": "",
+          "brand": "Orgran",
+          "tags": []
+        },
+        {
+          "name": "Pasta",
+          "slug": "anmolpreet-pasta",
+          "image": "images/anmolpreet-pasta.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "OneClearWinner.com - Stop browsing online stores for hours - we are doing it for you. Discover top products, prices & reviews. Compare now and shop smarter.",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": [],
+          "ingredients": "300gm (Pack of 4) from mypantrycart."
+        },
+        {
+          "name": "Macaroni",
+          "slug": "anmolpreet-macaroni",
+          "image": "images/anmolpreet-macaroni.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "Anmolpreet Macaroni (Pack of 2 x 300g) - Gluten Free & Wheat Free | Organic, High Protein & Fiber | No Preservatives | Cholesterol Free | 100% Vegetarian : Amazon.in: Grocery & Gourmet Foods About this item This Macroni gives a mouth-watering bite and feel. In a balanced diet, macaroni can be included. Whole-grain Macroni may be a better choice for many, as it is lower in calories and carbs ...",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": [],
+          "ingredients": "300gm (Pack of 2) from mypantrycart."
+        }
+      ]
+    },
+    {
+      "name": "Premixes",
+      "slug": "premixes",
+      "image": "images/gluten-free-dosa-idli-mix-500g.webp",
+      "products": [
+        {
+          "name": "Maida Replacer",
+          "slug": "wheafree-gluten-free-maida-replacer-500g",
+          "image": "images/gluten-free-maida-replacer-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "GLUTEN FREE: Wheafree Maida Replacer is a pure and wholesome blend of gluten free ingredients. This makes Wheafree suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
+        },
+        {
+          "name": "Pancake Mix",
+          "slug": "wheafree-gluten-free-pancake-mix-500g",
+          "image": "images/gluten-free-pancake-mix-500g.webp",
+          "price": "₹180",
+          "weight": "500g",
+          "description": "OneClearWinner.com - Stop browsing online stores for hours - we are doing it for you. OneClearWinner.com - Stop browsing online stores for hours",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Cake Mix",
+          "slug": "wheafree-gluten-free-cake-mix-500g",
+          "image": "images/gluten-free-cake-mix-500g.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Cake Mix is a pure and wholesome blend of gluten-free ingredients. This makes our Cake Mix suitable especially for those who are Celiac and gluten intolerant and also for those who simply love to eat gluten-free. BAKE THREE 500G CAKES: Using 165g of Wheafree Cake Mix, you can bake a 500g cake.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Cake Mix is a pure and wholesome blend of gluten-free ingredients."
+        },
+        {
+          "name": "Dosa & Idli Mix",
+          "slug": "wheafree-gluten-free-dosaidli-mix-500g",
+          "image": "images/gluten-free-dosa-idli-mix-500g.webp",
+          "price": "₹420",
+          "weight": "500g",
+          "description": "This makes our Dosa/Idli Mix suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten-free. LOW FAT: Being low in saturated fat, Wheafree Dosa/Idli does not pose any risk of heart diseases. This makes Dosa/Idli a healthy and safe breakfast option.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-dosa-idli-mix-500g.webp"
+          ],
+          "ingredients": "Wheafree Dosa/Idli Mix is a pure and wholesome blend of gluten-free ingredients."
+        },
+        {
+          "name": "Bread Mix",
+          "slug": "wheafree-gluten-free-bread-mix-1kg",
+          "image": "images/gluten-free-bread-mix-1kg.webp",
+          "price": "₹510",
+          "weight": "500g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Bread Mix is a pure and wholesome blend of gluten free ingredients. This makes our Bread Mix suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. BAKE FOUR 500G LOAVES: Using 250g of Wheafree Brea",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Bread Mix is a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Choco Cake Mix",
+          "slug": "wheafree-gluten-free-choco-cake-mix-500g",
+          "image": "images/gluten-free-choco-cake-mix-500g.webp",
+          "price": "₹480",
+          "weight": "500g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Choco Cake Mix is a pure and wholesome blend of gluten free ingredients. This makes our Choco Cake Mix suitable especially for those who are Celiac and gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Choco Cake Mix is a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Bread Crumbs",
+          "slug": "wheafree-gluten-free-bread-crumbs-250g",
+          "image": "images/gluten-free-bread-crumbs-250g.webp",
+          "price": "₹200",
+          "weight": "250g",
+          "description": "100% NATURAL AND GLUTEN FREE: Wheafree Bread Crumbs is certified gluten free. This makes our Bread Crumbs suitable especially for those who are Celiac and gluten intolerant as there is no risk of cross contamination. TOASTY, CRISPY and CRUNCHY: With Wheafree Bread Crumbs add a toasty, crispy and satisfying crunch to your culinary creations.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
+        },
+        {
+          "name": "Ragi Millet Soup Mix",
+          "slug": "wheafree-gluten-free-ragi-millet-soup-mix-150g-6-sachet",
+          "image": "images/gluten-free-ragi-millet-soup-mix-150g-6-sachet.webp",
+          "price": "₹400",
+          "weight": "300g",
+          "description": "Abundant in Dietary Fiber: Renowned for its significant fiber content, millet plays a key role in facilitating digestion and imparting a sense of fullness and satisfaction upon enjoying our soup. Wellness in a Bowl: Indulge in healthful bliss gluten-free and packed with nutrients.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        }
+      ]
+    },
+    {
+      "name": "Rusks",
+      "slug": "rusks",
+      "image": "images/gluten-free-milk-rusk-eggless-300g.webp",
+      "products": [
+        {
+          "name": "Rusk",
+          "slug": "wholefoods-rusk",
+          "image": "images/wholefoods-rusk.webp",
+          "price": "₹180",
+          "weight": "200g",
+          "description": "Whole Foods Rusk - Gluten Free is the perfect choice for those seeking a healthy, delicious snack without gluten. Made with premium ingredients, this rusk offers a crunchy texture and rich flavour that everyone can enjoy.",
+          "ingredientsImage": "",
+          "brand": "Wholefoods",
+          "tags": []
+        },
+        {
+          "name": "Milk Rusk",
+          "slug": "wheafree-gluten-free-milk-rusk-eggless-300g",
+          "image": "images/gluten-free-milk-rusk-eggless-300g.webp",
+          "price": "₹220",
+          "weight": "300g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Milk Rusk are a pure and wholesome blend of gluten free ingredients. This makes our Milk Rusk suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Milk Rusk are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Cake Rusk",
+          "slug": "wheafree-gluten-free-cake-rusk-contains-egg-300g",
+          "image": "images/gluten-free-cake-rusk-contains-egg-300g.webp",
+          "price": "₹450",
+          "weight": "300g",
+          "description": "Gluten-Free Cake Rusk: Perfect for Celiac & Gluten Intolerance - Made with a pure blend of gluten-free ingredients like white rice, Bengal split gram, black split gram, and maize, this gluten-free rusk biscuit is a great choice for those with celiac disease or gluten sensitivity. Crispy & Crunchy Tea-Time Rusk:",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
+        },
+        {
+          "name": "Milk Rusk",
+          "slug": "wheafree-gluten-free-milk-rusk-non-veg-300g",
+          "image": "images/gluten-free-milk-rusk-non-veg-300g.webp",
+          "price": "₹220",
+          "weight": "300g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Milk Rusk are a pure and wholesome blend of gluten free ingredients. This makes our Milk Rusk suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Milk Rusk are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Cake Rusk",
+          "slug": "wheafree-gluten-free-cake-rusk-eggless-300g",
+          "image": "images/gluten-free-cake-rusk-eggless-300g.webp",
+          "price": "₹450",
+          "weight": "300g",
+          "description": "Gluten-Free Cake Rusk: Perfect for Celiac & Gluten Intolerance - Made with a pure blend of gluten-free ingredients like white rice, Bengal split gram, black split gram, and maize, this gluten-free rusk biscuit is a great choice for those with celiac disease or gluten sensitivity. Crispy & Crunchy Tea-Time Rusk:",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        }
+      ]
+    },
+    {
+      "name": "Savouries",
+      "slug": "savouries",
+      "image": "images/gluten-free-achari-bites-250g.webp",
+      "products": [
+        {
+          "name": "Papri",
+          "slug": "wheafree-gluten-free-papri-200g",
+          "image": "images/gluten-free-papri-200g.webp",
+          "price": "₹99900",
+          "weight": "200g",
+          "description": "Gluten Free Papri by Wheafree - crispy, tasty & made with wholesome ingredients. Perfect for chaat & snacking. Safe for gluten intolerance. 200g pack.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Chakli",
+          "slug": "wheafree-gluten-free-chakli-400g",
+          "image": "images/gluten-free-chakli-400g.webp",
+          "price": "₹440",
+          "weight": "400g",
+          "description": "GLUTEN FREE, VEGAN & LACTOSE FREE: Wheafree Chakli is a pure and wholesome snack prepared from gluten free ingredients. This makes our Chakli suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
+        },
+        {
+          "name": "Namakpara",
+          "slug": "wheafree-gluten-free-namakpara-400g",
+          "image": "images/gluten-free-namakpara-400g.webp",
+          "price": "",
+          "weight": "300g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Namakpara is a pure and wholesome blend of gluten-free ingredients. This makes our Namakpara suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten-free CRISPY & CRUNCHY INDIAN SNACK: Wheafree Namakpara is a perfect evening namkeen/snack that goes well off with coffee, tea and ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Namakpara is a pure and wholesome blend of gluten-free ingredients."
+        },
+        {
+          "name": "Namkeen Mixture",
+          "slug": "wheafree-gluten-free-namkeen-mixture-400g",
+          "image": "images/gluten-free-namkeen-mixture-400g.webp",
+          "price": "₹360",
+          "weight": "400g",
+          "description": "Perfect for Dietary Needs: Crafted with carefully selected gluten-free ingredients, this namkeen mixture is ideal for those with gluten sensitivity, IBS. It's a safe, delicious snack that ensures you can enjoy farsan without worrying about dietary restrictions.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
+        },
+        {
+          "name": "Bikaneri Bhujia",
+          "slug": "wheafree-gluten-free-bikaneri-bhujia-400g",
+          "image": "images/gluten-free-bikaneri-bhujia-400g.webp",
+          "price": "₹400",
+          "weight": "400g",
+          "description": "This popular besan bhujia brings the bold flavors of Rajasthan straight to your snack bowl, offering the added benefits of immune-boosting nutrients like Vitamin C and antioxidants. Perfect Tea-Time Snack: With its crunchy texture and bold flavours, Wheafree Bikaneri Bhujia is an ideal gluten-free snack to pair with tea or coffee.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
+        },
+        {
+          "name": "Mathi",
+          "slug": "wheafree-gluten-free-mathi-400g",
+          "image": "images/gluten-free-mathi-400g.webp",
+          "price": "₹200",
+          "weight": "400g",
+          "description": "CLASSIC INDIAN SNACK: Wheafree Mathi is a delicious and indulgent Indian snack that will re-energise your taste buds and gives a dose of the rich Indian culture. Fenugreek leaves gives a unique flavour that will give will bring back memories of homemade snacks. 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree 100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Mathi Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Boondi",
+          "slug": "wheafree-gluten-free-boondi-300g",
+          "image": "images/gluten-free-boondi-300g.webp",
+          "price": "₹450",
+          "weight": "300g",
+          "description": "100% NATURAL AND GLUTEN FREE: Wheafree Boondi is a pure and wholesome blend of gluten free ingredients. TASTY: Wheafree Boondi is an authentic and deeply satisfying snack. Wheafree Boondi is your perfect snack partner for you and can be munched on at any time of the day. CLASSIC SALTY TASTE: Feels amazing with chaat re",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
+        },
+        {
+          "name": "Fried Twisters",
+          "slug": "wheafree-gluten-free-fried-twisters-150g",
+          "image": "images/gluten-free-fried-twisters-150g.webp",
+          "price": "₹320",
+          "weight": "150g",
+          "description": "GLUTEN FREE: Wheafree Fried Twisters are a pure and wholesome blend of gluten free ingredients. This makes Wheafree Fried Twisters suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. TASTY AND CRUNCHY SNACK: Wheafree Fried Twisters is an authentic and deeply satisfying snack.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Rice, Sago, Maize Starch, Refined Cottonseed Oil, Salt, Turmeric, Baking Powder."
+        },
+        {
+          "name": "Masala Puffs",
+          "slug": "wheafree-gluten-free-masala-puffs-180g",
+          "image": "images/gluten-free-masala-puffs-180g.webp",
+          "price": "₹440",
+          "weight": "180g",
+          "description": "DELICIOUS: Try our Masala Puffs today and experience the delicious combination of Indian spices and gluten-free ingredients. Your taste buds will thank you! YOUR ANY TIME SNACK: These puffs are the perfect snack for any time of the day. Enjoy them as a tasty and satisfying midday snack or as a crunchy addition to your evening tea.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Masala Puffs are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Masala Chana Dal",
+          "slug": "wheafree-gluten-free-masala-chana-dal-400g",
+          "image": "images/gluten-free-masala-chana-dal-400g.webp",
+          "price": "₹450",
+          "weight": "400g",
+          "description": "100% NATURAL AND GLUTEN FREE: Wheafree Chana Dal is a pure and wholesome blend of gluten-free ingredients. This makes Wheafree Chana Dal suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten-free. TASTY: Wheafree Chana Dal is an authentic and deeply satisfying snack.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ]
+        },
+        {
+          "name": "Makhana (Cheese Flavour)",
+          "slug": "wheafree-gluten-free-makhana-cheese-flavour-50g",
+          "image": "images/gluten-free-makhana-cheese-flavour-50g.webp",
+          "price": "₹300",
+          "weight": "50g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Makhanas have pure and wholesome gluten free ingredients. This makes our Makhanas suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-makhana-cheese-flavour-50g.webp"
+          ],
+          "ingredients": "Wheafree Makhanas have pure and wholesome gluten free ingredients."
+        },
+        {
+          "name": "Crunchy 5 Grains Mix",
+          "slug": "wheafree-gluten-free-crunchy-5-grains-mix-250g",
+          "image": "images/gluten-free-crunchy-5-grains-mix-250g.webp",
+          "price": "₹350",
+          "weight": "5g",
+          "description": "100% NATURAL AND GLUTEN FREE: Crunchy 5 grains mix is a pure and wholesome blend of gluten free ingredients: Quinoa, Sorghum, Pearl Millets, Green Gram and Black Chickpea. This makes them suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Quinoa, Sorghum, Pearl Millets, Green Gram and Black Chickpea."
+        },
+        {
+          "name": "Achari Bites",
+          "slug": "wheafree-gluten-free-achari-bites-250g",
+          "image": "images/gluten-free-achari-bites-250g.webp",
+          "price": "₹400",
+          "weight": "250g",
+          "description": "Natural and Gluten-Free Ingredients: Made with pure, gluten-free ingredients, Wheafree Achari Bites are ideal for those who are celiac, gluten-intolerant, or simply looking for a delicious gluten-free snack. Sumptuous Flavor in Every Bite: Indulge in the sumptuous, tangy taste of traditional Indian spices, delivering",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Made with pure, gluten-free ingredients, Wheafree Achari Bites are ideal for those who are celiac, gluten-intolerant, or simply looking for a delicious gluten-free snack."
+        },
+        {
+          "name": "Makhana (Mint Flavour)",
+          "slug": "wheafree-gluten-free-makhana-mint-flavour-50g",
+          "image": "images/gluten-free-makhana-mint-flavour-50g.webp",
+          "price": "₹150",
+          "weight": "50g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Makhanas have pure and wholesome gluten free ingredients. This makes our Makhanas suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-makhana-mint-flavour-50g.webp"
+          ],
+          "ingredients": "Wheafree Makhanas have pure and wholesome gluten free ingredients."
+        },
+        {
+          "name": "Bajra & Ragi Mini Crackers",
+          "slug": "wheafree-gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g",
+          "image": "images/gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g.webp",
+          "price": "₹400",
+          "weight": "200g",
+          "description": "HEALTHY GLUTEN FREE INGREDIENTS: Wheafree Mini Crackers are a pure and wholesome blend of gluten free ingredients. This makes our Mini Crackers are suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free BAKED, NOT FRIED AND NO TRANS FAT: Our Mini Crackers are a healthy alternative to satisfy your cravings as they are baked. With no ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "images": [
+            "images/gluten-free-bajra-ragi-mini-crackers-baked-not-fried-200g.webp"
+          ],
+          "ingredients": "Wheafree Mini Crackers are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Golgappa",
+          "slug": "wheafree-gluten-free-golgappa-100g",
+          "image": "images/gluten-free-golgappa-100g.webp",
+          "price": "₹140",
+          "weight": "100g",
+          "description": "100% NATURAL AND HEALTHY GLUTEN FREE INGREDIENTS: Wheafree products are pure and wholesome blend of gluten free ingredients. This makes our products suitable especially for those who are Celiac/gluten intolerant and also for those who simply love to eat gluten free. STORAGE INSTRUCTIONS: Store in a cool, dry & hygienic place to protect from insects, pests and strong odours. This product cannot ...",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree products are pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Matar Snax",
+          "slug": "bewell-matar-snax",
+          "image": "images/bewell-matar-snax.webp",
+          "price": "₹80.00",
+          "weight": "200g",
+          "description": "Enjoy a crunchy, savory treat with bewell Matar Snax. Made from premium green peas, these snacks are perfectly seasoned and baked to crispy perfection. Ideal for a quick snack, they offer a delightful crunch with every bite. Free from artificial additives, bewell Matar Snax is a wholesome choice for snack lovers. Packaged for freshness, it's a great addition to your pantry for a tasty ...",
+          "ingredientsImage": "",
+          "brand": "Bewell",
+          "tags": []
+        },
+        {
+          "name": "Namkeen Mixture",
+          "slug": "bewell-namkeen-mixture",
+          "image": "images/bewell-namkeen-mixture.webp",
+          "price": "",
+          "weight": "200g",
+          "description": "Bewell Namkeen Mix Enjoy a delicious and crunchy blend of savory snacks with Bewell's Namkeen Mix. Perfect for any occasion, this mix features a variety of traditional ingredients, including crisp fried lentils, roasted peanuts, and spicy chickpea flakes.",
+          "ingredientsImage": "",
+          "brand": "Bewell",
+          "tags": []
+        },
+        {
+          "name": "Cornflakes Mixture",
+          "slug": "bewell-cornflakes-mixture",
+          "image": "images/bewell-cornflakes-mixture.webp",
+          "price": "₹440",
+          "weight": "1kg",
+          "description": "Made from wholesome plant-based ingredients, these flakes offer a deliciously satisfying breakfast option for vegans and lactose-intolerant individuals alike. Both varieties of Bewell corn flakes are yeast-free, ensuring a clean and pure ingredient profile. Choose Bewell for a wholesome and fulfilling breakfast experience, every time.",
+          "ingredientsImage": "",
+          "brand": "Bewell",
+          "tags": []
+        },
+        {
+          "name": "Chiwra Mix",
+          "slug": "bewell-chiwra-mix",
+          "image": "images/bewell-chiwra-mix.webp",
+          "price": "₹160",
+          "weight": "1kg",
+          "description": "Bewell Chiwda Mix is a crunchy, flavorful blend of crispy rice flakes, nuts, and spices. Perfect for a quick snack or a delicious addition to meals, this mix offers a satisfying crunch and a burst of savory taste. Made with high-quality ingredients, it's lightly spiced to suit every palate.",
+          "ingredientsImage": "",
+          "brand": "Bewell",
+          "tags": []
+        },
+        {
+          "name": "Aloo Bhujia",
+          "slug": "anmolpreet-aloo-bhujia",
+          "image": "images/anmolpreet-aloo-bhujia.webp",
+          "price": "₹110.00",
+          "weight": "200g",
+          "description": "Introducing Anmolpreet Aloo Bhujia, the perfect and healthy everyday savory snack for your entire family, especially for those who love a crispy and spicy teatime treat. We know how hard it can be to find safe, tasty, and traditional Indian namkeen for people who cannot eat regular flour, which is why our special aloo bhujia is completely wheat free, gluten free, and soya free. Instead of ...",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": [],
+          "ingredients": "mint spiced potato & gram flour sticks in hira das top circle, bharatpur with product details & company information."
+        },
+        {
+          "name": "Halka Fulka Bhujia",
+          "slug": "anmolpreet-halka-fulka-bhujia",
+          "image": "images/anmolpreet-halka-fulka-bhujia.webp",
+          "price": "₹5",
+          "weight": "400g",
+          "description": "Introducing Anmolpreet Halka Fulka Bhujia, the perfect and healthy everyday savory snack for your entire family, especially for those who love a light and airy teatime treat. We know how hard it can be to find safe, tasty, and easy to digest Indian namkeen for people who cannot eat regular flour, which is why our special halka fulka bhujia is completely wheat free, gluten free, and soya free ...",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": [],
+          "ingredients": "Edible Vegetable Oil (Palmolein."
+        },
+        {
+          "name": "Khatta Meetha",
+          "slug": "anmolpreet-khatta-meetha",
+          "image": "images/anmolpreet-khatta-meetha.webp",
+          "price": "₹115",
+          "weight": "60g",
+          "description": "Introducing Anmolpreet Khatta Meetha Bhujia, the perfect and healthy everyday savory snack for your entire family, especially for those who love a fun, sweet, and tangy teatime treat. We know how hard it can be to find safe, tasty, and traditional Indian namkeen for people who cannot eat regular flour, which is why our special khatta meetha bhujia is completely wheat free, gluten free, and ...",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": [],
+          "ingredients": "Rice Flakes, Sugar, Turmeric Powder, Fried Peanuts, Sago."
+        },
+        {
+          "name": "Honey Puff",
+          "slug": "anmolpreet-honey-puff",
+          "image": "images/anmolpreet-honey-puff.webp",
+          "price": "₹179",
+          "weight": "100g",
+          "description": "ANMOLPREET Macroni Healthy and Delicious for Snacks| Gluten And Wheat Free Macroni| Organic Macroni| Natural & Healthy Snacks| 100% Vegetarian and Wholesome Ingredients 6 ₹179 (₹59.67/100 g) M.R.P: ₹180",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": []
+        },
+        {
+          "name": "Fruit Puff",
+          "slug": "anmolpreet-fruit-puff",
+          "image": "images/anmolpreet-fruit-puff.webp",
+          "price": "₹179",
+          "weight": "100g",
+          "description": "ANMOLPREET Macroni Healthy and Delicious for Snacks| Gluten And Wheat Free Macroni| Organic Macroni| Natural & Healthy Snacks| 100% Vegetarian and Wholesome Ingredients 6 ₹179 (₹59.67/100 g) M.R.P: ₹180",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": [],
+          "ingredients": "No Maida (White Flour), Free of White/Refined Sugar, No Preservatives, No Artificial Colours, No added Flavourings."
+        },
+        {
+          "name": "Corn Puffs",
+          "slug": "anmolpreet-corn-puffs",
+          "image": "images/anmolpreet-corn-puffs.webp",
+          "price": "₹179",
+          "weight": "100g",
+          "description": "Gluten-free corn puffs provide a safe, nutritious, and versatile snack option for individuals with celiac disease or gluten intolerance. With their whole grain goodness, low fat and calorie content, and allergy-friendly nature, corn puffs offer a satisfying crunch while supporting overall health and dietary needs.",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": []
+        },
+        {
+          "name": "Banana Chips",
+          "slug": "purefoods-banana-chips",
+          "image": "images/purefoods-banana-chips.webp",
+          "price": "₹95",
+          "weight": "100g",
+          "description": "PureFoods Gluten-Free Salted Banana Chips Banana is one of the high-calorie tropical fruits. 100 gm of its flesh carries 90 calories. Banana fruit is composed of soft, easily digestible flesh made up of simple sugars like fructose and sucrose that upon consumption instantly replenishes energy and revitalizes the body. Key Ingredients:",
+          "ingredientsImage": "",
+          "brand": "Purefoods",
+          "tags": [],
+          "ingredients": "PureFoods Banana Chips are made from Real South Indian Bananas for a Premium Snacking Experience."
+        }
+      ]
+    },
+    {
+      "name": "Extras",
+      "slug": "miscellaneous",
+      "image": "https://www.wheafree.com/cdn/shop/files/Ice-cream-cones_01.webp?v=1764998713",
+      "products": [
+        {
+          "name": "Baking Powder",
+          "slug": "wheafree-gluten-free-baking-powder-200g",
+          "image": "images/gluten-free-baking-powder-200g.webp",
+          "price": "₹320",
+          "weight": "200g",
+          "description": "100% NATURAL AND GLUTEN FREE: Wheafree Baking Powder is certified gluten free. This makes our Baking Powder suitable especially for those who are Celiac and gluten intolerant as there is no risk of cross contamination.",
+          "ingredientsImage": "",
+          "brand": "Wheafree",
+          "tags": [
+            "Gluten Free"
+          ],
+          "ingredients": "Wheafree Gluten Free Products are a pure and wholesome blend of gluten free ingredients."
+        },
+        {
+          "name": "Ice Cream Cones",
+          "slug": "ice-cream-cones-4pcs",
+          "image": "images/ice-cream-cones-4pcs.webp",
+          "price": "",
+          "weight": "1.2oz",
+          "description": "Lets Do Gluten Free Ice Cream Cones - Sugar Cones for Ice Cream, Mini Ice Cream Cones, Ice Cream Cups, Crispy Cones, Mini Cake Cones - 1.2 Oz (Pack of 12) Waffle 1.2 Ounce (Pack of 1) 200+ bought in past month",
+          "ingredientsImage": "",
+          "brand": "Gluten Free India",
+          "tags": []
+        },
+        {
+          "name": "Tomatoes Ketchup",
+          "slug": "anmolpreet-tomatoes-ketchup",
+          "image": "images/anmolpreet-tomatoes-ketchup.webp",
+          "price": "₹179",
+          "weight": "100g",
+          "description": "High in vitamins and minerals: Anmolpreet Tomato Ketchup is a good source of vitamins and minerals, including vitamin C, potassium, and lycopene. Good source of antioxidants: Anmolpreet Tomato Ketchup is a good source of antioxidants, which can help to protect the body against damage caused by free radicals.",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": []
+        },
+        {
+          "name": "Pizza Pasta Sauce",
+          "slug": "anmolpreet-pizza-pasta-sauce",
+          "image": "images/anmolpreet-tomatoes-ketchup.webp",
+          "price": "",
+          "weight": "390g",
+          "description": "Gluten Free India Your trusted partner in healthy, gluten free living. We provide premium quality gluten free products made with 100% gluten free ingredients.",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": []
+        },
+        {
+          "name": "Mayonnaise",
+          "slug": "anmolpreet-mayonnaise",
+          "image": "images/anmolpreet-mayonnaise.webp",
+          "price": "₹799",
+          "weight": "300g",
+          "description": "Anmolpreet Macaroni (Pack of 2 x 300g) - Gluten Free & Wheat Free | Organic, High Protein & Fiber | No Preservatives | Cholesterol Free | 100% Vegetarian : Amazon.in: Grocery & Gourmet Foods About this item This Macroni gives a mouth-watering bite and feel. In a balanced diet, macaroni can be included. Whole-grain Macroni may be a better choice for many, as it is lower in calories and carbs ...",
+          "ingredientsImage": "",
+          "brand": "Anmolpreet",
+          "tags": [],
+          "ingredients": "300gm (Pack of 4) Healthy Organic Macroni Pasta, Gluten and Wheat Free Macroni, Healthy Snacks | 100% Vegetarian and Wholesome Ingredients - 300gm (Pack of 4) By Brand : ANMOLPREET Mrp Price : 799 Price : 640 You Save : -20% Avg."
+        }
+      ]
+    },
+    {
+      "name": "Breakfast",
+      "slug": "breakfast",
+      "image": "images/nutriorg-oats.webp",
+      "products": [
+        {
+          "name": "Cornflakes",
+          "slug": "bewell-cornflakes",
+          "image": "images/bewell-cornflakes.webp",
+          "price": "₹180",
+          "weight": "400g",
+          "description": "Shop delicious Be Well Corn Flakes that are gluten-free, dairy-free, non-GMO, and vegan. Get your 400gm pack today for a healthy and satisfying breakfast from the Tango Store.",
+          "ingredientsImage": "",
+          "brand": "Bewell",
+          "tags": []
+        },
+        {
+          "name": "Chocoflakes",
+          "slug": "bewell-chocoflakes",
+          "image": "images/bewell-chocoflakes.webp",
+          "price": "₹214",
+          "weight": "400g",
+          "description": "As a gluten-free option, Bewell ensures that individuals with gluten sensitivities or those following a gluten-free lifestyle can indulge in the pleasure of crunchy choco flakes without any worry. Made with a vegetarian recipe, it aligns with various dietary choices, making it suitable for a diverse range of consumers.",
+          "ingredientsImage": "",
+          "brand": "Bewell",
+          "tags": []
+        },
+        {
+          "name": "Chocofills",
+          "slug": "bewell-chocofills",
+          "image": "images/bewell-chocofills.webp",
+          "price": "₹680",
+          "weight": "250g",
+          "description": "Perfect for those with gluten sensitivities or following a gluten-free diet, Bewell's Chocofills are free from any gluten-containing ingredients. Packed with the goodness of multiple grains, these Chocofills provide a balanced mix of nutrients, fiber, and energy, making them an ideal choice for anyone looking for a wholesome snack option.",
+          "ingredientsImage": "",
+          "brand": "Bewell",
+          "tags": []
+        },
+        {
+          "name": "Oats",
+          "slug": "nutriorg-oats",
+          "image": "images/nutriorg-oats.webp",
+          "price": "",
+          "weight": "",
+          "description": "Oats are a great source of complex carbohydrates providing lots of energy. Nutriorg Certified Organic Gluten Free Instant Oats can help support weight loss because their high fiber content makes you feel full, satisfied and less likely to deal with cravings as a result of fluctuating glucose levels.",
+          "ingredientsImage": "",
+          "brand": "Nutriorg",
+          "tags": []
+        },
+        {
+          "name": "Sooji",
+          "slug": "zerog-sooji",
+          "image": "images/zerog-sooji.webp",
+          "price": "₹135",
+          "weight": "500g",
+          "description": "Zero-G Lite Sooji Replacer ~ Coarse Sorghum Semolina is a premium quality Sooji made from the highest grade of Sorghum (Jowar) produced in our country. Sooji Replacer is completely free from known allergens like wheat/gluten, soy, milk/lactose, egg, sugar, yeast, artificial colors, and preservatives It contains no gluten, it is deemed as an excellent and preferred choice for persons suffering ...",
+          "ingredientsImage": "",
+          "brand": "Zerog",
+          "tags": []
+        },
+        {
+          "name": "Dalia",
+          "slug": "zerog-dalia",
+          "image": "images/zerog-dalia.webp",
+          "price": "",
+          "weight": "500g",
+          "description": "Sorghum Porridge (Dalia) suitable especially for those who are Celiac / gluten intolerant and also for those who simply love to eat gluten free. EASY AND QUICK - You can easily make a sweet or savoury meal using Sorghum / Wheatfree Porridge (Dalia) by following few simple steps.",
+          "ingredientsImage": "",
+          "brand": "Zerog",
+          "tags": []
+        }
+      ]
+    }
+  ]
+}

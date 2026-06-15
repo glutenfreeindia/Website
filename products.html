@@ -71,10 +71,16 @@
     <!-- Product Detail Modal -->
     <div class="product-detail-modal" id="productDetailModal" aria-hidden="true">
         <div class="product-detail-modal-backdrop"></div>
+        <button class="product-nav-arrow-global prev" id="modalProductPrevGlobal" aria-label="Previous product"><i class="fas fa-chevron-left"></i></button>
+        <button class="product-nav-arrow-global next" id="modalProductNextGlobal" aria-label="Next product"><i class="fas fa-chevron-right"></i></button>
         <div class="product-detail-card">
             <div class="product-detail-actions">
-                <button class="product-detail-share" id="modalShareBtn" aria-label="Share product"><i class="fas fa-share"></i></button>
-                <button class="product-detail-close" id="productDetailClose" type="button" aria-label="Close product details">&times;</button>
+                <div class="product-nav-buttons" id="productNavButtons">
+                    <button class="product-detail-nav" id="modalProductPrev" aria-label="Previous product" title="Previous Product"><i class="fas fa-arrow-left"></i></button>
+                    <button class="product-detail-nav" id="modalProductNext" aria-label="Next product" title="Next Product"><i class="fas fa-arrow-right"></i></button>
+                </div>
+                <button class="product-detail-share" id="modalShareBtn" aria-label="Share product" title="Share"><i class="fas fa-share"></i></button>
+                <button class="product-detail-close" id="productDetailClose" type="button" aria-label="Close product details" title="Close"><i class="fas fa-xmark"></i></button>
             </div>
             
             <!-- Image Carousel -->

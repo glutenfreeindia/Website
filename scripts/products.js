@@ -34,6 +34,7 @@ function initializeProductDetailModal() {
   const productsGrid = document.getElementById("productsGrid")
   let currentImageIndex = 0
   let currentProduct = null
+  let savedScrollY = 0
 
   if (!modal || !productsGrid) return
 
@@ -47,6 +48,7 @@ function initializeProductDetailModal() {
 
   function openModal(product, options = {}) {
     const { updateUrl = true } = options;
+
     currentProduct = product
     currentImageIndex = 0
 
@@ -87,7 +89,8 @@ function initializeProductDetailModal() {
     }
     if (product.tags && product.tags.length > 0) {
       product.tags.forEach(t => {
-        if (t.toLowerCase() !== 'gluten free') {
+        const lowerT = t.toLowerCase();
+        if (lowerT !== 'gluten free') {
           tagsHtml += `<span class="product-tag">${t}</span>`;
         }
       });
@@ -189,7 +192,9 @@ function initializeProductDetailModal() {
     // Show modal
     modal.classList.add("active")
     modal.setAttribute("aria-hidden", "false")
-    document.body.style.overflow = "hidden"
+    savedScrollY = window.scrollY
+    document.body.style.top = `-${savedScrollY}px`
+    document.body.classList.add("modal-open")
     
     if (updateUrl) {
       const newUrl = new URL(window.location)
@@ -202,7 +207,9 @@ function initializeProductDetailModal() {
     const { updateUrl = true } = options;
     modal.classList.remove("active")
     modal.setAttribute("aria-hidden", "true")
-    document.body.style.overflow = "auto"
+    document.body.classList.remove("modal-open")
+    document.body.style.top = ""
+    window.scrollTo(0, savedScrollY)
     currentProduct = null
     currentImageIndex = 0
     
@@ -294,43 +301,185 @@ function initializeProductDetailModal() {
     currentImageIndex = 0
   }
 
-  function goToImage(index) {
+  function goToImage(index, direction) {
     const images = document.querySelectorAll(".carousel-image")
     const indicators = document.querySelectorAll(".carousel-indicator")
     const thumbnails = document.querySelectorAll(".carousel-thumbnail")
+    if (images.length === 0 || index === currentImageIndex) return
 
-    if (images.length === 0) return
+    const dir = direction || (index > currentImageIndex ? 'next' : 'prev')
 
-    // Update active image
-    images.forEach((img, i) => {
-      img.classList.toggle("active", i === index)
+    // Clear all inline styles and classes from every image
+    images.forEach(img => {
+      img.style.transform = ""
+      img.style.opacity = ""
+      img.classList.remove("active", "exit-left", "exit-right")
     })
 
-    // Update active indicator
-    indicators.forEach((ind, i) => {
-      ind.classList.toggle("active", i === index)
-    })
+    // Old image: exits in opposite direction
+    const oldImg = images[currentImageIndex]
+    if (oldImg) {
+      oldImg.classList.add(dir === 'next' ? "exit-left" : "exit-right")
+    }
 
-    // Update active thumbnail
-    thumbnails.forEach((thumb, i) => {
-      thumb.classList.toggle("active", i === index)
-    })
+    // New image: start offscreen, then animate in
+    const newImg = images[index]
+    if (newImg) {
+      // Set starting position class (opposite of exit direction)
+      newImg.classList.add(dir === 'next' ? "exit-right" : "exit-left")
+      // Force layout, then switch to active
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          newImg.classList.remove("exit-left", "exit-right")
+          newImg.classList.add("active")
+        })
+      })
+    }
+
+    // Update indicators
+    indicators.forEach((ind, i) => ind.classList.toggle("active", i === index))
+
+    // Update thumbnails and auto-scroll
+    thumbnails.forEach((thumb, i) => thumb.classList.toggle("active", i === index))
+    if (thumbnails.length > 0 && thumbnails[index]) {
+      const container = document.getElementById("carouselThumbnails")
+      if (container) {
+        const thumb = thumbnails[index]
+        const containerRect = container.getBoundingClientRect()
+        const thumbRect = thumb.getBoundingClientRect()
+        const scrollLeft = thumb.offsetLeft - container.offsetLeft - (containerRect.width / 2) + (thumbRect.width / 2)
+        container.scrollTo({ left: scrollLeft, behavior: "smooth" })
+      }
+    }
 
     currentImageIndex = index
   }
 
   function nextImage() {
     const images = document.querySelectorAll(".carousel-image")
-    if (images.length === 0) return
-    const nextIndex = (currentImageIndex + 1) % images.length
-    goToImage(nextIndex)
+    if (images.length <= 1) return
+    goToImage((currentImageIndex + 1) % images.length, 'next')
   }
 
   function prevImage() {
     const images = document.querySelectorAll(".carousel-image")
-    if (images.length === 0) return
-    const prevIndex = (currentImageIndex - 1 + images.length) % images.length
-    goToImage(prevIndex)
+    if (images.length <= 1) return
+    goToImage((currentImageIndex - 1 + images.length) % images.length, 'prev')
+  }
+
+  // ---- Image carousel touch/drag ----
+  const carouselImagesEl = document.getElementById("carouselImages")
+  if (carouselImagesEl) {
+    let startX = 0, startY = 0, isDragging = false, locked = false, isHoriz = false
+
+    carouselImagesEl.addEventListener("touchstart", e => {
+      const imgs = document.querySelectorAll(".carousel-image")
+      if (imgs.length <= 1) return
+      startX = e.touches[0].clientX
+      startY = e.touches[0].clientY
+      isDragging = true; locked = false; isHoriz = false
+      carouselImagesEl.classList.add("no-transition")
+    }, { passive: true })
+
+    carouselImagesEl.addEventListener("touchmove", e => {
+      if (!isDragging) return
+      const dx = e.touches[0].clientX - startX
+      const dy = e.touches[0].clientY - startY
+      if (!locked) {
+        if (Math.abs(dx) > 8 || Math.abs(dy) > 8) {
+          locked = true
+          isHoriz = Math.abs(dx) > Math.abs(dy)
+        }
+        return
+      }
+      if (!isHoriz) { isDragging = false; carouselImagesEl.classList.remove("no-transition"); return }
+
+      const imgs = document.querySelectorAll(".carousel-image")
+      const w = carouselImagesEl.offsetWidth
+      // Move current image
+      const cur = imgs[currentImageIndex]
+      if (cur) { cur.style.transform = `translateX(${dx}px)`; cur.style.opacity = "1" }
+      // Peek adjacent image
+      if (dx < 0) {
+        const ni = (currentImageIndex + 1) % imgs.length
+        if (imgs[ni]) { imgs[ni].style.transform = `translateX(${w + dx}px)`; imgs[ni].style.opacity = "1" }
+      } else {
+        const pi = (currentImageIndex - 1 + imgs.length) % imgs.length
+        if (imgs[pi]) { imgs[pi].style.transform = `translateX(${-w + dx}px)`; imgs[pi].style.opacity = "1" }
+      }
+    }, { passive: true })
+
+    carouselImagesEl.addEventListener("touchend", e => {
+      if (!isDragging || !isHoriz) { isDragging = false; carouselImagesEl.classList.remove("no-transition"); return }
+      isDragging = false
+      carouselImagesEl.classList.remove("no-transition")
+      const dx = e.changedTouches[0].clientX - startX
+      const w = carouselImagesEl.offsetWidth
+      const imgs = document.querySelectorAll(".carousel-image")
+
+      if (Math.abs(dx) > w * 0.2) {
+        // Commit slide
+        if (dx < 0) goToImage((currentImageIndex + 1) % imgs.length, 'next')
+        else goToImage((currentImageIndex - 1 + imgs.length) % imgs.length, 'prev')
+      } else {
+        // Snap back — clean up inline styles
+        imgs.forEach((img, i) => {
+          img.style.transform = ""
+          img.style.opacity = ""
+          if (i === currentImageIndex) { img.classList.add("active") }
+          else { img.classList.remove("active") }
+        })
+      }
+    }, { passive: true })
+  }
+
+  // ---- Product-level swipe (swipe on card content to go to next/prev product) ----
+  const detailContent = modal.querySelector(".product-detail-content")
+  if (detailContent) {
+    let pStartX = 0, pStartY = 0, pDragging = false, pLocked = false, pIsHoriz = false
+
+    detailContent.addEventListener("touchstart", e => {
+      pStartX = e.touches[0].clientX
+      pStartY = e.touches[0].clientY
+      pDragging = true; pLocked = false; pIsHoriz = false
+    }, { passive: true })
+
+    detailContent.addEventListener("touchmove", e => {
+      if (!pDragging) return
+      const dx = e.touches[0].clientX - pStartX
+      const dy = e.touches[0].clientY - pStartY
+      if (!pLocked) {
+        if (Math.abs(dx) > 10 || Math.abs(dy) > 10) {
+          pLocked = true
+          pIsHoriz = Math.abs(dx) > Math.abs(dy)
+        }
+      }
+    }, { passive: true })
+
+    detailContent.addEventListener("touchend", e => {
+      if (!pDragging || !pIsHoriz) { pDragging = false; return }
+      pDragging = false
+      const dx = e.changedTouches[0].clientX - pStartX
+      if (Math.abs(dx) < 60) return // minimum swipe distance
+
+      // Get the current product list (filtered)
+      const currentProducts = getFilteredProducts()
+      if (!currentProducts || currentProducts.length <= 1 || !currentProduct) return
+
+      const currentIdx = currentProducts.findIndex(p => p.slug === currentProduct.slug)
+      if (currentIdx === -1) return
+
+      let targetIdx
+      if (dx < 0) {
+        // Swipe left → next product
+        targetIdx = (currentIdx + 1) % currentProducts.length
+      } else {
+        // Swipe right → prev product
+        targetIdx = (currentIdx - 1 + currentProducts.length) % currentProducts.length
+      }
+
+      openModal(currentProducts[targetIdx])
+    }, { passive: true })
   }
 
   // Event listeners
@@ -360,6 +509,61 @@ function initializeProductDetailModal() {
       e.preventDefault()
       e.stopPropagation()
       closeModal()
+    })
+  }
+
+  // Next/Prev Product Navigation
+  function navigateProduct(direction) {
+    const currentProducts = getFilteredProducts()
+    if (!currentProducts || currentProducts.length <= 1 || !currentProduct) return
+
+    const currentIdx = currentProducts.findIndex(p => p.slug === currentProduct.slug)
+    if (currentIdx === -1) return
+
+    let targetIdx
+    if (direction === 'next') {
+      targetIdx = (currentIdx + 1) % currentProducts.length
+    } else {
+      targetIdx = (currentIdx - 1 + currentProducts.length) % currentProducts.length
+    }
+    
+    openModal(currentProducts[targetIdx])
+  }
+
+  const navPrevBtn = document.getElementById("modalProductPrev")
+  const navNextBtn = document.getElementById("modalProductNext")
+  const navPrevGlobalBtn = document.getElementById("modalProductPrevGlobal")
+  const navNextGlobalBtn = document.getElementById("modalProductNextGlobal")
+
+  if (navPrevBtn) {
+    navPrevBtn.addEventListener("click", (e) => {
+      e.preventDefault()
+      e.stopPropagation()
+      navigateProduct('prev')
+    })
+  }
+
+  if (navNextBtn) {
+    navNextBtn.addEventListener("click", (e) => {
+      e.preventDefault()
+      e.stopPropagation()
+      navigateProduct('next')
+    })
+  }
+  
+  if (navPrevGlobalBtn) {
+    navPrevGlobalBtn.addEventListener("click", (e) => {
+      e.preventDefault()
+      e.stopPropagation()
+      navigateProduct('prev')
+    })
+  }
+
+  if (navNextGlobalBtn) {
+    navNextGlobalBtn.addEventListener("click", (e) => {
+      e.preventDefault()
+      e.stopPropagation()
+      navigateProduct('next')
     })
   }
 
@@ -398,6 +602,7 @@ function initializeProductDetailModal() {
     } else if (e.key === "ArrowRight") {
       nextImage()
     }
+
   })
 }
 
@@ -534,6 +739,28 @@ function selectCategory(categorySlug, options = {}) {
   loadProducts()
 }
 
+// Returns the currently filtered product list (same logic as loadProducts)
+function getFilteredProducts() {
+  const searchInput = document.getElementById("searchInput")
+  const searchTerm = searchInput && searchInput.value.trim() ? searchInput.value.toLowerCase().trim() : ""
+
+  if (searchTerm) {
+    return allProducts.filter((product) => {
+      const matchName = product.name.toLowerCase().includes(searchTerm);
+      const matchBrand = product.brand && product.brand.toLowerCase().includes(searchTerm);
+      const matchTags = product.tags && product.tags.some(t => {
+        const lowerT = t.toLowerCase();
+        if (searchTerm === 'egg' && lowerT.includes('eggless')) return false;
+        return lowerT.includes(searchTerm);
+      });
+      return matchName || matchBrand || matchTags;
+    });
+  } else if (currentCategory !== "all") {
+    return allProducts.filter((product) => product.category === currentCategory)
+  }
+  return allProducts
+}
+
 function loadProducts() {
   const productsGrid = document.getElementById("productsGrid")
   if (!productsGrid) return
@@ -545,7 +772,16 @@ function loadProducts() {
 
   // If searching, search across all categories; otherwise filter by selected category
   if (searchTerm) {
-    filteredProducts = allProducts.filter((product) => product.name.toLowerCase().includes(searchTerm))
+    filteredProducts = allProducts.filter((product) => {
+      const matchName = product.name.toLowerCase().includes(searchTerm);
+      const matchBrand = product.brand && product.brand.toLowerCase().includes(searchTerm);
+      const matchTags = product.tags && product.tags.some(t => {
+        const lowerT = t.toLowerCase();
+        if (searchTerm === 'egg' && lowerT.includes('eggless')) return false;
+        return lowerT.includes(searchTerm);
+      });
+      return matchName || matchBrand || matchTags;
+    });
   } else if (currentCategory !== "all") {
     filteredProducts = allProducts.filter((product) => product.category === currentCategory)
   }
@@ -571,7 +807,8 @@ function loadProducts() {
            if (product.brand) tagsHtml += `<span class="product-tag brand-tag">${product.brand}</span>`;
            if (product.tags) {
              product.tags.forEach(t => {
-               if (t.toLowerCase() !== 'gluten free') {
+               const lowerT = t.toLowerCase();
+               if (lowerT !== 'gluten free') {
                  tagsHtml += `<span class="product-tag">${t}</span>`;
                }
              });

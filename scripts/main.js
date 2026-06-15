@@ -167,7 +167,7 @@ function showMaintenanceNotice() {
 // Load products data from JSON
 async function loadProductsData() {
   try {
-    const response = await fetch("data/products.json")
+    const response = await fetch("data/products.json?v=" + new Date().getTime())
     productsData = await response.json()
     window.productsData = productsData // Make it globally available
   } catch (error) {
