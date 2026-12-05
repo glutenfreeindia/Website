@@ -2,17 +2,29 @@
 
 let productsData = null
 
+// Dynamically inject cart.css so it's available on every page
+;(function () {
+  if (!document.querySelector('link[href*="cart.css"]')) {
+    const link = document.createElement('link')
+    link.rel = 'stylesheet'
+    link.href = 'styles/cart.css'
+    document.head.appendChild(link)
+  }
+})()
+
 document.addEventListener("DOMContentLoaded", () => {
   // Load products data first
   loadProductsData().then(() => {
     // Load header and footer
     loadHeader()
     loadFooter()
+    window.dispatchEvent(new Event("catalog-ready"))
   })
 
   // Header scroll effect
   window.addEventListener("scroll", () => {
     const header = document.querySelector(".header")
+    if (!header) return
     if (window.scrollY > 100) {
       header.classList.add("scrolled")
     } else {
@@ -188,9 +200,12 @@ function loadHeader() {
             <header class="header">
                 <div class="container">
                     <div class="header-content">
-                        <button class="back-button" id="backButton" onclick="window.history.back()">
-                            <i class="fas fa-arrow-left"></i>
+                        <button class="menu-toggle" id="menuToggle">
+                            <span></span>
+                            <span></span>
+                            <span></span>
                         </button>
+
                         <a href="index.html" class="logo">
                             <img src="logo.png" alt="Gluten Free India Logo">
                             <span class="logo-text">Gluten Free India</span>
@@ -209,31 +224,37 @@ function loadHeader() {
                                 </li>
                                 <li><a href="about.html" class="nav-link ${currentPage === "about.html" ? "active" : ""}">About Us</a></li>
                                 <li><a href="contact.html" class="nav-link ${currentPage === "contact.html" ? "active" : ""}">Contact</a></li>
+                                <li class="nav-cart-mobile-only"><a href="cart.html" class="nav-link ${currentPage === "cart.html" ? "active" : ""}"><i class="fas fa-shopping-cart"></i> Cart<span class="cart-nav-count"></span></a></li>
                             </ul>
                         </nav>
 
-                        <div class="contact-info">
-                            <a href="https://wa.me/919871124465" target="_blank" class="contact-whatsapp">
-                                <i class="fab fa-whatsapp"></i>
-                                <span>+91-9871124465</span>
-                            </a>
-                            <a href="https://maps.app.goo.gl/D6g1eMd2KnswvQMr9" target="_blank" class="contact-location">
-                                <i class="fas fa-map-marker-alt"></i>
-                                <span>Location</span>
+                        <div class="header-actions">
+                            <div class="contact-info">
+                                <a href="cart.html" class="nav-cart-btn nav-cart-desktop" id="navCartBtnDesktop" title="View Cart">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    <span class="cart-label">Cart</span>
+                                    <span class="cart-badge" style="display:none;">0</span>
+                                </a>
+                                <a href="https://wa.me/919871124465" target="_blank" class="contact-whatsapp">
+                                    <i class="fab fa-whatsapp"></i>
+                                    <span>9871124465</span>
+                                </a>
+                                <a href="https://maps.app.goo.gl/D6g1eMd2KnswvQMr9" target="_blank" class="contact-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Location</span>
+                                </a>
+                            </div>
+                            <a href="cart.html" class="nav-cart-btn nav-cart-mobile" id="navCartBtnMobile" title="View Cart">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-badge" style="display:none;">0</span>
                             </a>
                         </div>
-
-                        <button class="menu-toggle" id="menuToggle">
-                            <span></span>
-                            <span></span>
-                            <span></span>
-                        </button>
                     </div>
                 </div>
                 <div class="mobile-contact-bar">
                     <a href="tel:+919871124465">
                         <i class="fas fa-phone"></i>
-                        <span>+91-9871124465</span>
+                        <span>9871124465</span>
                     </a>
                     <a href="https://maps.app.goo.gl/D6g1eMd2KnswvQMr9" target="_blank">
                         <i class="fas fa-map-marker-alt"></i>
@@ -246,35 +267,12 @@ function loadHeader() {
     // Load categories dropdown after header is created
     loadCategoriesDropdown()
 
-    // Re-initialize mobile menu after header is loaded
-    setTimeout(() => {
-      initializeMobileMenu()
-      initializeBackButton()
-    }, 100)
+    initializeMobileMenu()
+    window.GFICart?.updateCartBadge()
   }
 }
 
-// Initialize back button (mobile only, not on home page)
-function initializeBackButton() {
-  const backButton = document.getElementById("backButton")
-  const currentPage = window.location.pathname.split("/").pop() || "index.html"
-  
-  if (backButton) {
-    function updateBackButton() {
-      if (currentPage !== "index.html" && window.innerWidth <= 768) {
-        backButton.classList.add("show")
-      } else {
-        backButton.classList.remove("show")
-      }
-    }
 
-    // Initial check
-    updateBackButton()
-
-    // Handle window resize
-    window.addEventListener("resize", updateBackButton)
-  }
-}
 
 // Load categories for dropdown
 function loadCategoriesDropdown() {

@@ -14,6 +14,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="styles/main.css">
     <link rel="stylesheet" href="styles/products.css">
+    <link rel="stylesheet" href="styles/cart.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     
@@ -123,16 +124,33 @@
                 <div class="product-detail-bottom-actions">
                     <div class="product-detail-separator product-detail-separator-bottom"></div>
                     <div class="product-variants" id="productDetailVariants"></div>
-                    <a href="#" class="whatsapp-btn product-detail-order-btn" id="productDetailOrderBtn" target="_blank">
-                        <i class="fab fa-whatsapp"></i>
-                        Order on WhatsApp
-                    </a>
+                    <div class="modal-add-to-cart-row">
+                        <a href="#" class="product-detail-order-btn" id="productDetailOrderBtn" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Order on WhatsApp</span>
+                        </a>
+                        <div class="modal-qty-stepper" id="modalQtyStepper">
+                            <button class="modal-qty-btn" id="modalQtyMinus" aria-label="Decrease">−</button>
+                            <span class="modal-qty-val" id="modalQtyVal">1</span>
+                            <button class="modal-qty-btn" id="modalQtyPlus" aria-label="Increase">+</button>
+                        </div>
+                        <button class="modal-cart-btn" id="modalAddToCartBtn" title="Add to Cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Add to Cart
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
 
+    <!-- Floating WhatsApp CTA (mobile) -->
+    <a href="https://api.whatsapp.com/send?phone=919871124465&text=Hello%2C%20I%20would%20like%20to%20place%20an%20order" target="_blank" class="floating-whatsapp" aria-label="Order on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
     <script src="scripts/main.js"></script>
+    <script src="scripts/cart.js"></script>
     <script src="scripts/products.js"></script>
 </body>
 </html>

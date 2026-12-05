@@ -182,12 +182,17 @@ body {
   background: var(--primary-gradient-light);
   color: var(--primary-color);
 }
+.header .container {
+  max-width: 1500px;
+  padding: 0 2rem;
+}
+
 .header-content {
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
   height: 70px;
-  gap: 2rem;
+  gap: 1.5rem;
   padding: 0;
 }
 
@@ -196,38 +201,19 @@ body {
   align-items: center;
   gap: 0.5rem;
   justify-self: end;
-  margin-right: -0.5rem;
 }
 
-.back-button {
+/* Menu toggle - hidden on desktop, shown on mobile */
+.menu-toggle {
   display: none;
-  background: var(--primary-gradient);
-  color: white;
+  flex-direction: column;
+  background: none;
   border: none;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
   cursor: pointer;
+  padding: 8px;
+  border-radius: var(--border-radius-sm);
   transition: all 0.3s ease;
-  align-items: center;
-  justify-content: center;
-  font-size: 1rem;
-  box-shadow: var(--shadow-md);
-  flex-shrink: 0;
-  padding: 0;
-}
-
-.back-button.show {
-  display: flex;
-}
-
-.back-button:hover {
-  transform: scale(1.1);
-  box-shadow: var(--shadow-lg);
-}
-
-.back-button i {
-  color: white;
+  justify-self: start;
 }
 
 .logo {
@@ -424,18 +410,7 @@ body {
   box-shadow: var(--shadow-sm);
 }
 
-.menu-toggle {
-  display: none;
-  flex-direction: column;
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 8px;
-  justify-self: end;
-  border-radius: var(--border-radius-sm);
-  transition: all 0.3s ease;
-}
-
+/* menu-toggle hover + span + active states (definition moved above) */
 .menu-toggle:hover {
   background: var(--primary-gradient-light);
 }
@@ -559,17 +534,17 @@ body {
 
 @media (min-width: 769px) {
   .page-header {
-    padding: 0px 0 110px;
-    min-height: 300px;
+    padding: 0px 0 70px;
+    min-height: 200px;
   }
 
   .page-header h1 {
-    font-size: 3.2rem;
-    margin-bottom: 1rem;
+    font-size: 2.2rem;
+    margin-bottom: 0.6rem;
   }
 
   .page-header p {
-    font-size: 1.2rem;
+    font-size: 1rem;
   }
 }
 
@@ -1083,40 +1058,42 @@ body {
     height: 60px;
   }
 
+  .header .container {
+    padding: 0;
+  }
+
   .header-content {
     grid-template-columns: auto 1fr auto;
-    gap: 0.75rem;
+    gap: 0.5rem;
     height: 60px;
-    padding: 0 1rem;
+    padding: 0 12px;
   }
 
-  .back-button {
-    display: none;
-    justify-self: start;
-  }
-
-  .back-button.show {
+  /* Hamburger on left */
+  .menu-toggle {
     display: flex;
+    justify-self: start;
+    order: -1;
   }
 
+  /* Logo centered */
   .logo {
     justify-self: center;
   }
 
+  /* Nav hidden on mobile */
   .nav {
     display: none;
   }
 
+  /* Desktop contact info hidden */
   .contact-info {
     display: none;
   }
 
-  .menu-toggle {
+  /* Header-actions becomes the right column with just cart */
+  .header-actions {
     justify-self: end;
-  }
-
-  .header-content:has(.back-button.show) {
-    grid-template-columns: auto 1fr auto;
   }
 
   .page-header {
@@ -1171,7 +1148,7 @@ body {
     border-radius: 0 0 var(--border-radius) var(--border-radius);
     padding: 1rem;
     z-index: 1000;
-    margin-top: 40px;
+    margin-top: 34px;
   }
 
   .nav-list {
@@ -1179,33 +1156,26 @@ body {
     gap: 0;
   }
 
-  .menu-toggle {
-    display: flex;
-  }
+
 
   .logo-text {
     font-size: 1.1rem;
   }
-
-  .contact-info {
-    display: none;
-  }
-
   .mobile-contact-bar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     background: var(--primary-gradient);
     color: white;
-    padding: 0.8rem 20px;
-    font-size: 0.8rem;
-    font-weight: 700;
+    padding: 0.55rem 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
     position: fixed;
     top: 60px;
     left: 0;
     right: 0;
     z-index: 999;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
   }
 
   .mobile-contact-bar a {
@@ -1455,4 +1425,53 @@ body {
 .share-close:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
+}
+
+/* ─── Floating WhatsApp CTA (global) ────────────────────────────── */
+.floating-whatsapp {
+  position: fixed;
+  bottom: 24px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  background: #25D366;
+  color: white;
+  border-radius: 50%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.65rem;
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.45);
+  z-index: 900;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.floating-whatsapp:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 28px rgba(37, 211, 102, 0.55);
+}
+
+@media (max-width: 768px) {
+  .floating-whatsapp {
+    display: flex;
+  }
+}
+
+body.modal-open .floating-whatsapp {
+  display: none;
+}
+
+/* Shared banner below the fixed navigation. */
+.page-header {
+  margin-top: 70px;
+  min-height: 180px;
+  padding: 28px 0;
+  justify-content: center;
+  align-items: center;
+}
+.page-header h1 { margin: 0 0 6px; line-height: 1.15; }
+.page-header p { margin: 0; line-height: 1.45; }
+@media (max-width: 768px) {
+  .page-header { margin-top: 100px; min-height: 146px; padding: 20px 0; }
 }

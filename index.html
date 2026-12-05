@@ -48,7 +48,7 @@
                     </div>
                     <h1 class="hero-title">India's Best Gluten Free Store</h1>
                     <p class="hero-subtitle">We offer our own healthy and delicious gluten free baked products as well as products from other brands. Based in Delhi NCR.</p>
-                    <p class="hero-description">Experience the finest gluten free cakes, breads, and healthy mixes. Perfect for those with dietary restrictions without compromising on taste.</p>
+
                     <div class="hero-buttons">
                         <a href="products.html" class="btn btn-primary">
                             <span>See Available Products</span>
@@ -77,22 +77,22 @@
                 <div class="hero-slideshow">
                     <div class="slideshow-container">
                         <div class="slide active">
-                            <img src="https://ik.imagekit.io/tc7ehnijm/GFI_Banner1%20(1).png?w=600&h=400&fit=crop" alt="Gluten Free Bread">
+                            <img src="https://ik.imagekit.io/tc7ehnijm/GFI_Banner1%20(1).png?w=600&h=400&fit=crop" alt="Gluten Free Baking">
                         </div>
                         <div class="slide">
-                            <img src="images/JarCakes.jpg" alt="Gluten Free Cakes">
+                            <img src="images/JarCakes.webp" alt="Gluten Free Cakes">
                         </div>
                         <div class="slide">
-                            <img src="images/customCake.jpeg" alt="Gluten Free Breakfast">
+                            <img src="images/customCake.webp" alt="Custom gluten-free celebration cake">
                         </div>
                         <div class="slideshow-controls">
-                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                            <button class="prev-btn" aria-label="Previous photo"><i class="fas fa-chevron-left"></i></button>
                             <div class="slideshow-dots">
                                 <span class="dot active" data-index="0"></span>
                                 <span class="dot" data-index="1"></span>
                                 <span class="dot" data-index="2"></span>
                             </div>
-                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                            <button class="next-btn" aria-label="Next photo"><i class="fas fa-chevron-right"></i></button>
                         </div>
                     </div>
                 </div>
@@ -326,7 +326,13 @@
       }
     }
     </script>
+    <!-- Floating WhatsApp CTA (mobile) -->
+    <a href="https://api.whatsapp.com/send?phone=919871124465&text=Hello%2C%20I%20would%20like%20to%20place%20an%20order" target="_blank" class="floating-whatsapp" aria-label="Order on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
     <script src="scripts/main.js"></script>
+    <script src="scripts/cart.js"></script>
     <script src="scripts/home.js"></script>
 </body>
 </html>
