@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GFI Admin Dashboard</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --purple: #512e72; --purple-light: #6b4c93; --green: #10b981;
+      --red: #ef4444; --bg: #f4f3f8; --card: #fff; --border: #e5e7eb;
+      --text: #1f2937; --muted: #6b7280; --radius: 10px;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); }
+
+    /* Layout */
+    .shell { display: grid; grid-template-columns: 260px 1fr; height: 100vh; overflow: hidden; }
+    .sidebar { background: var(--card); border-right: 1px solid var(--border); display: flex; flex-direction: column; }
+    .sidebar-head { padding: 1.25rem; border-bottom: 1px solid var(--border); }
+    .sidebar-head h1 { font-size: 1.1rem; color: var(--purple); display: flex; align-items: center; gap: .5rem; }
+    .sidebar-head h1 i { font-size: 1rem; }
+
+    .cat-list { flex: 1; overflow-y: auto; padding: .5rem; }
+    .cat-item { padding: .7rem .9rem; border-radius: var(--radius); cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: .88rem; font-weight: 500; margin-bottom: .35rem; transition: all .15s; border: 1.5px solid transparent; }
+    .cat-item:hover { background: #f7f5f9; border-color: var(--border); }
+    .cat-item.active { background: linear-gradient(135deg, var(--purple), var(--purple-light)); color: #fff; border-color: var(--purple); }
+    .cat-item .count { font-size: .75rem; opacity: .7; }
+    .cat-item.active .count { opacity: .9; }
+
+    .sidebar-foot { padding: 1rem; border-top: 1px solid var(--border); }
+    .sidebar-foot button { width: 100%; padding: .65rem; border: none; border-radius: var(--radius); background: var(--green); color: #fff; font-weight: 600; font-size: .85rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: .4rem; }
+    .sidebar-foot button:hover { filter: brightness(1.08); }
+
+    /* Main */
+    .main { overflow-y: auto; padding: 1.75rem 2rem; }
+    .main h2 { font-size: 1.3rem; font-weight: 700; margin-bottom: 1.25rem; display: flex; align-items: center; gap: .5rem; }
+    .main h2 .badge { font-size: .75rem; font-weight: 600; background: var(--purple); color: #fff; padding: 2px 8px; border-radius: 20px; }
+
+    /* Cards grid */
+    .prod-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+    .prod-card { background: var(--card); border: 1.5px solid var(--border); border-radius: 12px; overflow: hidden; transition: all .15s; position: relative; }
+    .prod-card:hover { border-color: var(--purple); box-shadow: 0 4px 20px rgba(81,46,114,.1); transform: translateY(-2px); }
+    .prod-card.dragging { opacity: 0.5; border-color: var(--purple); }
+    .prod-card.drag-over { border: 2px dashed var(--purple); }
+    .grip-handle { position: absolute; top: 8px; left: 8px; width: 30px; height: 30px; background: rgba(255,255,255,0.8); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--muted); cursor: grab; z-index: 10; font-size: .8rem; backdrop-filter: blur(4px); box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .grip-handle:active { cursor: grabbing; }
+    .prod-card-img { height: 160px; background: #f7f5f9; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .prod-card-img img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .prod-card-img .no-img { color: #ccc; font-size: 2rem; }
+    .prod-card-body { padding: .9rem 1rem; }
+    .prod-card-body h3 { font-size: .9rem; font-weight: 600; margin-bottom: .3rem; line-height: 1.3; }
+    .prod-card-body .meta { font-size: .78rem; color: var(--muted); display: flex; gap: .75rem; }
+    .prod-card-actions { padding: .5rem 1rem .75rem; display: flex; gap: .5rem; }
+    .prod-card-actions button { flex: 1; padding: .45rem; border: 1.5px solid var(--border); border-radius: 7px; background: var(--card); font-size: .78rem; font-weight: 600; cursor: pointer; transition: all .15s; display: flex; align-items: center; justify-content: center; gap: .35rem; }
+    .prod-card-actions .edit-btn:hover { border-color: var(--purple); color: var(--purple); background: #f7f5f9; }
+    .prod-card-actions .del-btn:hover { border-color: var(--red); color: var(--red); background: #fef2f2; }
+
+    /* Form Modal */
+    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.4); z-index: 1000; align-items: center; justify-content: center; padding: 1rem; }
+    .modal-overlay.active { display: flex; }
+    .modal { background: var(--card); border-radius: 16px; width: 100%; max-width: 680px; max-height: 90vh; overflow-y: auto; padding: 2rem; box-shadow: 0 20px 60px rgba(0,0,0,.2); }
+    .modal h2 { margin-bottom: 1.5rem; }
+    .modal-close { float: right; background: none; border: none; font-size: 1.1rem; cursor: pointer; color: var(--muted); padding: .25rem; }
+    .modal-close:hover { color: var(--text); }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+    .form-group { margin-bottom: 1rem; }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-group label { display: block; font-size: .82rem; font-weight: 600; margin-bottom: .35rem; color: var(--text); }
+    .form-group input, .form-group textarea, .form-group select {
+      width: 100%; padding: .65rem .8rem; border: 1.5px solid var(--border); border-radius: 8px;
+      font-size: .88rem; font-family: inherit; transition: border-color .15s;
+    }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+      outline: none; border-color: var(--purple); box-shadow: 0 0 0 3px rgba(81,46,114,.08);
+    }
+    .form-group textarea { min-height: 80px; resize: vertical; }
+
+    /* Image uploads */
+    .img-upload-area { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: .75rem; }
+    .img-slot { border: 2px dashed var(--border); border-radius: 10px; height: 140px; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; transition: all .15s; position: relative; overflow: hidden; background: #fafafa; }
+    .img-slot:hover { border-color: var(--purple); background: #f7f5f9; }
+    .img-slot.has-img { border-style: solid; border-color: var(--green); }
+    .img-slot img { width: 100%; height: 100%; object-fit: contain; padding: 8px; }
+    .img-slot .placeholder { text-align: center; color: var(--muted); font-size: .75rem; }
+    .img-slot .placeholder i { font-size: 1.3rem; display: block; margin-bottom: .3rem; opacity: .4; }
+    .img-slot input[type="file"] { display: none; }
+    .img-slot .remove-img { position: absolute; top: 4px; right: 4px; width: 22px; height: 22px; border-radius: 50%; background: var(--red); color: #fff; border: none; font-size: 10px; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity .15s; }
+    .img-slot:hover .remove-img { opacity: 1; }
+    .add-img-slot { border-style: dashed; }
+
+    .form-actions { display: flex; gap: .75rem; margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border); }
+    .btn { padding: .65rem 1.5rem; border: none; border-radius: 8px; font-weight: 600; font-size: .88rem; cursor: pointer; display: flex; align-items: center; gap: .4rem; transition: all .15s; }
+    .btn-save { background: var(--green); color: #fff; }
+    .btn-save:hover { filter: brightness(1.08); }
+    .btn-cancel { background: var(--card); color: var(--muted); border: 1.5px solid var(--border); }
+    .btn-cancel:hover { border-color: var(--text); color: var(--text); }
+    .btn-danger { background: var(--red); color: #fff; }
+
+    /* Toast */
+    .toast { position: fixed; bottom: 1.5rem; right: 1.5rem; background: var(--text); color: #fff; padding: .75rem 1.25rem; border-radius: 10px; font-size: .85rem; font-weight: 500; transform: translateY(80px); opacity: 0; transition: all .3s ease; z-index: 2000; display: flex; align-items: center; gap: .5rem; }
+    .toast.show { transform: translateY(0); opacity: 1; }
+    .toast.success { background: var(--green); }
+    .toast.error { background: var(--red); }
+
+    .empty { text-align: center; padding: 4rem 2rem; color: var(--muted); }
+    .empty i { font-size: 2.5rem; opacity: .3; display: block; margin-bottom: .75rem; }
+  .fa-arrow-up:before{content:'↑'}.fa-arrow-down:before{content:'↓'}.fa-pen:before{content:'✎'}.fa-trash:before{content:'×'}.fa-times:before{content:'×'}.fa-plus:before{content:'+'}.fa-check-circle:before{content:'✓'}.fa-circle:before{content:'●'}.fas{font-style:normal}
+  </style>
+</head>
+<body>
+<div class="shell">
+  <div class="sidebar">
+    <div class="sidebar-head">
+      <h1><i class="fas fa-cog"></i> GFI Admin</h1>
+    </div>
+    <div class="cat-list" id="catList"></div>
+    <div class="sidebar-foot"><form method="post" action="/logout"><button>Sign out</button></form>
+      <button onclick="openCategoryModal()"><i class="fas fa-plus"></i> New Category</button>
+    </div>
+  </div>
+
+  <div class="main" id="mainContent">
+    <div class="empty">
+      <i class="fas fa-arrow-left"></i>
+      <p>Select a category from the sidebar</p>
+    </div>
+  </div>
+</div>
+
+<!-- Product Modal -->
+<div class="modal-overlay" id="productModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeProductModal()">&times;</button>
+    <h2 id="productModalTitle">Add Product</h2>
+    <div class="form-row">
+      <div class="form-group"><label>Product Name *</label><input id="pName" placeholder="e.g. Chocolate Chip Muffins"></div>
+      <div class="form-group"><label>Slug *</label><input id="pSlug" placeholder="auto-generated"></div>
+    </div>
+    <div class="form-group full">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+        <label style="margin: 0;">Pricing & Variants</label>
+        <button type="button" class="btn btn-save" style="padding: 0.35rem 0.75rem; font-size: 0.8rem;" onclick="addVariantRow()">
+            <i class="fas fa-plus"></i> Add Variant
+        </button>
+      </div>
+      <div id="variantsContainer" style="display: flex; flex-direction: column; gap: 0.75rem;"></div>
+      <small style="color: var(--muted); display: block; margin-top: 0.5rem;">If adding multiple variants, the first one will be the default.</small>
+      <input type="hidden" id="pPrice">
+      <input type="hidden" id="pWeight">
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>Brand</label><input id="pBrand" placeholder="e.g. Gluten Free India"></div>
+      <div class="form-group"><label>Tags (comma separated)</label><input id="pTags" placeholder="e.g. Gluten Free, Vegan"></div>
+    </div>
+    <div class="form-group full"><label>Description</label><textarea id="pDesc" placeholder="Product description (optional)"></textarea></div>
+    <div class="form-group full"><label>Ingredients</label><textarea id="pIngredients" placeholder="Product ingredients (optional)"></textarea></div>
+    <div class="form-group full" style="display: flex; align-items: center; gap: 0.5rem; margin-top: 0.5rem;">
+      <input type="checkbox" id="pVerified" style="width: auto;">
+      <label for="pVerified" style="margin: 0; font-weight: 600;">100% Verified Info</label>
+    </div>
+    <div class="form-group full">
+      <label>Product Images</label>
+      <div class="img-upload-area" id="imgUploadArea"></div>
+    </div>
+    <div class="form-actions">
+      <button class="btn btn-save" onclick="saveProduct()"><i class="fas fa-check"></i> Save</button>
+      <button class="btn btn-cancel" onclick="closeProductModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- Category Modal -->
+<div class="modal-overlay" id="categoryModal">
+  <div class="modal" style="max-width:440px">
+    <button class="modal-close" onclick="closeCategoryModal()">&times;</button>
+    <h2 id="catModalTitle">New Category</h2>
+    <div class="form-group"><label>Category Name *</label><input id="cName" placeholder="e.g. Our Bakery Delights"></div>
+    <div class="form-group"><label>Slug *</label><input id="cSlug" placeholder="auto-generated"></div>
+    <div class="form-group"><label>Category Image URL</label><input id="cImage" placeholder="images/example.webp"></div>
+    <div class="form-actions">
+      <button class="btn btn-save" onclick="saveCategory()"><i class="fas fa-check"></i> Save</button>
+      <button class="btn btn-cancel" onclick="closeCategoryModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+let data = { categories: [] };
+let activeCatIdx = 'all';
+let catalogVersion;
+let editingProductIdx = null;
+let productImages = []; // array of image path strings for the product being edited
+
+// ---- Init ----
+async function init() {
+  const res = await fetch('/api/products');
+  if (!res.ok) throw new Error('Could not load catalog');
+  catalogVersion = res.headers.get('X-Catalog-Version');
+  data = await res.json();
+  renderCategories();
+}
+
+// ---- Render ----
+function renderCategories() {
+  const list = document.getElementById('catList');
+  let html = `
+    <div class="cat-item ${activeCatIdx === 'all' ? 'active' : ''}" onclick="selectCategory('all')">
+      <span>All Products</span>
+      <span class="count">${data.categories.reduce((acc, cat) => acc + cat.products.length, 0)}</span>
+    </div>
+  `;
+  html += data.categories.map((c, i) => `
+    <div class="cat-item ${i === activeCatIdx ? 'active' : ''}" onclick="selectCategory(${i})">
+      <span>${escapeHtml(c.name)}</span>
+      <span class="count">${c.products.length}</span>
+    </div>
+  `).join('');
+  list.innerHTML = html;
+  if (activeCatIdx !== null) renderProducts();
+}
+
+function selectCategory(idx) {
+  activeCatIdx = idx;
+  renderCategories();
+}
+
+function renderProducts() {
+  const main = document.getElementById('mainContent');
+
+  if (activeCatIdx === 'all') {
+    const allProducts = [];
+    data.categories.forEach((c, cIdx) => {
+      c.products.forEach((p, pIdx) => {
+        allProducts.push({ p, cIdx, pIdx, catName: c.name });
+      });
+    });
+
+    main.innerHTML = `
+      <h2>All Products <span class="badge">${allProducts.length}</span></h2>
+      <div style="margin-bottom:1rem; display:flex; gap:.5rem; align-items: center;">
+        <input type="text" id="searchInput" placeholder="Search all products..." onkeyup="filterProducts()" style="padding: .4rem .8rem; border-radius: 6px; border: 1.5px solid var(--border); font-family: inherit; width: 300px;">
+      </div>
+      <div class="prod-grid">
+        ${allProducts.map(({ p, cIdx, pIdx, catName }) => {
+          let dotHtml = '';
+          if (p.weight && p.price && p.description && p.ingredients) {
+            dotHtml = '<i class="fas fa-circle" style="color: orange; font-size: 8px; vertical-align: middle; margin-left: 6px;" title="All fields filled"></i>';
+          } else if (p.weight && p.price && p.description && !p.ingredients) {
+            dotHtml = '<i class="fas fa-circle" style="color: #2196F3; font-size: 8px; vertical-align: middle; margin-left: 6px;" title="Missing Ingredients"></i>';
+          }
+          return `
+          <div class="prod-card" data-name="${escapeHtml((p.name || '').toLowerCase())}" style="cursor: pointer;">
+            <div class="prod-card-img" onclick="openProductModalGlobal(${cIdx}, ${pIdx})">
+              ${p.image ? `<img src="/${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}">` : '<i class="fas fa-image no-img"></i>'}
+            </div>
+            <div class="prod-card-body" onclick="openProductModalGlobal(${cIdx}, ${pIdx})">
+              <h3>
+                ${escapeHtml(p.name)}
+                ${dotHtml}
+                ${p.verified ? '<i class="fas fa-check-circle" style="color: var(--green); font-size: 11px; vertical-align: middle; margin-left: 4px;" title="100% Verified Info"></i>' : ''}
+              </h3>
+              <div class="meta" style="color: #888; font-size: 0.75rem; margin-top: 4px; display: block;">${escapeHtml(catName)}</div>
+              <div class="meta">
+                ${p.price ? `<span>${escapeHtml(p.price.split(',').map(x => { let v = x.trim().replace(/\\.00(?!\\d)/g, ''); return v ? (/^\d/.test(v) ? '₹' + v : v) : ''; }).join(', '))}</span>` : ''}
+                ${p.weight ? `<span>${escapeHtml(p.weight)}</span>` : ''}
+              </div>
+            </div>
+          </div>
+          `;
+        }).join('')}
+      </div>
+    `;
+    return;
+  }
+
+  const cat = data.categories[activeCatIdx];
+  if (!cat) return;
+  main.innerHTML = `
+    <h2>${escapeHtml(cat.name)} <span class="badge">${cat.products.length}</span></h2>
+    <div style="margin-bottom:1rem; display:flex; gap:.5rem; align-items: center;">
+      <button class="btn btn-save" onclick="openProductModal()"><i class="fas fa-plus"></i> Add Product</button>
+      <button class="btn btn-cancel" onclick="editCategoryModal(${activeCatIdx})"><i class="fas fa-pen"></i> Edit Category</button>
+      <button class="btn btn-cancel" style="color:var(--red)" onclick="deleteCategory(${activeCatIdx})"><i class="fas fa-trash"></i> Delete Category</button>
+      <input type="text" id="searchInput" placeholder="Search products..." onkeyup="filterProducts()" style="margin-left: auto; padding: .4rem .8rem; border-radius: 6px; border: 1.5px solid var(--border); font-family: inherit;">
+    </div>
+    <div class="prod-grid">
+      ${cat.products.map((p, i) => {
+        let dotHtml = '';
+        if (p.weight && p.price && p.description && p.ingredients) {
+          dotHtml = '<i class="fas fa-circle" style="color: orange; font-size: 8px; vertical-align: middle; margin-left: 6px;" title="All fields filled"></i>';
+        } else if (p.weight && p.price && p.description && !p.ingredients) {
+          dotHtml = '<i class="fas fa-circle" style="color: #2196F3; font-size: 8px; vertical-align: middle; margin-left: 6px;" title="Missing Ingredients"></i>';
+        }
+        return `
+        <div class="prod-card" data-name="${escapeHtml((p.name || '').toLowerCase())}" draggable="true" ondragstart="dragStart(event, ${i})" ondragover="dragOver(event)" ondragleave="dragLeave(event)" ondrop="drop(event, ${i})">
+          <div class="grip-handle" title="Drag to reorder"><i class="fas fa-grip-vertical"></i></div>
+          <div class="prod-card-img" onclick="openProductModal(${i})" style="cursor: pointer;">
+            ${p.image ? `<img src="/${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}">` : '<i class="fas fa-image no-img"></i>'}
+          </div>
+          <div class="prod-card-body" onclick="openProductModal(${i})" style="cursor: pointer;">
+            <h3>
+              ${escapeHtml(p.name)}
+              ${dotHtml}
+              ${p.verified ? '<i class="fas fa-check-circle" style="color: var(--green); font-size: 11px; vertical-align: middle; margin-left: 4px;" title="100% Verified Info"></i>' : ''}
+            </h3>
+            <div class="meta">
+              ${p.price ? `<span>${escapeHtml(p.price.split(',').map(x => { let v = x.trim().replace(/\\.00(?!\\d)/g, ''); return v ? (/^\d/.test(v) ? '₹' + v : v) : ''; }).join(', '))}</span>` : ''}
+              ${p.weight ? `<span>${escapeHtml(p.weight)}</span>` : ''}
+            </div>
+          </div>
+          <div class="prod-card-actions">
+            <button class="edit-btn" onclick="moveProd(${i}, -1)" title="Move Up"><i class="fas fa-arrow-up"></i></button>
+            <button class="edit-btn" onclick="moveProd(${i}, 1)" title="Move Down"><i class="fas fa-arrow-down"></i></button>
+            <button class="edit-btn" onclick="openProductModal(${i})" title="Edit"><i class="fas fa-pen"></i></button>
+            <button class="del-btn" onclick="deleteProduct(${i})" title="Delete"><i class="fas fa-trash"></i></button>
+          </div>
+        </div>
+        `;
+      }).join('')}
+    </div>
+  `;
+}
+
+// ---- Product Modal ----
+function openProductModalGlobal(cIdx, pIdx) {
+  activeCatIdx = cIdx;
+  renderCategories(); // updates the sidebar active state
+  openProductModal(pIdx);
+}
+
+function openProductModal(idx) {
+  editingProductIdx = idx !== undefined ? idx : null;
+  const modal = document.getElementById('productModal');
+  document.getElementById('productModalTitle').textContent = editingProductIdx !== null ? 'Edit Product' : 'Add Product';
+
+  if (editingProductIdx !== null) {
+    const p = data.categories[activeCatIdx].products[editingProductIdx];
+    document.getElementById('pName').value = p.name || '';
+    document.getElementById('pSlug').value = p.slug || '';
+    document.getElementById('pPrice').value = p.price || '';
+    document.getElementById('pWeight').value = p.weight || '';
+    document.getElementById('pBrand').value = p.brand || '';
+    document.getElementById('pTags').value = p.tags ? p.tags.join(', ') : '';
+    document.getElementById('pDesc').value = p.description || '';
+    document.getElementById('pIngredients').value = p.ingredients || '';
+    productImages = [...(p.images || (p.image ? [p.image] : []))];
+    if (p.ingredientsImage && !productImages.includes(p.ingredientsImage)) {
+      productImages.push(p.ingredientsImage);
+    }
+    populateVariants(p.price || '', p.weight || '');
+    document.getElementById('pVerified').checked = !!p.verified;
+  } else {
+    document.getElementById('pName').value = '';
+    document.getElementById('pSlug').value = '';
+    document.getElementById('pPrice').value = '';
+    document.getElementById('pWeight').value = '';
+    document.getElementById('pBrand').value = '';
+    document.getElementById('pTags').value = '';
+    document.getElementById('pDesc').value = '';
+    document.getElementById('pIngredients').value = '';
+    productImages = [];
+    populateVariants('', '');
+    document.getElementById('pVerified').checked = false;
+  }
+
+  renderImageSlots();
+  modal.classList.add('active');
+
+  // Auto-slug
+  document.getElementById('pName').oninput = () => {
+    if (editingProductIdx === null) {
+      document.getElementById('pSlug').value = slugify(document.getElementById('pName').value);
+    }
+  };
+}
+
+function closeProductModal() {
+  document.getElementById('productModal').classList.remove('active');
+  editingProductIdx = null;
+  productImages = [];
+}
+
+function renderImageSlots() {
+  const area = document.getElementById('imgUploadArea');
+  area.innerHTML = productImages.map((src, i) => `
+    <div class="img-slot has-img">
+      <img src="/${escapeHtml(src)}" alt="Image ${i+1}">
+      <button class="remove-img" onclick="removeImage(${i})" title="Remove image"><i class="fas fa-times"></i></button>
+    </div>
+  `).join('') + `
+    <div class="img-slot add-img-slot" onclick="this.querySelector('input').click()">
+      <div class="placeholder"><i class="fas fa-plus"></i>Add image</div>
+      <input type="file" accept="image/*" onchange="uploadImage(event)">
+    </div>
+  `;
+}
+
+function removeImage(idx) {
+  productImages.splice(idx, 1);
+  renderImageSlots();
+}
+
+async function uploadImage(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const slug = document.getElementById('pSlug').value || 'product';
+  const fd = new FormData();
+  fd.append('image', file);
+  fd.append('slug', slug);
+  fd.append('imageIndex', String(productImages.length));
+  try {
+    const res = await fetch('/api/upload', { method: 'POST', body: fd });
+    const result = await res.json();
+    if (result.success) {
+      productImages.push(result.path);
+      renderImageSlots();
+      toast('Image committed. Preview appears after Pages publishes.', 'success');
+    } else {
+      toast('Upload failed', 'error');
+    }
+  } catch (e) {
+    toast('Upload error: ' + e.message, 'error');
+  }
+}
+
+async function saveProduct() {
+  gatherVariants();
+  const name = document.getElementById('pName').value.trim();
+  const slug = document.getElementById('pSlug').value.trim();
+  if (!name || !slug) return toast('Name and slug are required', 'error');
+
+  const tagsValue = document.getElementById('pTags').value.trim();
+  const tags = tagsValue ? tagsValue.split(',').map(t => t.trim()).filter(t => t) : [];
+
+  const product = {
+    ...(editingProductIdx !== null ? data.categories[activeCatIdx].products[editingProductIdx] : {}),
+    name,
+    slug,
+    image: productImages[0] || '',
+    images: [...productImages],
+    price: document.getElementById('pPrice').value.trim(),
+    weight: document.getElementById('pWeight').value.trim(),
+    brand: document.getElementById('pBrand').value.trim(),
+    tags: tags,
+    description: document.getElementById('pDesc').value.trim(),
+    ingredients: document.getElementById('pIngredients').value.trim(),
+    ingredientsImage: editingProductIdx !== null ? data.categories[activeCatIdx].products[editingProductIdx].ingredientsImage || '' : '',
+    verified: document.getElementById('pVerified').checked
+  };
+
+  if (editingProductIdx !== null) {
+    data.categories[activeCatIdx].products[editingProductIdx] = product;
+  } else {
+    data.categories[activeCatIdx].products.push(product);
+  }
+
+  if (!await saveData()) return;
+  closeProductModal();
+  renderCategories();
+  toast('Product saved!', 'success');
+}
+
+async function deleteProduct(idx) {
+  if (!confirm('Delete this product?')) return;
+  data.categories[activeCatIdx].products.splice(idx, 1);
+  if (!await saveData()) return;
+  renderCategories();
+  toast('Product deleted', 'success');
+}
+
+// ---- Category Modal ----
+let editingCatIdx = null;
+
+function openCategoryModal() {
+  editingCatIdx = null;
+  document.getElementById('catModalTitle').textContent = 'New Category';
+  document.getElementById('cName').value = '';
+  document.getElementById('cSlug').value = '';
+  document.getElementById('cImage').value = '';
+  document.getElementById('categoryModal').classList.add('active');
+  document.getElementById('cName').oninput = () => {
+    document.getElementById('cSlug').value = slugify(document.getElementById('cName').value);
+  };
+}
+
+function editCategoryModal(idx) {
+  editingCatIdx = idx;
+  const cat = data.categories[idx];
+  document.getElementById('catModalTitle').textContent = 'Edit Category';
+  document.getElementById('cName').value = cat.name;
+  document.getElementById('cSlug').value = cat.slug;
+  document.getElementById('cImage').value = cat.image || '';
+  document.getElementById('categoryModal').classList.add('active');
+}
+
+function closeCategoryModal() {
+  document.getElementById('categoryModal').classList.remove('active');
+  editingCatIdx = null;
+}
+
+async function saveCategory() {
+  const name = document.getElementById('cName').value.trim();
+  const slug = document.getElementById('cSlug').value.trim();
+  if (!name || !slug) return toast('Name and slug are required', 'error');
+
+  if (editingCatIdx !== null) {
+    data.categories[editingCatIdx].name = name;
+    data.categories[editingCatIdx].slug = slug;
+    data.categories[editingCatIdx].image = document.getElementById('cImage').value.trim();
+  } else {
+    data.categories.push({ name, slug, image: document.getElementById('cImage').value.trim(), products: [] });
+    activeCatIdx = data.categories.length - 1;
+  }
+
+  if (!await saveData()) return;
+  closeCategoryModal();
+  renderCategories();
+  toast('Category saved!', 'success');
+}
+
+async function deleteCategory(idx) {
+  if (!confirm(`Delete "${data.categories[idx].name}" and all its products?`)) return;
+  data.categories.splice(idx, 1);
+  activeCatIdx = data.categories.length > 0 ? 0 : null;
+  if (!await saveData()) return;
+  renderCategories();
+  if (activeCatIdx === null) {
+    document.getElementById('mainContent').innerHTML = '<div class="empty"><i class="fas fa-arrow-left"></i><p>Select a category</p></div>';
+  }
+  toast('Category deleted', 'success');
+}
+
+// ---- Reordering Logic ----
+let draggedIdx = null;
+
+function dragStart(e, idx) {
+  draggedIdx = idx;
+  e.dataTransfer.effectAllowed = 'move';
+  e.currentTarget.classList.add('dragging');
+}
+
+function dragOver(e) {
+  e.preventDefault();
+  e.currentTarget.classList.add('drag-over');
+}
+
+function dragLeave(e) {
+  e.currentTarget.classList.remove('drag-over');
+}
+
+async function drop(e, dropIdx) {
+  e.preventDefault();
+  e.currentTarget.classList.remove('drag-over');
+  document.querySelectorAll('.prod-card').forEach(c => c.classList.remove('dragging', 'drag-over'));
+  
+  if (draggedIdx === null || draggedIdx === dropIdx) return;
+  
+  const cat = data.categories[activeCatIdx];
+  const item = cat.products.splice(draggedIdx, 1)[0];
+  cat.products.splice(dropIdx, 0, item);
+  
+  renderProducts();
+  if (!await saveData()) return;
+  toast('Order updated');
+}
+
+async function moveProd(idx, dir) {
+  const cat = data.categories[activeCatIdx];
+  if (idx + dir < 0 || idx + dir >= cat.products.length) return;
+  
+  const temp = cat.products[idx];
+  cat.products[idx] = cat.products[idx + dir];
+  cat.products[idx + dir] = temp;
+  
+  renderProducts();
+  if (!await saveData()) return;
+  toast('Order updated');
+}
+
+// ---- Helpers ----
+async function saveData() {
+  document.body.inert = true;
+  try {
+    const res = await fetch('/api/products', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Catalog-Version': catalogVersion },
+      body: JSON.stringify(data)
+    });
+    if (!res.ok) throw new Error((await res.json()).error || 'Save failed');
+    catalogVersion = res.headers.get('X-Catalog-Version');
+    return true;
+  } catch (error) {
+    alert(error.message + ' Reloading the saved catalog.');
+    location.reload();
+    return false;
+  } finally {
+    document.body.inert = false;
+  }
+}
+
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[ch]));
+}
+
+function slugify(str) {
+  return str.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+function filterProducts() {
+  const term = document.getElementById('searchInput').value.toLowerCase();
+  const cards = document.querySelectorAll('.prod-card');
+  cards.forEach(card => {
+    const name = card.getAttribute('data-name') || '';
+    if (name.includes(term)) {
+      card.style.display = 'block';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+
+// ---- Variant UI Logic ----
+function addVariantRow(weight = '', price = '') {
+  const container = document.getElementById('variantsContainer');
+  const row = document.createElement('div');
+  row.className = 'variant-row form-row';
+  row.style.marginBottom = '0';
+  row.innerHTML = `
+    <div class="form-group" style="margin-bottom: 0;">
+        <input type="text" class="variant-weight" placeholder="Weight (e.g. 500g)" value="${escapeHtml(weight)}">
+    </div>
+    <div style="display: flex; gap: 0.5rem; align-items: center;">
+        <div class="form-group" style="margin-bottom: 0; flex: 1;">
+            <input type="text" class="variant-price" placeholder="Price (e.g. ₹500)" value="${escapeHtml(price)}">
+        </div>
+        <button type="button" class="btn btn-cancel" onclick="this.closest('.variant-row').remove()" style="padding: 0; width: 38px; height: 38px; justify-content: center; color: var(--red);">
+            <i class="fas fa-trash"></i>
+        </button>
+    </div>
+  `;
+  container.appendChild(row);
+}
+
+function populateVariants(priceStr = '', weightStr = '') {
+  const container = document.getElementById('variantsContainer');
+  if (!container) return;
+  container.innerHTML = '';
+  const prices = (priceStr || '').split(',').map(p => p.trim());
+  const weights = (weightStr || '').split(',').map(w => w.trim());
+  
+  const maxLen = Math.max(prices.length, weights.length, 1);
+  let hasAdded = false;
+  for (let i = 0; i < maxLen; i++) {
+    if (weights[i] || prices[i]) {
+        addVariantRow(weights[i] || '', prices[i] || '');
+        hasAdded = true;
+    }
+  }
+  if (!hasAdded) {
+    addVariantRow('', '');
+  }
+}
+
+function gatherVariants() {
+  const variantRows = document.querySelectorAll('.variant-row');
+  let priceArr = [];
+  let weightArr = [];
+  variantRows.forEach(row => {
+    const w = row.querySelector('.variant-weight').value.trim();
+    const p = row.querySelector('.variant-price').value.trim();
+    if (w || p) {
+        weightArr.push(w);
+        priceArr.push(p);
+    }
+  });
+  document.getElementById('pPrice').value = priceArr.join(', ');
+  document.getElementById('pWeight').value = weightArr.join(', ');
+}
+
+function toast(msg, type = 'success') {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.className = `toast ${type} show`;
+  setTimeout(() => el.classList.remove('show'), 2500);
+}
+
+init().catch(error => alert(error.message));
+</script>
+</body>
+</html>
