@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: gfi-catalog-admin
+    runtime: node
+    plan: free
+    rootDir: _catalog-admin
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    domains:
+      - admin.glutenfreeindia.com
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: ADMIN_ORIGIN
+        value: https://admin.glutenfreeindia.com
+      - key: GITHUB_CLIENT_ID
+        sync: false
+      - key: GITHUB_CLIENT_SECRET
+        sync: false
+      - key: EDITOR_IDS
+        sync: false
