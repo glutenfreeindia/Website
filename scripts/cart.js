@@ -18,8 +18,13 @@ function getCart() {
 }
 
 function saveCart(cart) {
-  localStorage.setItem(CART_KEY, JSON.stringify(cart))
-  updateCartBadge()
+  try {
+    localStorage.setItem(CART_KEY, JSON.stringify(cart))
+  } catch {
+    alert('Your cart could not be saved. Please allow site storage or order directly on WhatsApp.')
+    return
+  }
+  refreshCart()
 }
 
 function getCartItemCount() {
@@ -95,8 +100,8 @@ function packLabel(size) {
   return Number(grams[1]) % 1000 === 0 ? Number(grams[1]) / 1000 + ' kg' : grams[1] + ' g'
 }
 
-function orderLink(product, weight) {
-  const message = buildWhatsAppMessage([{ ...product, weight, qty: 1 }])
+function orderLink(product, weight = product.weight, qty = 1) {
+  const message = buildWhatsAppMessage([{ ...product, weight, qty }])
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
 }
 
@@ -135,7 +140,14 @@ window.GFICart = {
 }
 
 document.addEventListener('DOMContentLoaded', updateCartBadge)
-window.addEventListener('pageshow', updateCartBadge)
+function refreshCart() {
+  updateCartBadge()
+  window.dispatchEvent(new Event('cart-change'))
+}
+
+window.addEventListener('pageshow', event => {
+  if (event.persisted) refreshCart()
+})
 window.addEventListener('storage', event => {
-  if (event.key === CART_KEY || event.key === null) updateCartBadge()
+  if (event.key === CART_KEY || event.key === null) refreshCart()
 })

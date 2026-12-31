@@ -1,8 +1,6 @@
 document.addEventListener('DOMContentLoaded', renderCartPage)
 window.addEventListener('catalog-ready', renderCartPage)
-window.addEventListener('storage', event => {
-  if (event.key === CART_KEY || event.key === null) renderCartPage()
-})
+window.addEventListener('cart-change', renderCartPage)
 
 const money = new Intl.NumberFormat('en-IN', {
   style: 'currency', currency: 'INR', minimumFractionDigits: 0, maximumFractionDigits: 2,
@@ -57,7 +55,7 @@ function renderCartPage() {
     const product = products.get(item.slug)
     const img = product?.image
     const brand = product?.brand || item.brand
-    const weight = product && packOptions(product).includes(item.weight) ? item.weight : ''
+    const weight = item.weight || (product && !packOptions(product).length ? product.weight : '')
     const price = SHOW_PRODUCT_PRICES ? unitPrice(product, item.weight) : null
     if (price === null) quotedQty += item.qty
     else subtotal += price * item.qty
@@ -79,7 +77,12 @@ function renderCartPage() {
           </div>
         </div>
         <div class="cart-item-controls">
-          <strong class="line-total">${lineTotal}</strong>
+          ${lineTotal ? `<strong class="line-total">${lineTotal}</strong>` : ''}
+          <div class="qty-control">
+            <button class="qty-btn qty-minus" data-key="${escHtml(item.key)}" aria-label="Decrease quantity">−</button>
+            <span class="qty-value" aria-live="polite">${item.qty}</span>
+            <button class="qty-btn qty-plus" data-key="${escHtml(item.key)}" aria-label="Increase quantity">+</button>
+          </div>
           <button class="btn-remove-item" data-key="${escHtml(item.key)}" aria-label="Remove item" title="Remove">
             Remove
           </button>
@@ -137,7 +140,6 @@ function renderCartPage() {
   document.getElementById('clearCartBtn')?.addEventListener('click', () => {
     if (confirm('Remove all items from your cart?')) {
       window.GFICart.clearCart()
-      renderCartPage()
     }
   })
 
@@ -147,13 +149,17 @@ function renderCartPage() {
 
     const key = btn.getAttribute('data-key')
 
-    if (btn.classList.contains('btn-remove-item')) {
-      const cart = window.GFICart.getCart()
-      const item = cart.find(i => i.key === key)
-      if (item && confirm(`Remove "${item.name}" from cart?`)) {
+    const item = window.GFICart.getCart().find(i => i.key === key)
+    if (!item) return
+    const decrease = btn.classList.contains('qty-minus')
+    if (btn.classList.contains('btn-remove-item') || (decrease && item.qty === 1)) {
+      if (confirm(`Remove "${item.name}" from cart?`)) {
         window.GFICart.removeFromCart(key)
-        renderCartPage()
       }
+    } else {
+      window.GFICart.updateQty(key, item.qty + (decrease ? -1 : 1))
+      const selector = decrease ? '.qty-minus' : '.qty-plus'
+      container.querySelector(`${selector}[data-key="${CSS.escape(key)}"]`)?.focus({ preventScroll: true })
     }
   })
 }

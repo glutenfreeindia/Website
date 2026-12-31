@@ -1,31 +1,27 @@
 // Products page JavaScript
 
-let currentCategory = "all"
+let currentCategory = null
 let allProducts = []
 let baseUrl = ""
 
-document.addEventListener("DOMContentLoaded", () => {
-  // Set base URL properly
-  baseUrl = window.location.origin + window.location.pathname.replace(/\/[^/]*$/, "/products.html")
-
-  // Wait for products data to load
-  if (window.productsData) {
-    initializeProductsPage()
-  } else {
-    const checkData = setInterval(() => {
-      if (window.productsData) {
-        initializeProductsPage()
-        clearInterval(checkData)
-      }
-    }, 100)
-  }
-
-  // Handle URL routing
-  handleURLRouting()
-
-  // Initialize product detail modal
+// The catalog, modal and grid must all be ready before processing deep links.
+window.addEventListener("catalog-ready", () => {
+  baseUrl = new URL("products.html", window.location.href).href
   initializeProductDetailModal()
-})
+  initializeProductsPage()
+  window.addEventListener("popstate", handleURLRouting)
+}, { once: true })
+
+function selectedCartItem(cart, product, weight) {
+  const hasPacks = packOptions(product).length > 0
+  return cart.find(item => item.slug === product.slug && (!hasPacks || item.weight === weight))
+}
+
+function changeQuantity(product, weight, delta) {
+  const item = selectedCartItem(window.GFICart.getCart(), product, weight)
+  if (item) window.GFICart.updateQty(item.key, item.qty + delta)
+  else if (delta > 0) window.GFICart.addToCart(product, 1, weight)
+}
 
 function initializeProductDetailModal() {
   const modal = document.getElementById("productDetailModal")
@@ -34,7 +30,8 @@ function initializeProductDetailModal() {
   const productsGrid = document.getElementById("productsGrid")
   let currentImageIndex = 0
   let currentProduct = null
-  let savedScrollY = 0
+  let refreshModal = null
+  window.addEventListener('cart-change', () => refreshModal?.())
 
   if (!modal || !productsGrid) return
 
@@ -89,7 +86,15 @@ function initializeProductDetailModal() {
     }
 
     const sizes = packOptions(product)
-    let currentWeight = sizes[0] || product.weight || ''
+    const selectedPack = window.GFICart.getCart().find(item =>
+      item.slug === product.slug && sizes.includes(item.weight))
+    let currentWeight = selectedPack?.weight || sizes[0] || product.weight || ''
+    if (!sizes.length && currentWeight) {
+      const weight = document.createElement('span')
+      weight.className = 'product-tag'
+      weight.textContent = packLabel(currentWeight)
+      tags.append(weight)
+    }
     const variants = document.getElementById('productDetailVariants')
     variants.replaceChildren()
     variants.classList.toggle('active', sizes.length > 0)
@@ -150,56 +155,71 @@ function initializeProductDetailModal() {
     
     const addButton = document.getElementById('modalAddToCartBtn')
     const orderBtn = document.getElementById('productDetailOrderBtn')
+    const stepper = document.getElementById('modalQtyStepper')
+    const viewCart = document.getElementById('modalViewCart')
+    const plus = document.getElementById('modalQtyPlus')
+    const minus = document.getElementById('modalQtyMinus')
     function syncModalCart() {
       Array.from(variants.children).forEach((button, index) => {
         const selected = sizes[index] === currentWeight
         button.classList.toggle('active', selected)
         button.setAttribute('aria-pressed', String(selected))
       })
-      const added = window.GFICart.getCart().some(item =>
-        item.slug === product.slug && (sizes.length === 0 || item.weight === currentWeight))
-      addButton.disabled = added
-      addButton.textContent = added ? 'Added to cart' : 'Add to cart'
-      orderBtn.href = orderLink(product, currentWeight)
+      const cart = window.GFICart.getCart()
+      const item = selectedCartItem(cart, product, currentWeight)
+      const qty = item?.qty || 0
+      const focused = document.activeElement
+      addButton.hidden = qty > 0
+      stepper.classList.toggle('active', qty > 0)
+      document.getElementById('modalQtyVal').textContent = qty
+      viewCart.hidden = !cart.length
+      viewCart.textContent = `View cart (${cart.reduce((sum, item) => sum + item.qty, 0)})`
+      orderBtn.href = orderLink(product, currentWeight, qty || 1)
+      if (qty && focused === addButton) plus.focus()
+      if (!qty && stepper.contains(focused)) addButton.focus()
     }
-    addButton.onclick = () => {
-      window.GFICart.addToCart(product, 1, currentWeight)
-      syncModalCart()
-      syncGridCard(document.querySelector(`[data-product-slug="${CSS.escape(product.slug)}"]`))
-    }
+    addButton.onclick = plus.onclick = () => changeQuantity(product, currentWeight, 1)
+    minus.onclick = () => changeQuantity(product, currentWeight, -1)
+    refreshModal = syncModalCart
     syncModalCart()
 
     // Update carousel - only show if we have images and more than one image
     updateCarousel(images)
 
-    // Show modal
-    modal.classList.add("active")
-    modal.setAttribute("aria-hidden", "false")
-    savedScrollY = window.scrollY
-    document.body.style.top = `-${savedScrollY}px`
-    document.body.classList.add("modal-open")
-    
+    const alreadyOpen = modal.open
+    if (!alreadyOpen) {
+      document.body.classList.add("modal-open")
+      modal.showModal()
+    }
+    modal.querySelector('.product-detail-card').scrollTop = 0
+    modal.querySelector('.product-detail-scrollable').scrollTop = 0
+
     if (updateUrl) {
       const newUrl = new URL(window.location)
       newUrl.searchParams.set("product", product.slug)
-      window.history.pushState({ modalOpen: true }, "", newUrl)
+      // Browsing adjacent products stays within one dialog history entry.
+      if (alreadyOpen) history.replaceState(history.state, "", newUrl)
+      else history.pushState({ modalOpen: true }, "", newUrl)
     }
   }
 
-  function closeModal(options = {}) {
-    const { updateUrl = true } = options;
-    modal.classList.remove("active")
-    modal.setAttribute("aria-hidden", "true")
+  function closeModal({ updateUrl = true } = {}) {
+    if (!modal.open) return
+    closeShareMenu()
+    modal.close()
     document.body.classList.remove("modal-open")
-    document.body.style.top = ""
-    window.scrollTo(0, savedScrollY)
     currentProduct = null
+    refreshModal = null
     currentImageIndex = 0
-    
+
     if (updateUrl) {
-      const newUrl = new URL(window.location)
-      newUrl.searchParams.delete("product")
-      window.history.pushState({}, "", newUrl)
+      if (history.state?.modalOpen) {
+        history.back()
+      } else {
+        const newUrl = new URL(window.location)
+        newUrl.searchParams.delete("product")
+        history.replaceState(history.state, "", newUrl)
+      }
     }
   }
 
@@ -445,46 +465,14 @@ function initializeProductDetailModal() {
       const dx = e.changedTouches[0].clientX - pStartX
       if (Math.abs(dx) < 60) return // minimum swipe distance
 
-      // Get the current product list (filtered)
-      const currentProducts = getFilteredProducts()
-      if (!currentProducts || currentProducts.length <= 1 || !currentProduct) return
-
-      const currentIdx = currentProducts.findIndex(p => p.slug === currentProduct.slug)
-      if (currentIdx === -1) return
-
-      let targetIdx
-      if (dx < 0) {
-        // Swipe left → next product
-        targetIdx = (currentIdx + 1) % currentProducts.length
-      } else {
-        // Swipe right → prev product
-        targetIdx = (currentIdx - 1 + currentProducts.length) % currentProducts.length
-      }
-
-      openModal(currentProducts[targetIdx])
+      navigateProduct(dx < 0 ? 'next' : 'prev')
     }, { passive: true })
   }
 
-  // Event listeners
-  productsGrid.addEventListener("click", (e) => {
-    const productCard = e.target.closest(".product-card")
-    if (!productCard) return
-
-    const productSlug = productCard.getAttribute("data-product-slug")
-    if (!productSlug) return
-
-    const product = allProducts.find((p) => p.slug === productSlug)
-    if (!product) return
-
-    // Don't open modal if clicking on share button, WhatsApp button, or cart controls
-    if (e.target.closest(".share-btn") || e.target.closest(".whatsapp-btn") || e.target.closest(".btn-add-to-cart") || e.target.closest(".qty-stepper")) {
-      return
-    }
-
-    e.preventDefault()
-    e.stopPropagation()
-
-    openModal(product)
+  modal.addEventListener("cancel", event => {
+    event.preventDefault()
+    if (modal.querySelector('.share-menu')) return closeShareMenu()
+    closeModal()
   })
 
   if (closeBtn) {
@@ -576,11 +564,9 @@ function initializeProductDetailModal() {
 
   // Keyboard navigation
   document.addEventListener("keydown", (e) => {
-    if (!modal.classList.contains("active")) return
+    if (!modal.open) return
 
-    if (e.key === "Escape") {
-      closeModal()
-    } else if (e.key === "ArrowLeft") {
+    if (e.key === "ArrowLeft") {
       prevImage()
     } else if (e.key === "ArrowRight") {
       nextImage()
@@ -602,105 +588,49 @@ function initializeProductsPage() {
     })
   })
 
-  // Load categories sidebar
+  if (!allProducts.length) {
+    document.getElementById("productsGrid").innerHTML = `
+      <div class="empty-state" role="alert">
+        <h3>Products are unavailable right now</h3>
+        <a href="">Try again</a>
+      </div>`
+    return
+  }
+
   loadCategoriesSidebar()
-  updateCategoryTrigger()
-
-  bindGridCartControls()
-  loadProducts()
-
-
-  // Setup search functionality
-  const searchInput = document.getElementById("searchInput")
-  if (searchInput) {
-    searchInput.addEventListener("input", handleSearch)
-  }
-
-  // Initialize mobile dropdown
   initializeMobileDropdown()
-
-  // Check for category parameter in URL
-  const urlParams = new URLSearchParams(window.location.search)
-  const categoryParam = urlParams.get("category")
-  if (categoryParam) {
-    selectCategory(categoryParam, { updateUrl: false })
-  }
-  
-  // Re-run routing strictly after allProducts is hydrated
+  bindGridCartControls()
+  document.getElementById("searchInput")?.addEventListener("input", () => loadProducts(true))
   handleURLRouting()
-}
-
-function initializeMobileDropdown() {
-  const sidebar = document.querySelector(".categories-sidebar")
-  if (!sidebar) return
-
-  // Make the sidebar clickable to toggle dropdown (only on the ::before pseudo-element area)
-  sidebar.addEventListener("click", (e) => {
-    // Don't toggle if clicking on a category item
-    if (e.target.closest(".category-item")) {
-      return
-    }
-
-    // Toggle dropdown only on mobile
-    if (window.innerWidth <= 768) {
-      sidebar.classList.toggle("active")
-      const categoryList = document.getElementById("categoryList")
-      if (categoryList) {
-        categoryList.classList.toggle("active")
-      }
-    }
-  })
-
-  // Close dropdown when clicking outside
-  document.addEventListener("click", (e) => {
-    if (window.innerWidth <= 768 && sidebar && !sidebar.contains(e.target)) {
-      sidebar.classList.remove("active")
-      const categoryList = document.getElementById("categoryList")
-      if (categoryList) {
-        categoryList.classList.remove("active")
-      }
-    }
-  })
 }
 
 function loadCategoriesSidebar() {
   const categoryList = document.getElementById("categoryList")
   if (!categoryList) return
 
-  const allCategoryItem = `
-    <a href="#" class="category-item ${currentCategory === "all" ? "active" : ""}" onclick="selectCategory('all')">
-      All Categories
-    </a>
-  `
-
-  const categoryItems = window.productsData.categories
-    .map(
-      (category) => `
-      <a href="#" class="category-item ${currentCategory === category.slug ? "active" : ""}" onclick="selectCategory('${category.slug}')">
-        ${category.name}
-      </a>
-    `,
-    )
-    .join("")
-
-  categoryList.innerHTML = allCategoryItem + categoryItems
-  updateCategoryTrigger()
+  const categories = [{ name: 'All Categories', slug: 'all' }, ...window.productsData.categories]
+  for (const category of categories) {
+    const link = document.createElement('a')
+    link.className = 'category-item'
+    link.href = category.slug === 'all' ? baseUrl : `${baseUrl}?category=${encodeURIComponent(category.slug)}`
+    link.textContent = category.name
+    link.dataset.category = category.slug
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+      event.preventDefault()
+      selectCategory(category.slug)
+    })
+    categoryList.append(link)
+  }
 }
 
 function selectCategory(categorySlug, options = {}) {
   const { updateUrl = true } = options
   currentCategory = categorySlug
-
-  // Update active state in sidebar
-  document.querySelectorAll(".category-item").forEach((item) => {
-    item.classList.remove("active")
+  if (updateUrl) document.getElementById('searchInput').value = ''
+  document.querySelectorAll(".category-item").forEach(item => {
+    item.classList.toggle("active", item.dataset.category === currentCategory)
   })
-
-  const activeItem = document.querySelector(`[onclick="selectCategory('${categorySlug}')"]`)
-  if (activeItem) {
-    activeItem.classList.add("active")
-  }
-
   updateCategoryTrigger()
 
   // Update URL without page reload - proper URL handling
@@ -720,7 +650,7 @@ function selectCategory(categorySlug, options = {}) {
   }
 
   // Load filtered products
-  loadProducts()
+  loadProducts(updateUrl)
 }
 
 // Returns the currently filtered product list (same logic as loadProducts)
@@ -745,32 +675,13 @@ function getFilteredProducts() {
   return allProducts
 }
 
-// ─── Popular Products Strip ──────────────────────────────────────────────────
-
-function loadProducts() {
+function loadProducts(scrollToResults = false) {
   const productsGrid = document.getElementById("productsGrid")
-  if (!productsGrid) return
-
-  const searchInput = document.getElementById("searchInput")
-  const searchTerm = searchInput && searchInput.value.trim() ? searchInput.value.toLowerCase().trim() : ""
-
-  let filteredProducts = allProducts
-
-  // If searching, search across all categories; otherwise filter by selected category
-  if (searchTerm) {
-    filteredProducts = allProducts.filter((product) => {
-      const matchName = product.name.toLowerCase().includes(searchTerm);
-      const matchBrand = product.brand && product.brand.toLowerCase().includes(searchTerm);
-      const matchTags = product.tags && product.tags.some(t => {
-        const lowerT = t.toLowerCase();
-        if (searchTerm === 'egg' && lowerT.includes('eggless')) return false;
-        return lowerT.includes(searchTerm);
-      });
-      return matchName || matchBrand || matchTags;
-    });
-  } else if (currentCategory !== "all") {
-    filteredProducts = allProducts.filter((product) => product.category === currentCategory)
+  if (scrollToResults && productsGrid.getBoundingClientRect().top < 0) {
+    const headerHeight = document.querySelector('.header')?.offsetHeight || 0
+    window.scrollBy(0, productsGrid.getBoundingClientRect().top - headerHeight - 16)
   }
+  const filteredProducts = getFilteredProducts()
 
   if (filteredProducts.length === 0) {
     productsGrid.innerHTML = `
@@ -786,7 +697,8 @@ function loadProducts() {
   productsGrid.innerHTML = filteredProducts
     .map(
       (product) => {
-        const shortName = product.shortName || product.name;
+        const shortName = product.shortName || product.name
+        const hasPacks = packOptions(product).length > 0
         const tagsHtml = product.brand
           ? `<div class="product-card-tags"><span class="product-tag brand-tag">${product.brand}</span></div>`
           : ''
@@ -800,18 +712,23 @@ function loadProducts() {
         </div>
         <div class="product-info">
           ${tagsHtml}
-          <h3 class="product-name">${shortName}</h3>
+          <h3 class="product-name"><button type="button" class="product-open" aria-haspopup="dialog">${shortName}</button></h3>
           <div class="product-card-actions">
-            <a href="${packOptions(product).length ? '#' : orderLink(product)}"
-               target="_blank" 
-               class="whatsapp-btn"
-               >
+            <a href="${hasPacks ? '?product=' + product.slug : orderLink(product)}"
+               target="_blank" rel="noopener" class="whatsapp-btn" aria-label="Order on WhatsApp">
               <i class="fab fa-whatsapp"></i>
               <span class="order-text">Order</span>
             </a>
-            <button class="btn-add-to-cart" id="cartbtn-${product.slug}" data-slug="${product.slug}" title="Add to Cart">
+            <button class="btn-add-to-cart" id="cartbtn-${product.slug}" data-slug="${product.slug}" title="${hasPacks ? 'Choose pack size' : 'Add to cart'}">
               <i class="fas fa-shopping-cart"></i>
+              <span>Add</span>
             </button>
+            ${hasPacks ? '' : `
+              <div class="qty-stepper" hidden>
+                <button class="qty-step-btn qty-step-minus" aria-label="Decrease quantity">−</button>
+                <span class="qty-step-val" aria-live="polite"></span>
+                <button class="qty-step-btn qty-step-plus" aria-label="Increase quantity">+</button>
+              </div>`}
           </div>
         </div>
       </div>
@@ -819,41 +736,61 @@ function loadProducts() {
     )
     .join("")
 
-  productsGrid.querySelectorAll('.product-card').forEach(card => syncGridCard(card))
+  syncGridCart()
 }
 
-function handleSearch() {
-  loadProducts()
-}
-
-function syncGridCard(card) {
-  if (!card) return
-  const added = window.GFICart.getCart().some(item => item.slug === card.dataset.productSlug)
-  const button = card.querySelector('.btn-add-to-cart')
-  button.title = added ? 'View selection' : 'Add to cart'
-  button.querySelector('i').className = added ? 'fas fa-check' : 'fas fa-shopping-cart'
+function syncGridCart() {
+  const quantities = new Map()
+  for (const item of window.GFICart.getCart()) {
+    quantities.set(item.slug, (quantities.get(item.slug) || 0) + item.qty)
+  }
+  for (const card of document.querySelectorAll('#productsGrid .product-card')) {
+    const qty = quantities.get(card.dataset.productSlug) || 0
+    const previousQty = card.dataset.quantity
+    if (previousQty === String(qty)) continue
+    card.dataset.quantity = qty
+    const button = card.querySelector('.btn-add-to-cart')
+    const stepper = card.querySelector('.qty-stepper')
+    if (!stepper) {
+      // Multiple pack sizes need separate quantities in the dialog.
+      button.classList.toggle('added', qty > 0)
+      button.querySelector('span').textContent = qty ? String(qty) : 'Add'
+      button.title = qty ? `Edit packs (${qty} in cart)` : 'Choose pack size'
+      continue
+    }
+    const focused = document.activeElement
+    button.hidden = qty > 0
+    stepper.hidden = !qty
+    stepper.querySelector('.qty-step-val').textContent = qty
+    card.querySelector('.product-card-actions').classList.toggle('in-cart-mode', qty > 0)
+    if (qty || previousQty !== undefined) {
+      const product = allProducts.find(p => p.slug === card.dataset.productSlug)
+      card.querySelector('.whatsapp-btn').href = orderLink(product, product.weight, qty || 1)
+    }
+    if (qty && focused === button) stepper.querySelector('.qty-step-plus').focus({ preventScroll: true })
+    if (!qty && stepper.contains(focused)) button.focus({ preventScroll: true })
+  }
 }
 
 function bindGridCartControls() {
+  window.addEventListener('cart-change', syncGridCart)
   const grid = document.getElementById('productsGrid')
   grid.addEventListener('click', event => {
-    const button = event.target.closest('.btn-add-to-cart, .whatsapp-btn')
-    if (!button) return
-    const card = button.closest('.product-card')
+    const card = event.target.closest('.product-card')
+    if (!card || event.target.closest('.share-btn')) return
     const product = allProducts.find(p => p.slug === card.dataset.productSlug)
     if (!product) return
-    if (packOptions(product).length) {
-      event.preventDefault()
-      window.openProductModal(product)
-      return
+
+    if (!packOptions(product).length) {
+      if (event.target.closest('.whatsapp-btn')) return
+      if (event.target.closest('.btn-add-to-cart, .qty-step-btn')) {
+        changeQuantity(product, product.weight, event.target.closest('.qty-step-minus') ? -1 : 1)
+        return
+      }
+      if (event.target.closest('.qty-stepper')) return
     }
-    if (button.matches('.whatsapp-btn')) return
-    if (window.GFICart.getCart().some(item => item.slug === product.slug)) {
-      window.location.href = 'cart.html'
-      return
-    }
-    window.GFICart.addToCart(product, 1, product.weight)
-    syncGridCard(card)
+    event.preventDefault()
+    window.openProductModal(product)
   })
 }
 
@@ -959,7 +896,8 @@ function showShareOptions(url, text) {
     </div>
   `
 
-  document.body.appendChild(shareMenu)
+  const host = document.querySelector('#productDetailModal[open]') || document.body
+  host.appendChild(shareMenu)
   setTimeout(() => shareMenu.classList.add("active"), 10)
 }
 
@@ -967,10 +905,11 @@ function copyToClipboard(text) {
   // Fallback for older browsers
   const textArea = document.createElement("textarea")
   textArea.value = text
-  document.body.appendChild(textArea)
+  const host = document.querySelector('#productDetailModal[open]') || document.body
+  host.appendChild(textArea)
   textArea.select()
   document.execCommand("copy")
-  document.body.removeChild(textArea)
+  textArea.remove()
   showNotification("Link copied to clipboard!", "success")
   closeShareMenu()
 }
@@ -988,27 +927,16 @@ function handleURLRouting() {
   const categoryParam = urlParams.get("category")
   const productParam = urlParams.get("product")
 
-  // Handle category first
-  const targetCategory = categoryParam || "all"
+  const category = window.productsData.categories.find(c => c.slug === categoryParam)
+  const targetCategory = category?.slug || "all"
   if (targetCategory !== currentCategory) {
     selectCategory(targetCategory, { updateUrl: false })
   }
-  
-  // Handle product modal
-  if (productParam && allProducts && allProducts.length > 0) {
-    const product = allProducts.find((p) => p.slug === productParam)
-    if (product && window.openProductModal) {
-      window.openProductModal(product, { updateUrl: false })
-    }
-  } else if (window.closeProductModal) {
-    window.closeProductModal({ updateUrl: false })
-  }
-}
 
-// Handle browser back/forward buttons
-window.addEventListener("popstate", () => {
-  handleURLRouting()
-})
+  const product = allProducts.find(p => p.slug === productParam)
+  if (product) window.openProductModal(product, { updateUrl: false })
+  else window.closeProductModal({ updateUrl: false })
+}
 
 // Make functions globally available
 window.selectCategory = selectCategory
@@ -1068,7 +996,8 @@ function showNotification(message, type) {
     document.head.appendChild(styles)
   }
 
-  document.body.appendChild(notification)
+  const host = document.querySelector('#productDetailModal[open]') || document.body
+  host.appendChild(notification)
 
   setTimeout(() => notification.classList.add("show"), 100)
   setTimeout(() => {

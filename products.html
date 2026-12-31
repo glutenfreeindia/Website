@@ -13,8 +13,8 @@
     <meta property="og:image" content="https://www.glutenfreeindia.com/logo.png">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="styles/main.css">
-    <link rel="stylesheet" href="styles/products.css">
-    <link rel="stylesheet" href="styles/cart.css">
+    <link rel="stylesheet" href="styles/products.css?v=pack4">
+    <link rel="stylesheet" href="styles/cart.css?v=pack4">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     
@@ -59,7 +59,7 @@
                 <!-- Products Grid -->
                 <div class="products-content">
                     <div class="products-grid" id="productsGrid">
-                        <!-- Products will be loaded here -->
+                        <p role="status">Loading products…</p>
                     </div>
                 </div>
             </div>
@@ -70,7 +70,7 @@
     <div id="footer-placeholder"></div>
 
     <!-- Product Detail Modal -->
-    <div class="product-detail-modal" id="productDetailModal" aria-hidden="true">
+    <dialog class="product-detail-modal" id="productDetailModal" aria-labelledby="productDetailName">
         <div class="product-detail-modal-backdrop"></div>
         <button class="product-nav-arrow-global prev" id="modalProductPrevGlobal" aria-label="Previous product"><i class="fas fa-chevron-left"></i></button>
         <button class="product-nav-arrow-global next" id="modalProductNextGlobal" aria-label="Next product"><i class="fas fa-chevron-right"></i></button>
@@ -81,7 +81,7 @@
                     <button class="product-detail-nav" id="modalProductNext" aria-label="Next product" title="Next Product"><i class="fas fa-arrow-right"></i></button>
                 </div>
                 <button class="product-detail-share" id="modalShareBtn" aria-label="Share product" title="Share"><i class="fas fa-share"></i></button>
-                <button class="product-detail-close" id="productDetailClose" type="button" aria-label="Close product details" title="Close"><i class="fas fa-xmark"></i></button>
+                <button class="product-detail-close" id="productDetailClose" type="button" aria-label="Close product details" title="Close" autofocus>×</button>
             </div>
             
             <!-- Image Carousel -->
@@ -117,7 +117,7 @@
 
                 <div class="product-detail-bottom-actions">
                     <div class="product-detail-separator product-detail-separator-bottom"></div>
-                    <div class="product-variants" id="productDetailVariants"></div>
+                    <div class="product-variants" id="productDetailVariants" role="group" aria-label="Pack size"></div>
                     <div class="modal-add-to-cart-row">
                         <a href="#" class="product-detail-order-btn" id="productDetailOrderBtn" target="_blank" rel="noopener">
                             <i class="fab fa-whatsapp"></i>
@@ -127,19 +127,20 @@
                             <i class="fas fa-shopping-cart"></i>
                             Add to Cart
                         </button>
+                        <div class="modal-qty-stepper" id="modalQtyStepper">
+                            <button class="modal-qty-btn" id="modalQtyMinus" aria-label="Decrease quantity">−</button>
+                            <span class="modal-qty-val" id="modalQtyVal" aria-live="polite"></span>
+                            <button class="modal-qty-btn" id="modalQtyPlus" aria-label="Increase quantity">+</button>
+                        </div>
                     </div>
+                    <a class="modal-view-cart" id="modalViewCart" href="cart.html" hidden>View cart</a>
                 </div>
             </div>
         </div>
-    </div>
-
-    <!-- Floating WhatsApp CTA (mobile) -->
-    <a href="https://api.whatsapp.com/send?phone=919871124465&text=Hello%2C%20I%20would%20like%20to%20place%20an%20order" target="_blank" class="floating-whatsapp" aria-label="Order on WhatsApp">
-        <i class="fab fa-whatsapp"></i>
-    </a>
+    </dialog>
 
     <script src="scripts/main.js"></script>
-    <script src="scripts/cart.js?v=pack3"></script>
-    <script src="scripts/products.js?v=pack3"></script>
+    <script src="scripts/cart.js?v=pack4"></script>
+    <script src="scripts/products.js?v=pack4"></script>
 </body>
 </html>
