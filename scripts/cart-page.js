@@ -56,10 +56,12 @@ function renderCartPage() {
   const itemsHtml = cart.map(item => {
     const product = products.get(item.slug)
     const img = product?.image
+    const brand = product?.brand || item.brand
+    const weight = product && packOptions(product).includes(item.weight) ? item.weight : ''
     const price = SHOW_PRODUCT_PRICES ? unitPrice(product, item.weight) : null
     if (price === null) quotedQty += item.qty
     else subtotal += price * item.qty
-    orderLines.push({ ...item, price: price === null ? 'Price on request' : money.format(price / 100) })
+    orderLines.push({ ...item, brand, weight, price: price === null ? 'Price on request' : money.format(price / 100) })
     const imgEl = img
       ? `<img src="${escHtml(img)}" alt="${escHtml(item.name)}" onerror="handleImageError(this)">`
       : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#ccc;font-size:1.5rem;"><i class="fas fa-box-open"></i></div>`
@@ -70,19 +72,14 @@ function renderCartPage() {
       <div class="cart-item-card" data-key="${escHtml(item.key)}">
         <div class="cart-item-image">${imgEl}</div>
         <div class="cart-item-info">
-          <div class="cart-item-name">${escHtml(item.name)}</div>
+          <div class="cart-item-name">${brand ? '(' + escHtml(brand) + ') ' : ''}${escHtml(item.name)}</div>
           <div class="cart-item-meta">
-            ${item.weight ? `<span class="cart-item-weight">${escHtml(item.weight)}</span>` : ''}
+            ${weight ? `<span class="cart-item-weight">${escHtml(packLabel(weight))}</span>` : ''}
             ${SHOW_PRODUCT_PRICES ? priceHtml : ''}
           </div>
         </div>
         <div class="cart-item-controls">
           <strong class="line-total">${lineTotal}</strong>
-          <div class="qty-control">
-            <button class="qty-btn qty-minus" data-key="${escHtml(item.key)}" aria-label="Decrease quantity">−</button>
-            <span class="qty-value">${item.qty}</span>
-            <button class="qty-btn qty-plus" data-key="${escHtml(item.key)}" aria-label="Increase quantity">+</button>
-          </div>
           <button class="btn-remove-item" data-key="${escHtml(item.key)}" aria-label="Remove item" title="Remove">
             Remove
           </button>
@@ -149,29 +146,6 @@ function renderCartPage() {
     if (!btn) return
 
     const key = btn.getAttribute('data-key')
-
-    if (btn.classList.contains('qty-minus')) {
-      const cart = window.GFICart.getCart()
-      const item = cart.find(i => i.key === key)
-      if (!item) return
-      if (item.qty <= 1) {
-        if (confirm(`Remove "${item.name}" from cart?`)) {
-          window.GFICart.removeFromCart(key)
-          renderCartPage()
-        }
-      } else {
-        window.GFICart.updateQty(key, item.qty - 1)
-        renderCartPage()
-      }
-    }
-
-    if (btn.classList.contains('qty-plus')) {
-      const cart = window.GFICart.getCart()
-      const item = cart.find(i => i.key === key)
-      if (!item) return
-      window.GFICart.updateQty(key, item.qty + 1)
-      renderCartPage()
-    }
 
     if (btn.classList.contains('btn-remove-item')) {
       const cart = window.GFICart.getCart()

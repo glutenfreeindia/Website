@@ -27,19 +27,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initializeProductDetailModal()
 })
 
-function displayPrice(value = '') {
-  const text = value.trim().replace(/\.00$/, '')
-  return /^\d+(?:\.\d+)?$/.test(text) ? `₹${text}` : text
-}
-
-function packOptions(product) {
-  const weights = (product.weight || '').split(',').map(weight => weight.trim())
-  if (weights.length < 2) return []
-  const prices = (product.price || '').split(',').map(displayPrice)
-  if (prices.length !== weights.length && product.price !== 'Price on Query') return []
-  return weights.map((weight, index) => ({ weight, price: prices[index] || prices[0] }))
-}
-
 function initializeProductDetailModal() {
   const modal = document.getElementById("productDetailModal")
   const closeBtn = document.getElementById("productDetailClose")
@@ -92,91 +79,29 @@ function initializeProductDetailModal() {
     // Update modal content - hide elements if empty
     document.getElementById("productDetailName").textContent = product.shortName || product.name || "Product"
     
-    // Update tags next to weight
-    const existingWeightEl = document.getElementById("productDetailWeight");
-    
-    // Render tags
-    let tagsHtml = '';
+    const tags = document.getElementById('productDetailTags')
+    tags.replaceChildren()
     if (product.brand) {
-      tagsHtml += `<span class="product-tag brand-tag">${product.brand}</span>`;
+      const brand = document.createElement('span')
+      brand.className = 'product-tag brand-tag'
+      brand.textContent = product.brand
+      tags.append(brand)
     }
-    if (product.tags && product.tags.length > 0) {
-      product.tags.forEach(t => {
-        const lowerT = t.toLowerCase();
-        if (lowerT !== 'gluten free') {
-          tagsHtml += `<span class="product-tag">${t}</span>`;
-        }
-      });
-    }
-    
-    const tagsContainer = document.getElementById("productDetailTags");
-    if (tagsContainer) {
-      tagsContainer.innerHTML = tagsHtml;
-    }
-    
-    const variants = packOptions(product)
-    const variantsContainer = document.getElementById("productDetailVariants");
-    const priceEl = document.getElementById("productDetailPrice");
-    const weightEl = document.getElementById("productDetailWeight");
-    const bulletEl = document.getElementById("productDetailBullet");
-    const orderBtn = document.getElementById("productDetailOrderBtn");
 
-    let currentPrice = displayPrice(product.price || '')
-    let currentWeight = product.weight || "";
-
-    if (variants.length > 0) {
-      currentPrice = variants[0].price;
-      currentWeight = variants[0].weight;
-      if (variantsContainer) {
-        variantsContainer.innerHTML = "";
-        variants.forEach((v, index) => {
-          const btn = document.createElement("button");
-          btn.className = "product-variant-btn" + (index === 0 ? " active" : "");
-          const displayPrice = v.price;
-          if (SHOW_PRODUCT_PRICES) btn.innerHTML = `${v.weight} <span style="opacity: 0.5; font-weight: 400; margin: 0 4px;">/</span> ${displayPrice}`;
-          else btn.textContent = v.weight;
-          btn.onclick = (e) => {
-            e.preventDefault();
-            variantsContainer.querySelectorAll(".product-variant-btn").forEach(b => b.classList.remove("active"));
-            btn.classList.add("active");
-            if (SHOW_PRODUCT_PRICES) priceEl.textContent = displayPrice;
-            weightEl.textContent = v.weight;
-            currentWeight = v.weight;
-            currentPrice = v.price;
-            syncModalCart();
-          };
-          variantsContainer.appendChild(btn);
-        });
-        variantsContainer.classList.add("active");
+    const sizes = packOptions(product)
+    let currentWeight = sizes[0] || product.weight || ''
+    const variants = document.getElementById('productDetailVariants')
+    variants.replaceChildren()
+    variants.classList.toggle('active', sizes.length > 0)
+    for (const size of sizes) {
+      const button = document.createElement('button')
+      button.className = 'product-variant-btn'
+      button.textContent = packLabel(size)
+      button.onclick = () => {
+        currentWeight = size
+        syncModalCart()
       }
-    } else {
-      if (variantsContainer) {
-        variantsContainer.innerHTML = "";
-        variantsContainer.classList.remove("active");
-      }
-    }
-
-    // Price - hide if empty
-    if (SHOW_PRODUCT_PRICES && currentPrice.trim() !== "") {
-      priceEl.textContent = currentPrice
-      priceEl.style.display = "block"
-    } else {
-      priceEl.style.display = "none"
-    }
-
-    // Weight - hide if empty
-    if (currentWeight.trim() !== "") {
-      weightEl.textContent = currentWeight
-      weightEl.style.display = "block"
-    } else {
-      weightEl.style.display = "none"
-    }
-    
-    // Bullet point logic
-    if (SHOW_PRODUCT_PRICES && currentPrice.trim() !== "" && currentWeight.trim() !== "") {
-      if (bulletEl) bulletEl.style.display = "block";
-    } else {
-      if (bulletEl) bulletEl.style.display = "none";
+      variants.append(button)
     }
 
     // Description - hide if empty
@@ -223,53 +148,25 @@ function initializeProductDetailModal() {
       modalShareBtn.onclick = (e) => shareProduct(product.slug, e);
     }
     
-    // Handle info section and separator line (for mobile)
-    const infoSection = document.getElementById("productDetailInfo")
-    const contentDiv = document.querySelector(".product-detail-content")
-    const hasPrice = SHOW_PRODUCT_PRICES && product.price && product.price.trim() !== ""
-    const hasWeight = product.weight && product.weight.trim() !== ""
-    const hasInfo = hasPrice || hasWeight
-    
-    if (contentDiv) {
-      if (hasInfo) {
-        contentDiv.classList.remove("has-empty-info")
-        if (infoSection) infoSection.classList.remove("empty-info")
-      } else {
-        contentDiv.classList.add("has-empty-info")
-        if (infoSection) infoSection.classList.add("empty-info")
-      }
-    }
-
     const addButton = document.getElementById('modalAddToCartBtn')
-    const stepper = document.getElementById('modalQtyStepper')
-    const quantity = document.getElementById('modalQtyVal')
-
-    function selectedItem() {
-      return window.GFICart.getCart().find(item =>
-        item.slug === product.slug && item.weight === currentWeight)
-    }
-
+    const orderBtn = document.getElementById('productDetailOrderBtn')
     function syncModalCart() {
-      const qty = selectedItem()?.qty || 0
-      addButton.hidden = qty > 0
-      stepper.classList.toggle('active', qty > 0)
-      quantity.textContent = qty
-      const weight = currentWeight ? ` (${currentWeight})` : ''
-      const message = `Hello! I would like to order ${product.name}${weight} × ${qty || 1}.`
-      orderBtn.href = `https://wa.me/919871124465?text=${encodeURIComponent(message)}`
+      Array.from(variants.children).forEach((button, index) => {
+        const selected = sizes[index] === currentWeight
+        button.classList.toggle('active', selected)
+        button.setAttribute('aria-pressed', String(selected))
+      })
+      const added = window.GFICart.getCart().some(item =>
+        item.slug === product.slug && (sizes.length === 0 || item.weight === currentWeight))
+      addButton.disabled = added
+      addButton.textContent = added ? 'Added to cart' : 'Add to cart'
+      orderBtn.href = orderLink(product, currentWeight)
     }
-
-    function changeQuantity(delta) {
-      const item = selectedItem()
-      if (item) window.GFICart.updateQty(item.key, item.qty + delta)
-      else if (delta > 0) window.GFICart.addToCart(product, delta, currentWeight, currentPrice)
+    addButton.onclick = () => {
+      window.GFICart.addToCart(product, 1, currentWeight)
       syncModalCart()
       syncGridCard(document.querySelector(`[data-product-slug="${CSS.escape(product.slug)}"]`))
     }
-
-    addButton.onclick = () => changeQuantity(1)
-    document.getElementById('modalQtyPlus').onclick = () => changeQuantity(1)
-    document.getElementById('modalQtyMinus').onclick = () => changeQuantity(-1)
     syncModalCart()
 
     // Update carousel - only show if we have images and more than one image
@@ -890,21 +787,9 @@ function loadProducts() {
     .map(
       (product) => {
         const shortName = product.shortName || product.name;
-        let tagsHtml = '';
-        if (product.brand || (product.tags && product.tags.length)) {
-           tagsHtml = `<div class="product-card-tags">`;
-           if (product.brand) tagsHtml += `<span class="product-tag brand-tag">${product.brand}</span>`;
-           if (product.tags) {
-             product.tags.forEach(t => {
-               const lowerT = t.toLowerCase();
-               if (lowerT !== 'gluten free') {
-                 tagsHtml += `<span class="product-tag">${t}</span>`;
-               }
-             });
-           }
-           tagsHtml += `</div>`;
-        }
-
+        const tagsHtml = product.brand
+          ? `<div class="product-card-tags"><span class="product-tag brand-tag">${product.brand}</span></div>`
+          : ''
         return `
       <div class="product-card" data-product-slug="${product.slug}">
             <button class="share-btn" onclick="shareProduct('${product.slug}', event)" title="Share Product">
@@ -917,18 +802,13 @@ function loadProducts() {
           ${tagsHtml}
           <h3 class="product-name">${shortName}</h3>
           <div class="product-card-actions">
-            <a href="https://api.whatsapp.com/send?phone=919871124465&text=I%20would%20like%20to%20order%20${encodeURIComponent(product.name)}"
+            <a href="${packOptions(product).length ? '#' : orderLink(product)}"
                target="_blank" 
                class="whatsapp-btn"
-               onclick="event.stopPropagation()">
+               >
               <i class="fab fa-whatsapp"></i>
               <span class="order-text">Order</span>
             </a>
-            <div class="qty-stepper" id="stepper-${product.slug}" style="display:none;">
-              <button class="qty-step-btn qty-step-minus" data-slug="${product.slug}" aria-label="Decrease">−</button>
-              <span class="qty-step-val" id="stepval-${product.slug}">1</span>
-              <button class="qty-step-btn qty-step-plus" data-slug="${product.slug}" aria-label="Increase">+</button>
-            </div>
             <button class="btn-add-to-cart" id="cartbtn-${product.slug}" data-slug="${product.slug}" title="Add to Cart">
               <i class="fas fa-shopping-cart"></i>
             </button>
@@ -948,34 +828,32 @@ function handleSearch() {
 
 function syncGridCard(card) {
   if (!card) return
-  const qty = window.GFICart.getCart()
-    .filter(item => item.slug === card.dataset.productSlug)
-    .reduce((sum, item) => sum + item.qty, 0)
-  card.querySelector('.qty-step-val').textContent = qty
-  card.querySelector('.qty-stepper').style.display = qty ? 'flex' : 'none'
-  card.querySelector('.btn-add-to-cart').style.display = qty ? 'none' : 'flex'
-  card.querySelector('.product-card-actions').classList.toggle('in-cart-mode', qty > 0)
+  const added = window.GFICart.getCart().some(item => item.slug === card.dataset.productSlug)
+  const button = card.querySelector('.btn-add-to-cart')
+  button.title = added ? 'View selection' : 'Add to cart'
+  button.querySelector('i').className = added ? 'fas fa-check' : 'fas fa-shopping-cart'
 }
 
 function bindGridCartControls() {
   const grid = document.getElementById('productsGrid')
   grid.addEventListener('click', event => {
-    const button = event.target.closest('.btn-add-to-cart, .qty-step-btn')
+    const button = event.target.closest('.btn-add-to-cart, .whatsapp-btn')
     if (!button) return
-    const product = allProducts.find(p => p.slug === button.dataset.slug)
+    const card = button.closest('.product-card')
+    const product = allProducts.find(p => p.slug === card.dataset.productSlug)
     if (!product) return
     if (packOptions(product).length) {
+      event.preventDefault()
       window.openProductModal(product)
       return
     }
-    const item = window.GFICart.getCart().find(item => item.slug === product.slug)
-    if (item) {
-      const delta = button.matches('.qty-step-minus') ? -1 : 1
-      window.GFICart.updateQty(item.key, item.qty + delta)
-    } else {
-      window.GFICart.addToCart(product, 1, product.weight, displayPrice(product.price))
+    if (button.matches('.whatsapp-btn')) return
+    if (window.GFICart.getCart().some(item => item.slug === product.slug)) {
+      window.location.href = 'cart.html'
+      return
     }
-    syncGridCard(button.closest('.product-card'))
+    window.GFICart.addToCart(product, 1, product.weight)
+    syncGridCard(card)
   })
 }
 

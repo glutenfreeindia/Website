@@ -40,6 +40,7 @@ function addToCart(product, qty = 1, weight = null, price = null) {
     cart.push({
       key,
       slug: product.slug,
+      brand: product.brand,
       name: product.shortName || product.name,
       qty,
       weight: weight || '',
@@ -83,15 +84,32 @@ function updateCartBadge() {
 
 /* ─── WhatsApp ──────────────────────────────────────────────────── */
 
+function packOptions(product) {
+  const weights = (product.weight || '').split(',').map(size => size.trim()).filter(Boolean)
+  return weights.length > 1 ? weights : []
+}
+
+function packLabel(size) {
+  const grams = /^(\d+)\s*g$/i.exec(size)
+  if (!grams) return size
+  return Number(grams[1]) % 1000 === 0 ? Number(grams[1]) / 1000 + ' kg' : grams[1] + ' g'
+}
+
+function orderLink(product, weight) {
+  const message = buildWhatsAppMessage([{ ...product, weight, qty: 1 }])
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
+}
+
 function buildWhatsAppMessage(cart) {
   if (cart.length === 0) return null
-  let lines = ['Hello! I would like to place an order:\n']
-  cart.forEach((item, idx) => {
-    const weight = item.weight ? ` (${item.weight})` : ''
-    const price = SHOW_PRODUCT_PRICES && item.price ? ` — ${item.price}` : ''
-    lines.push(`${idx + 1}. ${item.name}${weight}${price} × ${item.qty}`)
+  const lines = ['Hello! I would like to place an order.', '']
+  cart.forEach((item, index) => {
+    const brand = item.brand ? `(${item.brand}) ` : ''
+    const size = item.weight ? ` — ${packLabel(item.weight)}` : ''
+    const count = item.qty > 1 ? ` × ${item.qty}` : ''
+    lines.push(`${index + 1}. ${brand}${item.name}${size}${count}`)
   })
-  lines.push('\nPlease let me know the total and how to proceed. Thank you!')
+  lines.push('', 'Please confirm availability and the total. Thank you!')
   return lines.join('\n')
 }
 

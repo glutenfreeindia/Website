@@ -16,7 +16,7 @@
           ],
           "price": "Price on Query",
           "weight": "6 Pieces",
-          "description": "Chocolate chip muffins in a six-piece pack, ready to share over coffee.",
+          "description": "Chocolate chip muffins with pockets of chocolate throughout. Serve warm with coffee.",
           "ingredientsImage": "",
           "ingredients": "Sorghum, Quinoa, Brown Rice, White Rice, Natural Vanilla Flavouring, Olive & Rice Bran Oil, Icing Sugar, Skimmed Milk, Milk Products, Baking Powder, Raising Agents, Apple Cider Vinegar, Natural Flavouring, Sea Salt",
           "brand": "Gluten Free India",
@@ -234,7 +234,7 @@
           "image": "images/gluten-free-multigrain-flour-5kg.webp",
           "price": "₹165, ₹785",
           "weight": "1000g, 5000g",
-          "description": "A multigrain flour blend for everyday rotis and flatbreads.",
+          "description": "A blend of grains for everyday rotis and flatbreads. Add water gradually as you knead to get a soft, pliable dough.",
           "ingredientsImage": "",
           "brand": "Wheafree",
           "tags": [
@@ -3231,7 +3231,7 @@
           "ingredientsImage": "",
           "brand": "Bewell",
           "tags": [],
-          "ingredients": "",
+          "ingredients": "Corn grits, sugar, iodized salt, soy lecithin (INS 322), antioxidant (INS 306).",
           "images": [
             "images/bewell-cornflakes.webp",
             "images/bewell-cornflakes-back.webp"
@@ -3248,7 +3248,7 @@
           "ingredientsImage": "",
           "brand": "Bewell",
           "tags": [],
-          "ingredients": "",
+          "ingredients": "Finger millet, sorghum millet, pearl millet, maize, rice, cocoa powder, sugar, salt and antioxidant (INS 306).",
           "images": [
             "images/bewell-chocoflakes.webp",
             "images/bewell-chocoflakes-back.webp"
@@ -3265,7 +3265,7 @@
           "ingredientsImage": "",
           "brand": "Bewell",
           "tags": [],
-          "ingredients": "",
+          "ingredients": "Finger millet, sorghum millet, pearl millet, maize, rice, cocoa powder, milk powder, sugar, salt and antioxidant (INS 306).",
           "images": [
             "images/bewell-chocofills.webp",
             "images/bewell-chocofills-back.webp"
