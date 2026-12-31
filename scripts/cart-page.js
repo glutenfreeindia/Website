@@ -56,7 +56,7 @@ function renderCartPage() {
   const itemsHtml = cart.map(item => {
     const product = products.get(item.slug)
     const img = product?.image
-    const price = unitPrice(product, item.weight)
+    const price = SHOW_PRODUCT_PRICES ? unitPrice(product, item.weight) : null
     if (price === null) quotedQty += item.qty
     else subtotal += price * item.qty
     orderLines.push({ ...item, price: price === null ? 'Price on request' : money.format(price / 100) })
@@ -73,7 +73,7 @@ function renderCartPage() {
           <div class="cart-item-name">${escHtml(item.name)}</div>
           <div class="cart-item-meta">
             ${item.weight ? `<span class="cart-item-weight">${escHtml(item.weight)}</span>` : ''}
-            ${priceHtml}
+            ${SHOW_PRODUCT_PRICES ? priceHtml : ''}
           </div>
         </div>
         <div class="cart-item-controls">
@@ -112,13 +112,13 @@ function renderCartPage() {
         <span class="cart-summary-label">Items</span>
         <span class="cart-summary-count">${totalItems}</span>
       </div>
-      <div class="cart-summary-info cart-total">
+      ${SHOW_PRODUCT_PRICES ? `<div class="cart-summary-info cart-total">
         <span>${quotedQty && quotedQty < totalItems ? 'Priced items subtotal' : 'Item total'}</span>
         <strong>${quotedQty === totalItems ? 'On request' : money.format(subtotal / 100)}</strong>
-      </div>
+      </div>` : ''}
       <div class="cart-summary-note">
         <i class="fas fa-info-circle"></i>
-        ${quotedQty ? `We'll confirm pricing for ${quotedQty} ${quotedQty === 1 ? 'item' : 'items'} on WhatsApp.` : 'Delivery and availability are confirmed on WhatsApp.'}
+        ${SHOW_PRODUCT_PRICES && quotedQty ? `We'll confirm pricing for ${quotedQty} ${quotedQty === 1 ? 'item' : 'items'} on WhatsApp.` : 'Delivery and availability are confirmed on WhatsApp.'}
       </div>
       <button class="btn-order-whatsapp" id="orderWhatsappBtn">
         <i class="fab fa-whatsapp"></i>

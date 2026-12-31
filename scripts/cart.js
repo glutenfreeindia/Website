@@ -1,3 +1,5 @@
+const SHOW_PRODUCT_PRICES = false
+
 // Cart System - GFI Website
 // Stores cart in localStorage as an array of { slug, name, qty, weight }
 
@@ -86,7 +88,7 @@ function buildWhatsAppMessage(cart) {
   let lines = ['Hello! I would like to place an order:\n']
   cart.forEach((item, idx) => {
     const weight = item.weight ? ` (${item.weight})` : ''
-    const price = item.price ? ` — ${item.price}` : ''
+    const price = SHOW_PRODUCT_PRICES && item.price ? ` — ${item.price}` : ''
     lines.push(`${idx + 1}. ${item.name}${weight}${price} × ${item.qty}`)
   })
   lines.push('\nPlease let me know the total and how to proceed. Thank you!')

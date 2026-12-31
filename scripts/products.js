@@ -133,12 +133,13 @@ function initializeProductDetailModal() {
           const btn = document.createElement("button");
           btn.className = "product-variant-btn" + (index === 0 ? " active" : "");
           const displayPrice = v.price;
-          btn.innerHTML = `${v.weight} <span style="opacity: 0.5; font-weight: 400; margin: 0 4px;">/</span> ${displayPrice}`;
+          if (SHOW_PRODUCT_PRICES) btn.innerHTML = `${v.weight} <span style="opacity: 0.5; font-weight: 400; margin: 0 4px;">/</span> ${displayPrice}`;
+          else btn.textContent = v.weight;
           btn.onclick = (e) => {
             e.preventDefault();
             variantsContainer.querySelectorAll(".product-variant-btn").forEach(b => b.classList.remove("active"));
             btn.classList.add("active");
-            priceEl.textContent = displayPrice;
+            if (SHOW_PRODUCT_PRICES) priceEl.textContent = displayPrice;
             weightEl.textContent = v.weight;
             currentWeight = v.weight;
             currentPrice = v.price;
@@ -156,7 +157,7 @@ function initializeProductDetailModal() {
     }
 
     // Price - hide if empty
-    if (currentPrice.trim() !== "") {
+    if (SHOW_PRODUCT_PRICES && currentPrice.trim() !== "") {
       priceEl.textContent = currentPrice
       priceEl.style.display = "block"
     } else {
@@ -172,7 +173,7 @@ function initializeProductDetailModal() {
     }
     
     // Bullet point logic
-    if (currentPrice.trim() !== "" && currentWeight.trim() !== "") {
+    if (SHOW_PRODUCT_PRICES && currentPrice.trim() !== "" && currentWeight.trim() !== "") {
       if (bulletEl) bulletEl.style.display = "block";
     } else {
       if (bulletEl) bulletEl.style.display = "none";
@@ -225,7 +226,7 @@ function initializeProductDetailModal() {
     // Handle info section and separator line (for mobile)
     const infoSection = document.getElementById("productDetailInfo")
     const contentDiv = document.querySelector(".product-detail-content")
-    const hasPrice = product.price && product.price.trim() !== ""
+    const hasPrice = SHOW_PRODUCT_PRICES && product.price && product.price.trim() !== ""
     const hasWeight = product.weight && product.weight.trim() !== ""
     const hasInfo = hasPrice || hasWeight
     
